@@ -1,0 +1,1500 @@
+{
+  "schemaVersion": 1,
+  "id": "cy-kuzey-kibris",
+  "title": "Kuzey Kıbrıs",
+  "country": "CY",
+  "city": "Kuzey Kıbrıs",
+  "version": 1,
+  "updatedAt": "2026-12-23",
+  "categories": [
+    {
+      "id": "history",
+      "label": "Tarih"
+    },
+    {
+      "id": "places",
+      "label": "Gezilecek yerler"
+    },
+    {
+      "id": "nature",
+      "label": "Doğa ve coğrafya"
+    },
+    {
+      "id": "food",
+      "label": "Yemek"
+    },
+    {
+      "id": "life",
+      "label": "Günlük yaşam ve kültür"
+    }
+  ],
+  "questions": [
+    {
+      "id": "kkt-001",
+      "category": "history",
+      "difficulty": "easy",
+      "text": "Osmanlılar Kıbrıs'ı hangi yüzyılda aldı?",
+      "options": [
+        "19. yüzyıl",
+        "14. yüzyıl",
+        "18. yüzyıl",
+        "16. yüzyıl"
+      ],
+      "answerIndex": 3,
+      "explanation": "Fetih 1570'te başladı, 1571'de Mağusa'nın alınmasıyla tamamlandı."
+    },
+    {
+      "id": "kkt-002",
+      "category": "history",
+      "difficulty": "medium",
+      "text": "Osmanlılar Kıbrıs'ı kimden aldı?",
+      "options": [
+        "Venediklilerden",
+        "Memlûklerden",
+        "Bizanslılardan",
+        "Cenevizlilerden"
+      ],
+      "answerIndex": 0,
+      "explanation": "Venedik adayı 1489'dan beri yönetiyordu."
+    },
+    {
+      "id": "kkt-003",
+      "category": "history",
+      "difficulty": "hard",
+      "text": "1571'de Mağusa'yı alan Osmanlı komutanı kimdi?",
+      "options": [
+        "Sokollu Mehmet Paşa",
+        "Lala Mustafa Paşa",
+        "Piri Reis",
+        "Barbaros Hayreddin Paşa"
+      ],
+      "answerIndex": 1,
+      "explanation": "Mağusa'daki Lala Mustafa Paşa Camisi onun adını taşır."
+    },
+    {
+      "id": "kkt-004",
+      "category": "history",
+      "difficulty": "hard",
+      "text": "Mağusa'yı Osmanlılara karşı savunan Venedikli komutan kimdi?",
+      "options": [
+        "Francesco Morosini",
+        "Sebastiano Venier",
+        "Marcantonio Bragadin",
+        "Andrea Doria"
+      ],
+      "answerIndex": 2,
+      "explanation": "Kuşatma yaklaşık on bir ay sürdü."
+    },
+    {
+      "id": "kkt-005",
+      "category": "history",
+      "difficulty": "medium",
+      "text": "Osmanlı Devleti Kıbrıs'ın yönetimini hangi yıl İngiltere'ye bıraktı?",
+      "options": [
+        "1878",
+        "1839",
+        "1914",
+        "1923"
+      ],
+      "answerIndex": 0,
+      "explanation": "Ada, Osmanlı toprağı sayılmaya 1914'e kadar devam etti."
+    },
+    {
+      "id": "kkt-006",
+      "category": "history",
+      "difficulty": "medium",
+      "text": "KKTC hangi gün ilan edildi?",
+      "options": [
+        "20 Temmuz 1974",
+        "15 Kasım 1983",
+        "29 Ekim 1983",
+        "16 Ağustos 1960"
+      ],
+      "answerIndex": 1,
+      "explanation": "15 Kasım, KKTC'de Cumhuriyet Bayramı olarak kutlanır."
+    },
+    {
+      "id": "kkt-007",
+      "category": "history",
+      "difficulty": "medium",
+      "text": "KKTC'nin ilk cumhurbaşkanı kimdir?",
+      "options": [
+        "Mehmet Ali Talat",
+        "Fazıl Küçük",
+        "Rauf Denktaş",
+        "Derviş Eroğlu"
+      ],
+      "answerIndex": 2,
+      "explanation": "Denktaş görevini 2005'e kadar sürdürdü; Fazıl Küçük ise 1960'taki cumhurbaşkanı yardımcısıydı."
+    },
+    {
+      "id": "kkt-008",
+      "category": "history",
+      "difficulty": "hard",
+      "text": "1191'de Üçüncü Haçlı Seferi sırasında Kıbrıs'ı ele geçiren kral kimdi?",
+      "options": [
+        "IX. Louis",
+        "Friedrich Barbarossa",
+        "Filip Augustus",
+        "Aslan Yürekli Richard"
+      ],
+      "answerIndex": 3,
+      "explanation": "İngiltere kralı adayı önce Tapınakçılara, sonra Lüzinyanlara bıraktı."
+    },
+    {
+      "id": "kkt-009",
+      "category": "history",
+      "difficulty": "hard",
+      "text": "Aslan Yürekli Richard 1191'de Kıbrıs'ta ne yaptı?",
+      "options": [
+        "Taç giydi",
+        "Öldü",
+        "Evlendi",
+        "Üniversite kurdu"
+      ],
+      "answerIndex": 2,
+      "explanation": "Richard, Navarralı Berengaria ile Limasol'da evlendi."
+    },
+    {
+      "id": "kkt-010",
+      "category": "history",
+      "difficulty": "hard",
+      "text": "Kıbrıs'ı üç yüz yıla yakın yöneten Fransız kökenli hanedan hangisidir?",
+      "options": [
+        "Valoisler",
+        "Lüzinyanlar",
+        "Burbonlar",
+        "Kapetler"
+      ],
+      "answerIndex": 1,
+      "explanation": "Adadaki gotik katedraller bu dönemden (1192–1489) kalmadır."
+    },
+    {
+      "id": "kkt-011",
+      "category": "history",
+      "difficulty": "hard",
+      "text": "Kıbrıs'ı Venedik'e bırakan son kraliçe kimdi?",
+      "options": [
+        "Eleonora d'Aragona",
+        "Berengaria",
+        "Charlotte",
+        "Caterina Cornaro"
+      ],
+      "answerIndex": 3,
+      "explanation": "Venedikli Caterina 1489'da tahttan çekildi."
+    },
+    {
+      "id": "kkt-012",
+      "category": "history",
+      "difficulty": "medium",
+      "text": "Salamis antik kenti hangi şehre yakındır?",
+      "options": [
+        "Gazimağusa",
+        "Güzelyurt",
+        "Lefke",
+        "Girne"
+      ],
+      "answerIndex": 0,
+      "explanation": "Kent, Mağusa'nın yaklaşık 6 kilometre kuzeyinde, deniz kıyısındadır."
+    },
+    {
+      "id": "kkt-013",
+      "category": "history",
+      "difficulty": "hard",
+      "text": "Efsaneye göre Salamis'i kuran Truva Savaşı kahramanı kimdir?",
+      "options": [
+        "Akhilleus",
+        "Hektor",
+        "Teukros",
+        "Odysseus"
+      ],
+      "answerIndex": 2,
+      "explanation": "Teukros, Yunanistan'daki Salamis adasının kralının oğluydu."
+    },
+    {
+      "id": "kkt-014",
+      "category": "history",
+      "difficulty": "medium",
+      "text": "Salamis'te başsız mermer heykellerin bulunduğu sütunlu avlu hangi yapıya aittir?",
+      "options": [
+        "Gimnazyum",
+        "Tapınak",
+        "Tiyatro",
+        "Agora"
+      ],
+      "answerIndex": 0,
+      "explanation": "Gimnazyumun yanında hamamlar ve 15.000 kişilik olduğu sanılan bir tiyatro da vardır."
+    },
+    {
+      "id": "kkt-015",
+      "category": "history",
+      "difficulty": "hard",
+      "text": "Salamis'in yakınındaki, Bronz Çağı'nda bakır ticaretiyle zenginleşen kent hangisidir?",
+      "options": [
+        "Lambousa",
+        "Enkomi",
+        "Soli",
+        "Vuni"
+      ],
+      "answerIndex": 1,
+      "explanation": "Enkomi'nin, Mısır kaynaklarındaki Alaşiya krallığının merkezi olabileceği düşünülür."
+    },
+    {
+      "id": "kkt-016",
+      "category": "history",
+      "difficulty": "hard",
+      "text": "Soli bazilikasının ünlü yer mozaiğinin ortasında hangi hayvan görülür?",
+      "options": [
+        "At",
+        "Fil",
+        "Aslan",
+        "Kuğu"
+      ],
+      "answerIndex": 3,
+      "explanation": "Kuğunun çevresinde çiçekler ve dört küçük yunus vardır. Soli, Lefke yakınındadır."
+    },
+    {
+      "id": "kkt-017",
+      "category": "history",
+      "difficulty": "hard",
+      "text": "Lefke yakınında, denize bakan tepede kalıntıları bulunan MÖ 5. yüzyıl sarayı hangisidir?",
+      "options": [
+        "Kantara",
+        "Vuni",
+        "Soli",
+        "Enkomi"
+      ],
+      "answerIndex": 1,
+      "explanation": "Marion'un Pers yanlısı bir yöneticisinin Soli'yi gözetlemek için yaptırdığı düşünülür, ama bu kesin değildir. Saray MÖ 380'de yandı."
+    },
+    {
+      "id": "kkt-018",
+      "category": "history",
+      "difficulty": "medium",
+      "text": "\"Bakır\" sözcüğünün Latincesi \"cuprum\" nereden gelir?",
+      "options": [
+        "Kıbrıs'ın adından",
+        "Kapadokya'dan",
+        "Bir Roma tanrısından",
+        "Küba'dan"
+      ],
+      "answerIndex": 0,
+      "explanation": "Ada eskiçağda bakır yataklarıyla ünlüydü; Romalılar \"Kıbrıs madeni\" derdi."
+    },
+    {
+      "id": "kkt-019",
+      "category": "history",
+      "difficulty": "medium",
+      "text": "Mitolojiye göre Kıbrıs kıyısında köpüklerden doğan tanrıça kimdir?",
+      "options": [
+        "Hera",
+        "Artemis",
+        "Athena",
+        "Afrodit"
+      ],
+      "answerIndex": 3,
+      "explanation": "Bu yüzden Kıbrıs \"Afrodit'in adası\" diye de anılır."
+    },
+    {
+      "id": "kkt-020",
+      "category": "history",
+      "difficulty": "hard",
+      "text": "Namık Kemal, hangi oyununun sahnelenmesinin ardından 1873'te Mağusa'ya sürüldü?",
+      "options": [
+        "Gülnihal",
+        "Akif Bey",
+        "Vatan yahut Silistre",
+        "Zavallı Çocuk"
+      ],
+      "answerIndex": 2,
+      "explanation": "Oyun seyirciyi coşturdu, birkaç gün sonra şairin gazetesi İbret kapatıldı. Sürgün 38 ay sürdü."
+    },
+    {
+      "id": "kkt-021",
+      "category": "places",
+      "difficulty": "easy",
+      "text": "Girne'nin simgesi olan tarihî yapı hangisidir?",
+      "options": [
+        "Büyük Han",
+        "Girne Kalesi",
+        "Selimiye Camisi",
+        "Othello Kalesi"
+      ],
+      "answerIndex": 1,
+      "explanation": "Kale, at nalı biçimli eski limanın yanındadır."
+    },
+    {
+      "id": "kkt-022",
+      "category": "places",
+      "difficulty": "medium",
+      "text": "Girne Kalesi'nde hangi müze bulunur?",
+      "options": [
+        "Oyuncak müzesi",
+        "Otomobil müzesi",
+        "Batık gemi müzesi",
+        "Zeytin müzesi"
+      ],
+      "answerIndex": 2,
+      "explanation": "Müzede yaklaşık 2300 yıllık bir ticaret gemisi sergilenir."
+    },
+    {
+      "id": "kkt-023",
+      "category": "places",
+      "difficulty": "hard",
+      "text": "Girne'deki batık gemide en çok ne bulundu?",
+      "options": [
+        "Top güllesi",
+        "Altın para",
+        "Cam bilezik",
+        "Amfora ve badem"
+      ],
+      "answerIndex": 3,
+      "explanation": "Gemi yaklaşık 400 amfora ve binlerce badem taşıyordu."
+    },
+    {
+      "id": "kkt-024",
+      "category": "places",
+      "difficulty": "hard",
+      "text": "Girne batığını 1965'te kim buldu?",
+      "options": [
+        "Bir dalgıç",
+        "Bir balıkçı çocuk",
+        "Bir arkeoloji öğrencisi",
+        "Bir İngiliz subayı"
+      ],
+      "answerIndex": 0,
+      "explanation": "Andreas Kariolou sünger toplarken gemiyi yaklaşık 33 metre derinde gördü."
+    },
+    {
+      "id": "kkt-025",
+      "category": "places",
+      "difficulty": "easy",
+      "text": "Girne'nin arkasında uzanan dağlar hangisidir?",
+      "options": [
+        "Toros Dağları",
+        "Beşparmak Dağları",
+        "Trodos Dağları",
+        "Kaz Dağları"
+      ],
+      "answerIndex": 1,
+      "explanation": "Adını, beş parmağa benzeyen zirvesinden alır."
+    },
+    {
+      "id": "kkt-026",
+      "category": "places",
+      "difficulty": "hard",
+      "text": "Bir söylenceye göre Beşparmak zirvesi hangi kahramanın el izidir?",
+      "options": [
+        "Köroğlu'nun",
+        "Aslan Yürekli Richard'ın",
+        "Bizans kahramanı Digenis'in",
+        "Herkül'ün"
+      ],
+      "answerIndex": 2,
+      "explanation": "Digenis'in Anadolu'dan denizi aşıp geldiği, sudan çıkarken dağa tutunduğu anlatılır. Zirvenin başka söylenceleri de vardır."
+    },
+    {
+      "id": "kkt-027",
+      "category": "places",
+      "difficulty": "medium",
+      "text": "Bellapais Manastırı hangi mimari üslubuyla ünlüdür?",
+      "options": [
+        "Osmanlı",
+        "Barok",
+        "Rönesans",
+        "Gotik"
+      ],
+      "answerIndex": 3,
+      "explanation": "Yapı 13. yüzyıldan kalmadır; 18 kemerli bir iç avlusu vardır ve yamaçtan denize bakar."
+    },
+    {
+      "id": "kkt-028",
+      "category": "places",
+      "difficulty": "hard",
+      "text": "Bellapais'te yaşayıp \"Bitter Lemons\" (Acı Limonlar) kitabını yazan İngiliz yazar kimdir?",
+      "options": [
+        "Lawrence Durrell",
+        "George Orwell",
+        "Graham Greene",
+        "Agatha Christie"
+      ],
+      "answerIndex": 0,
+      "explanation": "Durrell 1950'lerde köyde bir ev almıştı."
+    },
+    {
+      "id": "kkt-029",
+      "category": "places",
+      "difficulty": "hard",
+      "text": "Durrell'ın kitabıyla ünlenen, Bellapais'teki \"Tree of Idleness\" ne demektir?",
+      "options": [
+        "Şairler Ağacı",
+        "Âşıklar Ağacı",
+        "Dilek Ağacı",
+        "Tembellik Ağacı"
+      ],
+      "answerIndex": 3,
+      "explanation": "Gölgesinde oturanın çalışmaya zor döneceği anlatılır."
+    },
+    {
+      "id": "kkt-030",
+      "category": "places",
+      "difficulty": "medium",
+      "text": "Walt Disney'in masal şatolarına esin verdiği rivayet edilen Kıbrıs kalesi hangisidir?",
+      "options": [
+        "St. Hilarion",
+        "Buffavento",
+        "Othello",
+        "Kantara"
+      ],
+      "answerIndex": 0,
+      "explanation": "Bu yalnız yaygın bir söylentidir. Kalenin en yüksek noktası denizden 732 metre yukarıdadır."
+    },
+    {
+      "id": "kkt-031",
+      "category": "places",
+      "difficulty": "hard",
+      "text": "Beşparmaklar'daki üç dağ kalesinden en yükseği hangisidir?",
+      "options": [
+        "Girne",
+        "Kantara",
+        "Buffavento",
+        "St. Hilarion"
+      ],
+      "answerIndex": 2,
+      "explanation": "Adı İtalyancada \"rüzgârlara meydan okuyan\" gibi bir anlama gelir; 950 metre kadar yüksektedir."
+    },
+    {
+      "id": "kkt-032",
+      "category": "places",
+      "difficulty": "medium",
+      "text": "Mağusa'daki Othello Kalesi adını kimin eserinden alır?",
+      "options": [
+        "Dante'nin",
+        "Shakespeare'in",
+        "Homeros'un",
+        "Goethe'nin"
+      ],
+      "answerIndex": 1,
+      "explanation": "Othello oyununun büyük bölümü Kıbrıs'ta bir liman kentinde geçer."
+    },
+    {
+      "id": "kkt-033",
+      "category": "places",
+      "difficulty": "hard",
+      "text": "Othello Kalesi'nin kapısında hangi hayvanın kabartması vardır?",
+      "options": [
+        "At",
+        "Kartal",
+        "Yunus",
+        "Kanatlı aslan"
+      ],
+      "answerIndex": 3,
+      "explanation": "Kanatlı aslan, Venedik'in koruyucusu Aziz Markos'un simgesidir."
+    },
+    {
+      "id": "kkt-034",
+      "category": "places",
+      "difficulty": "medium",
+      "text": "Mağusa'daki Lala Mustafa Paşa Camisi eskiden neydi?",
+      "options": [
+        "Bir kervansaray",
+        "Aziz Nikolaos Katedrali",
+        "Bir saray",
+        "Bir tersane"
+      ],
+      "answerIndex": 1,
+      "explanation": "Lüzinyan kralları burada Kudüs kralı olarak taç giyerdi."
+    },
+    {
+      "id": "kkt-035",
+      "category": "places",
+      "difficulty": "hard",
+      "text": "Lala Mustafa Paşa Camisi'nin önündeki 700 yılı aşkın ağaç hangi türdendir?",
+      "options": [
+        "Servi",
+        "Zeytin",
+        "Cümbez (firavun inciri)",
+        "Çınar"
+      ],
+      "answerIndex": 2,
+      "explanation": "Katedralin yapımına başlanırken dikildiği söylenir; adanın yaşayan en yaşlı ağacı sayılır."
+    },
+    {
+      "id": "kkt-036",
+      "category": "places",
+      "difficulty": "medium",
+      "text": "Lefkoşa'daki Selimiye Camisi eskiden hangi katedraldi?",
+      "options": [
+        "Aya Sofya",
+        "Aziz Petrus",
+        "Notre Dame",
+        "Aziz Nikolaos"
+      ],
+      "answerIndex": 0,
+      "explanation": "Yapımı 13. yüzyılda başladı; Lüzinyan kralları burada Kıbrıs kralı olarak taç giyerdi."
+    },
+    {
+      "id": "kkt-037",
+      "category": "places",
+      "difficulty": "medium",
+      "text": "Ledra Caddesi'ni Lefkoşa'nın kuzeyine bağlayan yaya geçişine Türkçede ne ad verilir?",
+      "options": [
+        "Lokmacı Kapısı",
+        "Girne Kapısı",
+        "Mağusa Kapısı",
+        "Metehan Kapısı"
+      ],
+      "answerIndex": 0,
+      "explanation": "Geçiş 3 Nisan 2008'de açıldı. Geçerken kimlik kontrolü yapılır."
+    },
+    {
+      "id": "kkt-038",
+      "category": "places",
+      "difficulty": "medium",
+      "text": "Lefkoşa'daki Büyük Han hangi dönemde yapıldı?",
+      "options": [
+        "Lüzinyan",
+        "Venedik",
+        "Osmanlı",
+        "İngiliz"
+      ],
+      "answerIndex": 2,
+      "explanation": "Han 1572'de yapıldı; bugün el işi dükkânları ve kafeler var."
+    },
+    {
+      "id": "kkt-039",
+      "category": "places",
+      "difficulty": "hard",
+      "text": "Büyük Han'ın avlusunun ortasında ne bulunur?",
+      "options": [
+        "Bir saat kulesi",
+        "Bir kuyu ve aslan heykeli",
+        "Bir çınar",
+        "Sekizgen küçük bir mescit"
+      ],
+      "answerIndex": 3,
+      "explanation": "Mescit sütunların üstünde durur, altında bir şadırvan vardır."
+    },
+    {
+      "id": "kkt-040",
+      "category": "places",
+      "difficulty": "hard",
+      "text": "Lefkoşa'nın Venedik surlarında kaç burç vardır?",
+      "options": [
+        "20",
+        "11",
+        "8",
+        "5"
+      ],
+      "answerIndex": 1,
+      "explanation": "Daire biçimindeki surlar 1567–1570 arasında yapıldı; üç kapısı vardır."
+    },
+    {
+      "id": "kkt-041",
+      "category": "places",
+      "difficulty": "medium",
+      "text": "Lefkoşa surlarının kuzeydeki tarihî kapısı hangisidir?",
+      "options": [
+        "Mağusa Kapısı",
+        "Girne Kapısı",
+        "Lokmacı Kapısı",
+        "Baf Kapısı"
+      ],
+      "answerIndex": 1,
+      "explanation": "Surların öbür iki tarihî kapısı batıdaki Baf ve doğudaki Mağusa kapılarıdır."
+    },
+    {
+      "id": "kkt-042",
+      "category": "places",
+      "difficulty": "hard",
+      "text": "Lefkoşa'daki, Salamis'ten getirildiği düşünülen Venedik Sütunu hangi meydandadır?",
+      "options": [
+        "İnönü Meydanı",
+        "Selimiye Meydanı",
+        "Atatürk Meydanı",
+        "Namık Kemal Meydanı"
+      ],
+      "answerIndex": 2,
+      "explanation": "Meydan Sarayönü diye de bilinir. Granit sütunun üstünde bir zamanlar Venedik aslanı vardı."
+    },
+    {
+      "id": "kkt-043",
+      "category": "places",
+      "difficulty": "medium",
+      "text": "Mağusa'nın yıllarca kapalı kalan sahil bölgesi hangisidir?",
+      "options": [
+        "Lapta",
+        "Alagadi",
+        "Karşıyaka",
+        "Maraş"
+      ],
+      "answerIndex": 3,
+      "explanation": "Bir bölümü Ekim 2020'de ziyarete açıldı."
+    },
+    {
+      "id": "kkt-044",
+      "category": "places",
+      "difficulty": "medium",
+      "text": "St. Barnabas Manastırı bugün ne olarak gezilir?",
+      "options": [
+        "İkon ve arkeoloji müzesi",
+        "Kütüphane",
+        "Otel",
+        "Okul"
+      ],
+      "answerIndex": 0,
+      "explanation": "Aziz Barnabas, Salamis doğumlu olduğuna inanılan ve Kıbrıs'ın koruyucusu sayılan azizdir."
+    },
+    {
+      "id": "kkt-045",
+      "category": "places",
+      "difficulty": "medium",
+      "text": "Karpaz'ın ucundaki ünlü manastır hangisidir?",
+      "options": [
+        "St. Mamas",
+        "Sourp Magar",
+        "Apostolos Andreas",
+        "Bellapais"
+      ],
+      "answerIndex": 2,
+      "explanation": "Adadaki iki toplum için de kutsal sayılır; onarımını iki toplum birlikte finanse etti."
+    },
+    {
+      "id": "kkt-046",
+      "category": "places",
+      "difficulty": "hard",
+      "text": "Güzelyurt'ta kilisesi bulunan St. Mamas, ikonalarda hangi hayvanın sırtında görülür?",
+      "options": [
+        "Devenin",
+        "Eşeğin",
+        "Atın",
+        "Aslanın"
+      ],
+      "answerIndex": 3,
+      "explanation": "Efsaneye göre kente aslan sırtında girince ömür boyu vergiden muaf tutuldu."
+    },
+    {
+      "id": "kkt-047",
+      "category": "places",
+      "difficulty": "medium",
+      "text": "Çamlıbel yakınındaki, gizli geçitleriyle anlatılan villa hangisidir?",
+      "options": [
+        "Mavi Köşk",
+        "Kırmızı Yalı",
+        "Beyaz Saray",
+        "Yeşil Konak"
+      ],
+      "answerIndex": 0,
+      "explanation": "Köşkü 1950'lerde Makarios'un avukatı Paulo Paolides'in yaptırdığı anlatılır."
+    },
+    {
+      "id": "kkt-048",
+      "category": "nature",
+      "difficulty": "easy",
+      "text": "Kıbrıs, Akdeniz'in kaçıncı büyük adasıdır?",
+      "options": [
+        "İkinci",
+        "Üçüncü",
+        "Beşinci",
+        "Birinci"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sicilya ve Sardinya'dan sonra gelir."
+    },
+    {
+      "id": "kkt-049",
+      "category": "nature",
+      "difficulty": "easy",
+      "text": "Karpaz'da serbestçe dolaşan ünlü hayvanlar hangileridir?",
+      "options": [
+        "Midilliler",
+        "Geyikler",
+        "Eşekler",
+        "Develer"
+      ],
+      "answerIndex": 2,
+      "explanation": "Yabani yaşayan eşekler, arabaların camına kadar yaklaşır."
+    },
+    {
+      "id": "kkt-050",
+      "category": "nature",
+      "difficulty": "medium",
+      "text": "Alagadi (Alakadı) Plajı hangi hayvanın yuvalama yeriyle ünlüdür?",
+      "options": [
+        "Fok",
+        "Pelikan",
+        "Flamingo",
+        "Deniz kaplumbağası"
+      ],
+      "answerIndex": 3,
+      "explanation": "Yeşil kaplumbağa ve caretta caretta yazın buraya yumurtlar."
+    },
+    {
+      "id": "kkt-051",
+      "category": "nature",
+      "difficulty": "medium",
+      "text": "Kıbrıs'ın kuzeydoğu ucundaki burun hangisidir?",
+      "options": [
+        "Kormakiti Burnu",
+        "Zafer Burnu",
+        "Greko Burnu",
+        "Gata Burnu"
+      ],
+      "answerIndex": 1,
+      "explanation": "Karpaz Yarımadası'nın ucundadır; öbür adı Apostolos Andreas Burnu'dur."
+    },
+    {
+      "id": "kkt-052",
+      "category": "nature",
+      "difficulty": "easy",
+      "text": "Karpaz'daki kilometrelerce uzanan ünlü kumsal hangisidir?",
+      "options": [
+        "Altın Kumsal",
+        "Alagadi",
+        "Escape Beach",
+        "Glapsides"
+      ],
+      "answerIndex": 0,
+      "explanation": "Nangomi Koyu'ndaki kumsal (Golden Beach) kaplumbağaların da yuvalama alanıdır."
+    },
+    {
+      "id": "kkt-053",
+      "category": "nature",
+      "difficulty": "medium",
+      "text": "Kıbrıs'ta yetişen endemik Medoş lalesi ne renktir?",
+      "options": [
+        "Koyu kırmızı",
+        "Beyaz",
+        "Sarı",
+        "Turuncu"
+      ],
+      "answerIndex": 0,
+      "explanation": "Tulipa cypria mart ve nisanda açar; Tepebaşı köyünde festivali yapılır."
+    },
+    {
+      "id": "kkt-054",
+      "category": "nature",
+      "difficulty": "medium",
+      "text": "Güzelyurt en çok hangi ürünüyle bilinir?",
+      "options": [
+        "Fındık",
+        "Portakal",
+        "Muz",
+        "Üzüm"
+      ],
+      "answerIndex": 1,
+      "explanation": "İlçede her yıl portakal festivali yapılır."
+    },
+    {
+      "id": "kkt-055",
+      "category": "nature",
+      "difficulty": "hard",
+      "text": "Lefke, narenciyenin yanında hangi meyveyle ünlüdür?",
+      "options": [
+        "Mango",
+        "Kivi",
+        "Hurma",
+        "Ananas"
+      ],
+      "answerIndex": 2,
+      "explanation": "Lefke Hurma Festivali de düzenlenir; ilçenin eski bakır madenciliği de bilinir."
+    },
+    {
+      "id": "kkt-056",
+      "category": "nature",
+      "difficulty": "medium",
+      "text": "Türkiye'den Kuzey Kıbrıs'a denizin altından ne taşınır?",
+      "options": [
+        "Petrol",
+        "Buğday",
+        "Doğal gaz",
+        "İçme ve sulama suyu"
+      ],
+      "answerIndex": 3,
+      "explanation": "Boru hattı 2015'te açıldı; Anamur'daki barajdan gelen su Geçitköy barajına dökülür."
+    },
+    {
+      "id": "kkt-057",
+      "category": "nature",
+      "difficulty": "hard",
+      "text": "Denizaltı su hattındaki borular nasıl durur?",
+      "options": [
+        "Köprü üstünde",
+        "Suyun içinde askıda",
+        "Yüzeyde şamandırada",
+        "Deniz dibine gömülü"
+      ],
+      "answerIndex": 1,
+      "explanation": "Borular yaklaşık 250 metre derinde, dibe halatlarla bağlı olarak asılı durur."
+    },
+    {
+      "id": "kkt-058",
+      "category": "nature",
+      "difficulty": "hard",
+      "text": "Trodos ile Beşparmak Dağları arasındaki geniş ovanın adı nedir?",
+      "options": [
+        "Mesarya",
+        "Konya",
+        "Çukurova",
+        "Amik"
+      ],
+      "answerIndex": 0,
+      "explanation": "Ovanın adı Yunancada \"dağların arası\" demektir; adanın önemli tarım bölgesidir."
+    },
+    {
+      "id": "kkt-059",
+      "category": "nature",
+      "difficulty": "hard",
+      "text": "Türkiye kıyısı, Kıbrıs'a en yakın yerinden yaklaşık kaç kilometredir?",
+      "options": [
+        "150",
+        "300",
+        "20",
+        "70"
+      ],
+      "answerIndex": 3,
+      "explanation": "Açık havada Girne'den Toroslar görülebilir."
+    },
+    {
+      "id": "kkt-060",
+      "category": "nature",
+      "difficulty": "hard",
+      "text": "Kışın Mağusa çevresindeki göletlere hangi pembe kuşlar gelir?",
+      "options": [
+        "Papağanlar",
+        "Turnalar",
+        "Flamingolar",
+        "Pelikanlar"
+      ],
+      "answerIndex": 2,
+      "explanation": "Gülseren Göleti'nde su varsa kasım-mayıs arasında görülebilirler; bazıları göç yolunda adada mola verir."
+    },
+    {
+      "id": "kkt-061",
+      "category": "food",
+      "difficulty": "easy",
+      "text": "Izgarada erimeden kızaran ünlü Kıbrıs peyniri hangisidir?",
+      "options": [
+        "Kaşar",
+        "Hellim",
+        "Lor",
+        "Tulum"
+      ],
+      "answerIndex": 1,
+      "explanation": "Koyun, keçi ve inek sütünden yapılır; naneyle saklanır."
+    },
+    {
+      "id": "kkt-062",
+      "category": "food",
+      "difficulty": "hard",
+      "text": "Hellim, AB'nin hangi korumasını aldı?",
+      "options": [
+        "Menşe adı (PDO)",
+        "Dünya mirası",
+        "Patent",
+        "Marka yasağı"
+      ],
+      "answerIndex": 0,
+      "explanation": "Tescil 2021'de \"Χαλλούμι / Halloumi / Hellim\" adıyla yapıldı."
+    },
+    {
+      "id": "kkt-063",
+      "category": "food",
+      "difficulty": "easy",
+      "text": "Şeftali kebabının içinde şeftali var mıdır?",
+      "options": [
+        "Evet, dilimlenmiş",
+        "Evet, reçel olarak",
+        "Yalnız sosunda",
+        "Hayır, kıyma vardır"
+      ],
+      "answerIndex": 3,
+      "explanation": "Kıyma, kuzu gömleğine (iç yağı zarına) sarılıp ızgarada pişirilir."
+    },
+    {
+      "id": "kkt-064",
+      "category": "food",
+      "difficulty": "medium",
+      "text": "Şeftali kebabı neye sarılır?",
+      "options": [
+        "Lahana yaprağına",
+        "Yufkaya",
+        "Kuzu iç yağı zarına (gömlek)",
+        "Asma yaprağına"
+      ],
+      "answerIndex": 2,
+      "explanation": "Adının \"Şef Ali\"den geldiği anlatılır ama bu kesin değildir."
+    },
+    {
+      "id": "kkt-065",
+      "category": "food",
+      "difficulty": "medium",
+      "text": "Molehiya yemeğinin ana malzemesi nedir?",
+      "options": [
+        "Mantar",
+        "Bulgur",
+        "Kurutulmuş molehiya yaprağı",
+        "Taze fasulye"
+      ],
+      "answerIndex": 2,
+      "explanation": "Tavuk ya da kuzu etiyle ve limonla pişirilir; bitki Mısır'da da çok sevilir."
+    },
+    {
+      "id": "kkt-066",
+      "category": "food",
+      "difficulty": "medium",
+      "text": "Kolokas nedir?",
+      "options": [
+        "Bir peynir",
+        "Bir ekmek",
+        "Bir balık",
+        "Patatese benzer bir kök sebze"
+      ],
+      "answerIndex": 3,
+      "explanation": "Tropik kökenli gölevez bitkisidir; kerevizle ve etle pişirilir."
+    },
+    {
+      "id": "kkt-067",
+      "category": "food",
+      "difficulty": "medium",
+      "text": "Kolokas bitkisinin kızartılarak yenen yavru yumrularına ne denir?",
+      "options": [
+        "Bullez",
+        "Verigo",
+        "Gabbar",
+        "Pirohu"
+      ],
+      "answerIndex": 0,
+      "explanation": "Bullez uzun ve incedir; az ateşte yavaş yavaş kızartılır."
+    },
+    {
+      "id": "kkt-068",
+      "category": "food",
+      "difficulty": "medium",
+      "text": "Kıbrıs usulü kırma yeşil zeytine ne denir?",
+      "options": [
+        "Golyandro",
+        "Çakıstes",
+        "Lalangı",
+        "Hellim"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sarımsak, limon, zeytinyağı ve dövülmüş kişniş tohumuyla tatlandırılır."
+    },
+    {
+      "id": "kkt-069",
+      "category": "food",
+      "difficulty": "medium",
+      "text": "Pilavuna nedir?",
+      "options": [
+        "Balık çorbası",
+        "Hellimli, üzümlü çörek",
+        "Et yemeği",
+        "Pirinç pilavı"
+      ],
+      "answerIndex": 1,
+      "explanation": "Hellim, kuru üzüm ve naneli harç hamura konur; üstüne yumurta sürülüp fırınlanır."
+    },
+    {
+      "id": "kkt-070",
+      "category": "food",
+      "difficulty": "hard",
+      "text": "\"Magarına bulli\" ne demektir?",
+      "options": [
+        "Mercimek çorbası",
+        "Balıklı pilav",
+        "Etli börek",
+        "Tavuklu makarna"
+      ],
+      "answerIndex": 3,
+      "explanation": "Makarna tavuk suyunda haşlanır, üstüne hellim ve kuru nane serpilir."
+    },
+    {
+      "id": "kkt-071",
+      "category": "food",
+      "difficulty": "hard",
+      "text": "\"Pirohu\" nedir?",
+      "options": [
+        "Peynirli mantı",
+        "Kuru fasulye",
+        "Tahinli tatlı",
+        "Izgara et"
+      ],
+      "answerIndex": 0,
+      "explanation": "İçine lor ya da nor ve nane konur, üstüne hellim rendelenir."
+    },
+    {
+      "id": "kkt-072",
+      "category": "food",
+      "difficulty": "medium",
+      "text": "Kıbrıs mezesi \"samarella\" nedir?",
+      "options": [
+        "Yoğurtlu patlıcan",
+        "Kızarmış balık",
+        "Tuzlanıp kurutulmuş et",
+        "Bulgur salatası"
+      ],
+      "answerIndex": 2,
+      "explanation": "Keçi ya da kuzu eti kekiklenerek güneşte kurutulur."
+    },
+    {
+      "id": "kkt-073",
+      "category": "food",
+      "difficulty": "medium",
+      "text": "Kıbrıs'ta \"ceviz macunu\" neyden yapılır?",
+      "options": [
+        "Yeşil, olgunlaşmamış cevizden",
+        "Ceviz yaprağından",
+        "Ceviz ezmesinden",
+        "Kavrulmuş cevizden"
+      ],
+      "answerIndex": 0,
+      "explanation": "Kabuğu sertleşmeden toplanan ceviz, şurupta kaynatılır."
+    },
+    {
+      "id": "kkt-074",
+      "category": "food",
+      "difficulty": "medium",
+      "text": "Üzüm suyuyla yapılan, ipe dizili cevizli ya da bademli tatlı hangisidir?",
+      "options": [
+        "Şamişi",
+        "Lokma",
+        "Üzüm sucuğu",
+        "Ekmek kadayıfı"
+      ],
+      "answerIndex": 2,
+      "explanation": "İpe dizili bademler, koyulaştırılmış üzüm suyuna batırılıp kurutulur."
+    },
+    {
+      "id": "kkt-075",
+      "category": "food",
+      "difficulty": "hard",
+      "text": "\"Şamişi\" tatlısının içinde ne vardır?",
+      "options": [
+        "Hurma",
+        "İrmik muhallebisi",
+        "Ceviz",
+        "Peynir"
+      ],
+      "answerIndex": 1,
+      "explanation": "İnce hamur doldurulup kızartılır, üstüne pudra şekeri serpilir."
+    },
+    {
+      "id": "kkt-076",
+      "category": "food",
+      "difficulty": "medium",
+      "text": "\"Zivaniya\" nedir?",
+      "options": [
+        "Limonlu gazoz",
+        "Nane çayı",
+        "Keçi sütü",
+        "Üzüm posasından damıtılan içki"
+      ],
+      "answerIndex": 3,
+      "explanation": "Alkollü, sert ve renksizdir; geleneksel olarak ovma için de kullanılırdı."
+    },
+    {
+      "id": "kkt-077",
+      "category": "food",
+      "difficulty": "medium",
+      "text": "Kıbrıs'a özgü \"brandy sour\" kokteylinin ekşisi neyden gelir?",
+      "options": [
+        "Nardan",
+        "Limondan",
+        "Yoğurttan",
+        "Sirkeden"
+      ],
+      "answerIndex": 1,
+      "explanation": "Alkollüdür; 1930'larda Trodos'taki bir otelde Mısır Kralı Faruk için hazırlandığı anlatılır."
+    },
+    {
+      "id": "kkt-078",
+      "category": "food",
+      "difficulty": "hard",
+      "text": "\"Verigo\" Kıbrıs'ta neyin adıdır?",
+      "options": [
+        "Bir üzüm",
+        "Bir balık",
+        "Bir çiçek",
+        "Bir ekmek"
+      ],
+      "answerIndex": 0,
+      "explanation": "İri taneli, hafif tatlı bir üzümdür; pazarlarda satılır."
+    },
+    {
+      "id": "kkt-079",
+      "category": "food",
+      "difficulty": "hard",
+      "text": "Kıbrıs Türkçesinde \"gabbar\" nedir?",
+      "options": [
+        "Karpuz",
+        "Kabak",
+        "Kekik",
+        "Kapari"
+      ],
+      "answerIndex": 3,
+      "explanation": "Turşusu yapılan dikenli dallar meze sofrasında yer alır."
+    },
+    {
+      "id": "kkt-080",
+      "category": "food",
+      "difficulty": "hard",
+      "text": "\"Garavolli\" nedir?",
+      "options": [
+        "Karides",
+        "Midye",
+        "Salyangoz",
+        "Kurbağa"
+      ],
+      "answerIndex": 2,
+      "explanation": "Kıbrıs'ta salyangoza verilen yöresel addır; daha çok meze olarak yenir."
+    },
+    {
+      "id": "kkt-081",
+      "category": "food",
+      "difficulty": "hard",
+      "text": "Kıbrıs'ta \"golyandro\" hangi otun adıdır?",
+      "options": [
+        "Kişniş",
+        "Roka",
+        "Maydanoz",
+        "Dereotu"
+      ],
+      "answerIndex": 0,
+      "explanation": "Taze yaprağı salataya, tohumu çakısteze konur."
+    },
+    {
+      "id": "kkt-082",
+      "category": "life",
+      "difficulty": "easy",
+      "text": "Kuzey Kıbrıs'ta trafik hangi taraftan akar?",
+      "options": [
+        "Şehirde sağdan, köyde soldan",
+        "Sağdan",
+        "Yalnız Girne'de soldan",
+        "Soldan"
+      ],
+      "answerIndex": 3,
+      "explanation": "İngiliz döneminden kalmadır; direksiyon da çoğu araçta sağdadır."
+    },
+    {
+      "id": "kkt-083",
+      "category": "life",
+      "difficulty": "medium",
+      "text": "Kuzey Kıbrıs'ta hangi tip priz yaygındır?",
+      "options": [
+        "Türkiye'dekiyle aynı",
+        "İngiliz tipi üç uçlu",
+        "Amerikan tipi",
+        "İtalyan tipi"
+      ],
+      "answerIndex": 1,
+      "explanation": "Türkiye'den gelen fişler için adaptör gerekir."
+    },
+    {
+      "id": "kkt-084",
+      "category": "life",
+      "difficulty": "easy",
+      "text": "Kuzey Kıbrıs'ta hangi para birimi kullanılır?",
+      "options": [
+        "Kıbrıs lirası",
+        "Euro",
+        "Türk lirası",
+        "Dinar"
+      ],
+      "answerIndex": 2,
+      "explanation": "Turistik yerlerde euro ve sterlin de kabul edilebilir."
+    },
+    {
+      "id": "kkt-085",
+      "category": "life",
+      "difficulty": "medium",
+      "text": "Kuzey Kıbrıs'ın ana havalimanı hangisidir?",
+      "options": [
+        "Larnaka",
+        "Ercan",
+        "Baf",
+        "Geçitkale"
+      ],
+      "answerIndex": 1,
+      "explanation": "Lefkoşa yakınındadır; yeni terminali 2023'te açıldı."
+    },
+    {
+      "id": "kkt-086",
+      "category": "life",
+      "difficulty": "medium",
+      "text": "KKTC'de sabit telefonların alan kodu hangisidir?",
+      "options": [
+        "322",
+        "242",
+        "212",
+        "392"
+      ],
+      "answerIndex": 3,
+      "explanation": "Uluslararası aramada +90 392 çevrilir; cep telefonlarının kodları farklıdır."
+    },
+    {
+      "id": "kkt-087",
+      "category": "life",
+      "difficulty": "hard",
+      "text": "Güneydeki Lefkara köyünden bütün adaya yayılan ünlü el işi nedir?",
+      "options": [
+        "Telkâri",
+        "Halı",
+        "Lefkara işi (beyaz iş)",
+        "Çini"
+      ],
+      "answerIndex": 2,
+      "explanation": "Söylenceye göre Leonardo da Vinci de bir örtü almıştır; UNESCO listesine 2009'da girdi."
+    },
+    {
+      "id": "kkt-088",
+      "category": "life",
+      "difficulty": "hard",
+      "text": "Kıbrıslı Türklerin el sanatlarından \"koza işi\" neyle yapılır?",
+      "options": [
+        "İpekböceği kozasıyla",
+        "Deniz kabuğuyla",
+        "Çam kozalağıyla",
+        "Pamukla"
+      ],
+      "answerIndex": 0,
+      "explanation": "Kozalar açılıp düzleştirilir, şekiller kesilir ve kumaşın üstüne dikilir."
+    },
+    {
+      "id": "kkt-089",
+      "category": "life",
+      "difficulty": "medium",
+      "text": "Kıbrıs Türkçesinde \"napan?\" ne demektir?",
+      "options": [
+        "Ne yapıyorsun?",
+        "Nerede kaldın?",
+        "Kaç para?",
+        "Adın ne?"
+      ],
+      "answerIndex": 0,
+      "explanation": "Günlük konuşmada selamlaşma yerine de geçer."
+    },
+    {
+      "id": "kkt-090",
+      "category": "life",
+      "difficulty": "medium",
+      "text": "KKTC'nin ilk devlet üniversitesi olan Doğu Akdeniz Üniversitesi nerededir?",
+      "options": [
+        "Lefke",
+        "Gazimağusa",
+        "İskele",
+        "Girne"
+      ],
+      "answerIndex": 1,
+      "explanation": "Okul 1979'da yüksek teknoloji enstitüsü olarak eğitime başladı, 1986'da üniversite oldu."
+    },
+    {
+      "id": "kkt-091",
+      "category": "life",
+      "difficulty": "hard",
+      "text": "Kuzey Kıbrıs'ta tasarlanan elektrikli otomobilin adı nedir?",
+      "options": [
+        "Togg",
+        "Devrim",
+        "Günsel",
+        "Anadol"
+      ],
+      "answerIndex": 2,
+      "explanation": "Araç, Yakın Doğu Üniversitesi'nin girişimiyle geliştirildi; ilk modeli B9, 2020'de tanıtıldı."
+    },
+    {
+      "id": "kkt-092",
+      "category": "life",
+      "difficulty": "medium",
+      "text": "KKTC bayrağında iki kırmızı şeridin arasında ne vardır?",
+      "options": [
+        "Ada haritası",
+        "Güneş",
+        "Zeytin dalı",
+        "Kırmızı ay yıldız"
+      ],
+      "answerIndex": 3,
+      "explanation": "Zemin beyazdır; bayrak 1984'te kabul edildi."
+    },
+    {
+      "id": "kkt-093",
+      "category": "life",
+      "difficulty": "medium",
+      "text": "Kuzey Kıbrıs kaç ilçeye ayrılır?",
+      "options": [
+        "4",
+        "12",
+        "10",
+        "6"
+      ],
+      "answerIndex": 3,
+      "explanation": "Lefkoşa, Gazimağusa, Girne, Güzelyurt, İskele ve Lefke."
+    },
+    {
+      "id": "kkt-094",
+      "category": "life",
+      "difficulty": "hard",
+      "text": "Dünyanın en eski evcil kedi izlerinden biri Kıbrıs'ta nerede bulundu?",
+      "options": [
+        "Bir gemi enkazında",
+        "İnsanla birlikte gömülü bir mezarda",
+        "Bir mağara resminde",
+        "Bir sarayın mutfağında"
+      ],
+      "answerIndex": 1,
+      "explanation": "Şillurokambos'taki mezar yaklaşık 9500 yıllıktır."
+    },
+    {
+      "id": "kkt-095",
+      "category": "life",
+      "difficulty": "hard",
+      "text": "Osmanlı sadrazamı olan Lefkoşa doğumlu devlet adamı kimdir?",
+      "options": [
+        "Talat Paşa",
+        "Ali Paşa",
+        "Kâmil Paşa",
+        "Mithat Paşa"
+      ],
+      "answerIndex": 2,
+      "explanation": "Kıbrıslı Kâmil Paşa birkaç kez sadrazam oldu; mezarı Arabahmet Camisi'nin avlusundadır."
+    }
+  ],
+  "predictionTemplates": [
+    {
+      "id": "hotel-floor",
+      "type": "number",
+      "text": "Odamız kaçıncı katta olacak?",
+      "unit": "kat",
+      "step": 1,
+      "params": {
+        "min": {
+          "key": "minFloor",
+          "label": "En alt kat"
+        },
+        "max": {
+          "key": "maxFloor",
+          "label": "En üst kat"
+        }
+      }
+    },
+    {
+      "id": "flight-delay",
+      "type": "number",
+      "text": "Uçak planlanan saatten kaç dakika geç kalkacak? (Zamanında veya erken kalkarsa 0)",
+      "unit": "dk",
+      "format": "duration",
+      "min": 0,
+      "max": 600,
+      "step": 1
+    },
+    {
+      "id": "landing-temperature",
+      "type": "number",
+      "text": "Ercan'a indiğimizde hava kaç derece olacak?",
+      "unit": "°C",
+      "min": -5,
+      "max": 50,
+      "step": 1
+    },
+    {
+      "id": "baggage-wait",
+      "type": "number",
+      "text": "İlk bavulumuz inişten kaç dakika sonra elimizde olacak?",
+      "unit": "dk",
+      "format": "duration",
+      "min": 0,
+      "max": 240,
+      "step": 1
+    },
+    {
+      "id": "first-day-steps",
+      "type": "number",
+      "text": "İlk tam gün en çok yürüyenimiz kaç adım atacak?",
+      "unit": "adım",
+      "min": 0,
+      "max": 60000,
+      "step": 100
+    },
+    {
+      "id": "karpaz-donkeys",
+      "type": "number",
+      "text": "Gezi boyunca kaç eşek göreceğiz?",
+      "unit": "adet",
+      "min": 0,
+      "max": 200,
+      "step": 1
+    },
+    {
+      "id": "hellim-meals",
+      "type": "number",
+      "text": "Gezi boyunca kaç öğünde hellim yiyeceğiz?",
+      "unit": "öğün",
+      "min": 0,
+      "max": 40,
+      "step": 1
+    },
+    {
+      "id": "cats-in-a-day",
+      "type": "number",
+      "text": "İlk tam gün sokakta kaç kedi göreceğiz?",
+      "unit": "adet",
+      "min": 0,
+      "max": 200,
+      "step": 1
+    },
+    {
+      "id": "sea-temperature",
+      "type": "number",
+      "text": "Denize ilk girişimizde su kaç derece olacak?",
+      "unit": "°C",
+      "min": 10,
+      "max": 35,
+      "step": 1
+    },
+    {
+      "id": "wrong-side",
+      "type": "number",
+      "text": "Kaç kez arabanın yanlış tarafına bineceğiz?",
+      "unit": "kez",
+      "min": 0,
+      "max": 30,
+      "step": 1
+    },
+    {
+      "id": "souvenir-count",
+      "type": "number",
+      "text": "Dönüşte bavulda toplam kaç hediyelik olacak?",
+      "unit": "adet",
+      "min": 0,
+      "max": 100,
+      "step": 1
+    },
+    {
+      "id": "first-local-dish",
+      "type": "choice",
+      "text": "İlk yiyeceğimiz Kıbrıs lezzeti hangisi olacak?",
+      "options": [
+        "Hellim",
+        "Şeftali kebabı",
+        "Molehiya",
+        "Kolokas",
+        "Pilavuna",
+        "Diğer"
+      ]
+    },
+    {
+      "id": "favourite-place",
+      "type": "choice",
+      "text": "Gezinin sonunda en sevdiğimiz yer neresi olacak?",
+      "options": [
+        "Girne Limanı",
+        "Karpaz",
+        "Mağusa surları",
+        "Bellapais",
+        "Lefkoşa",
+        "Diğer"
+      ]
+    }
+  ]
+}

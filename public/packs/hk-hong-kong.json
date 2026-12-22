@@ -1,0 +1,1524 @@
+{
+  "schemaVersion": 1,
+  "id": "hk-hong-kong",
+  "title": "Hong Kong",
+  "country": "HK",
+  "city": "Hong Kong",
+  "cityId": "hong-kong",
+  "version": 1,
+  "updatedAt": "2026-12-23",
+  "categories": [
+    {
+      "id": "history",
+      "label": "Tarih"
+    },
+    {
+      "id": "geography",
+      "label": "Coğrafya"
+    },
+    {
+      "id": "food",
+      "label": "Yemek"
+    },
+    {
+      "id": "culture",
+      "label": "Kültür"
+    },
+    {
+      "id": "city",
+      "label": "Şehir hayatı"
+    }
+  ],
+  "questions": [
+    {
+      "id": "hkg-001",
+      "category": "history",
+      "difficulty": "easy",
+      "text": "Hong Kong 1997'ye kadar hangi ülkenin yönetimindeydi?",
+      "options": [
+        "Fransa",
+        "Hollanda",
+        "Portekiz",
+        "Birleşik Krallık"
+      ],
+      "answerIndex": 3,
+      "explanation": "Yönetim 1 Temmuz 1997'de Çin'e devredildi."
+    },
+    {
+      "id": "hkg-002",
+      "category": "history",
+      "difficulty": "medium",
+      "text": "Hong Kong Çin'e hangi gün devredildi?",
+      "options": [
+        "1 Ocak 2000",
+        "20 Aralık 1999",
+        "1 Temmuz 1997",
+        "1 Ekim 1997"
+      ],
+      "answerIndex": 2,
+      "explanation": "1 Temmuz, Hong Kong'da resmî tatildir. 20 Aralık 1999 ise Makao'nun devir günüdür."
+    },
+    {
+      "id": "hkg-003",
+      "category": "history",
+      "difficulty": "medium",
+      "text": "Hong Kong Adası hangi savaşın sonunda İngiltere'ye bırakıldı?",
+      "options": [
+        "Birinci Afyon Savaşı",
+        "Birinci Dünya Savaşı",
+        "Boxer Ayaklanması",
+        "Kırım Savaşı"
+      ],
+      "answerIndex": 0,
+      "explanation": "Ada, 1842 tarihli Nanking Antlaşması'yla devredildi."
+    },
+    {
+      "id": "hkg-004",
+      "category": "history",
+      "difficulty": "hard",
+      "text": "Yeni Topraklar 1898'de İngiltere'ye kaç yıllığına kiralandı?",
+      "options": [
+        "75",
+        "99",
+        "150",
+        "50"
+      ],
+      "answerIndex": 1,
+      "explanation": "Kiranın bitişi, 1997 devrinin de tarihini belirledi."
+    },
+    {
+      "id": "hkg-005",
+      "category": "history",
+      "difficulty": "hard",
+      "text": "Hong Kong'un son İngiliz valisi kimdi?",
+      "options": [
+        "Henry Pottinger",
+        "David Wilson",
+        "Chris Patten",
+        "Murray MacLehose"
+      ],
+      "answerIndex": 2,
+      "explanation": "İlk vali Henry Pottinger'dı; Patten 1992–1997 arasında görev yaptı."
+    },
+    {
+      "id": "hkg-006",
+      "category": "history",
+      "difficulty": "medium",
+      "text": "İkinci Dünya Savaşı'nda Hong Kong'u hangi ülke işgal etti?",
+      "options": [
+        "Japonya",
+        "İtalya",
+        "Sovyetler Birliği",
+        "Almanya"
+      ],
+      "answerIndex": 0,
+      "explanation": "İşgal, Noel günü 1941'den Ağustos 1945'e kadar sürdü."
+    },
+    {
+      "id": "hkg-007",
+      "category": "history",
+      "difficulty": "hard",
+      "text": "İngiliz garnizonunun teslim olduğu 25 Aralık 1941, Hong Kong'da hangi adla anılır?",
+      "options": [
+        "Kanlı Pazar",
+        "Sessiz Gün",
+        "Uzun Gece",
+        "Kara Noel"
+      ],
+      "answerIndex": 3,
+      "explanation": "Japon saldırısı 8 Aralık'ta başlamıştı; savunma yaklaşık iki buçuk hafta dayandı."
+    },
+    {
+      "id": "hkg-008",
+      "category": "history",
+      "difficulty": "medium",
+      "text": "\"Hong Kong\" adı Kantoncada ne anlama gelir?",
+      "options": [
+        "Yüksek tepe",
+        "Hoş kokulu liman",
+        "Altın ada",
+        "Dokuz ejderha"
+      ],
+      "answerIndex": 1,
+      "explanation": "Adın, bir zamanlar buradan geçen tütsü ticaretinden geldiği düşünülür."
+    },
+    {
+      "id": "hkg-009",
+      "category": "history",
+      "difficulty": "medium",
+      "text": "\"Kowloon\" adı ne demektir?",
+      "options": [
+        "Dokuz ejderha",
+        "Sakin su",
+        "Yedi tepe",
+        "Büyük kum"
+      ],
+      "answerIndex": 0,
+      "explanation": "Söylenceye göre sekiz tepe sekiz ejderhaydı; dokuzuncusu çocuk imparatorun kendisiydi."
+    },
+    {
+      "id": "hkg-010",
+      "category": "history",
+      "difficulty": "hard",
+      "text": "Kowloon adındaki dokuzuncu ejderha sayılan çocuk imparator hangi hanedandandı?",
+      "options": [
+        "Qing",
+        "Ming",
+        "Tang",
+        "Song"
+      ],
+      "answerIndex": 3,
+      "explanation": "İmparator Bing, Moğollardan kaçarken bölgeye sığınmıştı."
+    },
+    {
+      "id": "hkg-011",
+      "category": "history",
+      "difficulty": "medium",
+      "text": "1993–1994'te yıkılan, dünyanın en kalabalık yerleşimlerinden biri neydi?",
+      "options": [
+        "Tai O",
+        "Sha Tin",
+        "Kowloon Walled City",
+        "Stanley"
+      ],
+      "answerIndex": 2,
+      "explanation": "Birkaç sokaklık alanda on binlerce kişi yaşıyordu; yerinde bugün bir park var."
+    },
+    {
+      "id": "hkg-012",
+      "category": "history",
+      "difficulty": "hard",
+      "text": "Hong Kong'un 1998'de kapanan, inişi zorluğuyla ünlü eski havalimanı hangisidir?",
+      "options": [
+        "Chek Lap Kok",
+        "Kai Tak",
+        "Tuen Mun",
+        "Shek Kong"
+      ],
+      "answerIndex": 1,
+      "explanation": "Uçaklar apartmanların hemen üstünden keskin bir dönüşle inerdi."
+    },
+    {
+      "id": "hkg-013",
+      "category": "history",
+      "difficulty": "hard",
+      "text": "Eski Kai Tak pistinin yerinde bugün hangi liman tesisi var?",
+      "options": [
+        "Tersane",
+        "Yolcu gemisi terminali",
+        "Yat müzesi",
+        "Balık hali"
+      ],
+      "answerIndex": 1,
+      "explanation": "Kai Tak Cruise Terminal 2013'te açıldı."
+    },
+    {
+      "id": "hkg-014",
+      "category": "history",
+      "difficulty": "hard",
+      "text": "Man Mo Tapınağı edebiyat tanrısıyla birlikte hangi tanrıya adanmıştır?",
+      "options": [
+        "Savaş tanrısı",
+        "Mutfak tanrısı",
+        "Deniz tanrıçası",
+        "Ay tanrıçası"
+      ],
+      "answerIndex": 0,
+      "explanation": "Tapınağın tavanından büyük tütsü sarmalları sarkar."
+    },
+    {
+      "id": "hkg-015",
+      "category": "history",
+      "difficulty": "medium",
+      "text": "Deniz tanrıçası Tin Hau, başka yerlerde en çok hangi adla bilinir?",
+      "options": [
+        "Guanyin",
+        "Nüwa",
+        "Mazu",
+        "Chang'e"
+      ],
+      "answerIndex": 2,
+      "explanation": "Denizcilerin koruyucusudur; Hong Kong'da ona adanmış pek çok tapınak var."
+    },
+    {
+      "id": "hkg-016",
+      "category": "history",
+      "difficulty": "hard",
+      "text": "Hong Kong UNESCO Küresel Jeoparkı en çok neyiyle ünlüdür?",
+      "options": [
+        "Kum tepeleriyle",
+        "Buzullarıyla",
+        "Tuz gölleriyle",
+        "Altıgen kaya sütunlarıyla"
+      ],
+      "answerIndex": 3,
+      "explanation": "Sütunlar yaklaşık 140 milyon yıl önceki volkanik patlamalarla oluştu."
+    },
+    {
+      "id": "hkg-017",
+      "category": "geography",
+      "difficulty": "easy",
+      "text": "Hong Kong Adası ile Kowloon arasındaki limanın adı nedir?",
+      "options": [
+        "Victoria Limanı",
+        "Elizabeth Limanı",
+        "İnci Limanı",
+        "Aberdeen Limanı"
+      ],
+      "answerIndex": 0,
+      "explanation": "Adını Kraliçe Victoria'dan alır."
+    },
+    {
+      "id": "hkg-018",
+      "category": "geography",
+      "difficulty": "medium",
+      "text": "Hong Kong'un en yüksek dağı hangisidir?",
+      "options": [
+        "Victoria Peak",
+        "Tai Mo Shan",
+        "Lion Rock",
+        "Lantau Peak"
+      ],
+      "answerIndex": 1,
+      "explanation": "957 metrelik Tai Mo Shan, Yeni Topraklar'dadır."
+    },
+    {
+      "id": "hkg-019",
+      "category": "geography",
+      "difficulty": "easy",
+      "text": "Hong Kong'un en büyük adası hangisidir?",
+      "options": [
+        "Hong Kong Adası",
+        "Lamma",
+        "Cheung Chau",
+        "Lantau"
+      ],
+      "answerIndex": 3,
+      "explanation": "Lantau, Hong Kong Adası'nın yaklaşık iki katıdır. Disneyland buradadır; havalimanı ise hemen kuzeyindeki Chek Lap Kok adasındadır."
+    },
+    {
+      "id": "hkg-020",
+      "category": "geography",
+      "difficulty": "medium",
+      "text": "Hong Kong'un yüzölçümünün yaklaşık ne kadarı kırsal park olarak korunur?",
+      "options": [
+        "Yüzde 70",
+        "Yüzde 5",
+        "Yüzde 40",
+        "Yüzde 15"
+      ],
+      "answerIndex": 2,
+      "explanation": "Gökdelenleriyle bilinse de şehrin büyük bölümü yeşil tepelerdir."
+    },
+    {
+      "id": "hkg-021",
+      "category": "geography",
+      "difficulty": "medium",
+      "text": "Hong Kong hangi nehrin denize döküldüğü ağzın doğu yakasındadır?",
+      "options": [
+        "İnci Nehri",
+        "Yangtze",
+        "Mekong",
+        "Sarı Irmak"
+      ],
+      "answerIndex": 0,
+      "explanation": "Makao, nehir ağzının batı tarafında, yaklaşık 60 kilometre ötededir."
+    },
+    {
+      "id": "hkg-022",
+      "category": "geography",
+      "difficulty": "medium",
+      "text": "Hong Kong'un kuzeyindeki komşusu olan dev Çin kenti hangisidir?",
+      "options": [
+        "Şanghay",
+        "Xiamen",
+        "Guangzhou",
+        "Shenzhen"
+      ],
+      "answerIndex": 3,
+      "explanation": "Shenzhen, 1980'de Çin'in ilk özel ekonomik bölgesi ilan edildi."
+    },
+    {
+      "id": "hkg-023",
+      "category": "geography",
+      "difficulty": "medium",
+      "text": "Hong Kong'u denizden geçen köprüyle Zhuhai'ye ve başka hangi yere bağlayan yol var?",
+      "options": [
+        "Hainan",
+        "Tayvan",
+        "Makao",
+        "Şanghay"
+      ],
+      "answerIndex": 2,
+      "explanation": "55 kilometrelik köprü ve tünel hattı 2018'de açıldı."
+    },
+    {
+      "id": "hkg-024",
+      "category": "geography",
+      "difficulty": "hard",
+      "text": "Hong Kong yaklaşık kaç adadan oluşur?",
+      "options": [
+        "120",
+        "260'tan fazla",
+        "50",
+        "1000'den fazla"
+      ],
+      "answerIndex": 1,
+      "explanation": "Yüzölçümü 500 metrekareyi aşan 263 ada sayılır; en büyüğü Lantau'dur."
+    },
+    {
+      "id": "hkg-025",
+      "category": "geography",
+      "difficulty": "medium",
+      "text": "Yazın Hong Kong'u etkileyen, uyarı numaralarıyla duyurulan hava olayı nedir?",
+      "options": [
+        "Hortum",
+        "Kar fırtınası",
+        "Tayfun",
+        "Kum fırtınası"
+      ],
+      "answerIndex": 2,
+      "explanation": "\"8 numaralı işaret\" verilince okullar ve çoğu iş yeri kapanır."
+    },
+    {
+      "id": "hkg-026",
+      "category": "geography",
+      "difficulty": "medium",
+      "text": "Hong Kong'un saati Türkiye'den kaç saat ileridir?",
+      "options": [
+        "5",
+        "3",
+        "7",
+        "9"
+      ],
+      "answerIndex": 0,
+      "explanation": "Hong Kong UTC+8, Türkiye UTC+3'tür; ikisi de yaz saati uygulamaz."
+    },
+    {
+      "id": "hkg-027",
+      "category": "geography",
+      "difficulty": "hard",
+      "text": "Otomobilsiz Lamma Adası'nın en kalabalık köyü hangisidir?",
+      "options": [
+        "Sai Kung",
+        "Yung Shue Wan",
+        "Stanley",
+        "Tai O"
+      ],
+      "answerIndex": 1,
+      "explanation": "Adanın doğusundaki Sok Kwu Wan köyüne yaklaşık bir saatlik yürüyüş yolu gider."
+    },
+    {
+      "id": "hkg-028",
+      "category": "geography",
+      "difficulty": "medium",
+      "text": "Hong Kong Adası'nda, dağ sırtı boyunca deniz manzarası sunan ünlü yürüyüş rotası hangisidir?",
+      "options": [
+        "Lion's Mane",
+        "Eagle's Nest",
+        "Tiger's Tail",
+        "Dragon's Back"
+      ],
+      "answerIndex": 3,
+      "explanation": "\"Ejderhanın Sırtı\" adanın güneydoğusundadır; adı sırtın kıvrımlı biçiminden gelir."
+    },
+    {
+      "id": "hkg-029",
+      "category": "geography",
+      "difficulty": "hard",
+      "text": "Hong Kong'daki Lion Rock tepesi hangi duruştaki bir aslana benzetilir?",
+      "options": [
+        "Koşan",
+        "Şaha kalkmış",
+        "Yüzen",
+        "Çömelmiş"
+      ],
+      "answerIndex": 3,
+      "explanation": "Lion Rock, Hong Kong halkının azim simgesi sayılır."
+    },
+    {
+      "id": "hkg-030",
+      "category": "geography",
+      "difficulty": "medium",
+      "text": "Hong Kong sularında yaşayan, nesli tehdit altındaki pembe deniz canlısı hangisidir?",
+      "options": [
+        "Fok",
+        "Çin beyaz yunusu",
+        "Deniz aslanı",
+        "Mavi balina"
+      ],
+      "answerIndex": 1,
+      "explanation": "Pembe rengi boya maddesinden değil, kan damarlarından gelir. Daha çok Lantau Adası çevresinde yaşar."
+    },
+    {
+      "id": "hkg-031",
+      "category": "food",
+      "difficulty": "easy",
+      "text": "\"Dim sum\" nedir?",
+      "options": [
+        "Küçük porsiyonlu lokmalıklar",
+        "Tek kişilik büyük çorba",
+        "Izgara balık",
+        "Meyveli tatlı"
+      ],
+      "answerIndex": 0,
+      "explanation": "Geleneksel olarak sabah ve öğlen çayla birlikte yenir."
+    },
+    {
+      "id": "hkg-032",
+      "category": "food",
+      "difficulty": "medium",
+      "text": "Dim sum eşliğinde çay içme geleneğine Kantoncada ne denir?",
+      "options": [
+        "Lai see",
+        "Dai pai dong",
+        "Yum cha",
+        "Cha siu"
+      ],
+      "answerIndex": 2,
+      "explanation": "\"Çay içmek\" demektir."
+    },
+    {
+      "id": "hkg-033",
+      "category": "food",
+      "difficulty": "medium",
+      "text": "\"Har gow\" hangi malzemeyle doldurulan bir mantıdır?",
+      "options": [
+        "Karides",
+        "Tavuk",
+        "Ispanak",
+        "Sığır eti"
+      ],
+      "answerIndex": 0,
+      "explanation": "Yarı saydam hamuru buğday ve tapyoka nişastasından yapılır."
+    },
+    {
+      "id": "hkg-034",
+      "category": "food",
+      "difficulty": "medium",
+      "text": "\"Cha siu bao\"nun içinde ne bulunur?",
+      "options": [
+        "Karides",
+        "Yumurta kreması",
+        "Barbekü usulü domuz eti",
+        "Kırmızı fasulye"
+      ],
+      "answerIndex": 2,
+      "explanation": "Buharda pişeni beyaz, fırınlanmışı kızarmış ve parlaktır. Domuz yemeyenler menüde \"cha siu\" yazana dikkat etmeli."
+    },
+    {
+      "id": "hkg-035",
+      "category": "food",
+      "difficulty": "medium",
+      "text": "Hong Kong'un ünlü yumurtalı turtasının yerel adı nedir?",
+      "options": [
+        "Cheung fun",
+        "Dan tat",
+        "Siu mai",
+        "Bo lo bao"
+      ],
+      "answerIndex": 1,
+      "explanation": "Hamuru kurabiye ya da milföy gibi olabilir; içi yumurta kremasıdır."
+    },
+    {
+      "id": "hkg-036",
+      "category": "food",
+      "difficulty": "medium",
+      "text": "\"Ananaslı ekmek\" (bo lo bao) adını neden alır?",
+      "options": [
+        "Ananas adasından",
+        "Mucidinin adından",
+        "İçindeki ananastan",
+        "Üstünün görünüşünden"
+      ],
+      "answerIndex": 3,
+      "explanation": "Tarifinde ananas yoktur; çatlak üst kabuğu ananası andırır."
+    },
+    {
+      "id": "hkg-037",
+      "category": "food",
+      "difficulty": "easy",
+      "text": "\"Gai daan jai\" denen baloncuklu sokak lezzeti nedir?",
+      "options": [
+        "Balık köftesi",
+        "Dondurma",
+        "Yumurtalı waffle",
+        "Pirinç keki"
+      ],
+      "answerIndex": 2,
+      "explanation": "Dışı çıtır, içi yumuşak yuvarlak kabarcıklardan oluşur."
+    },
+    {
+      "id": "hkg-038",
+      "category": "food",
+      "difficulty": "medium",
+      "text": "Hong Kong usulü sütlü çaya neden \"ipek çorap\" çayı denir?",
+      "options": [
+        "Rengi mavidir",
+        "İpekle servis edilir",
+        "Çorapçılar bulmuştur",
+        "Süzgeci çorabı andırır"
+      ],
+      "answerIndex": 3,
+      "explanation": "Koyu demlenen çay uzun kumaş süzgeçten geçirilir, konserve sütle içilir."
+    },
+    {
+      "id": "hkg-039",
+      "category": "food",
+      "difficulty": "medium",
+      "text": "\"Yuenyeung\" içeceği neyin karışımıdır?",
+      "options": [
+        "Kahve ve sütlü çay",
+        "Yeşil çay ve soya sütü",
+        "Limon ve bal",
+        "Kola ve süt"
+      ],
+      "answerIndex": 0,
+      "explanation": "Adını Çin kültüründe çiftleri simgeleyen mandarin ördeklerinden alır."
+    },
+    {
+      "id": "hkg-040",
+      "category": "food",
+      "difficulty": "hard",
+      "text": "\"Cha chaan teng\" ne tür bir mekândır?",
+      "options": [
+        "Balık hali",
+        "Uygun fiyatlı kafe lokanta",
+        "Çay tarlası",
+        "Gece pazarı"
+      ],
+      "answerIndex": 1,
+      "explanation": "Çin ve Batı mutfağını karıştıran bu yerlerde makarna çorbası ve tost bulunur."
+    },
+    {
+      "id": "hkg-041",
+      "category": "food",
+      "difficulty": "hard",
+      "text": "Açık hava yemek tezgâhlarına verilen \"dai pai dong\" adı neyden gelir?",
+      "options": [
+        "Uzun masadan",
+        "Büyük tencereden",
+        "Büyük ruhsat levhasından",
+        "Açık havadan"
+      ],
+      "answerIndex": 2,
+      "explanation": "Ad \"büyük ruhsatlı tezgâh\" demektir; bu ruhsatlar, sahibinin fotoğrafını da taşıdığı için öbürlerinden büyüktü."
+    },
+    {
+      "id": "hkg-042",
+      "category": "food",
+      "difficulty": "medium",
+      "text": "İnce pirinç hamurundan yapılan \"cheung fun\" ruloları nasıl pişirilir?",
+      "options": [
+        "Közde",
+        "Mangalda",
+        "Tandırda",
+        "Buharda"
+      ],
+      "answerIndex": 3,
+      "explanation": "Rulolar soya sosuyla yenir; içi karidesli, etli ya da sade olabilir."
+    },
+    {
+      "id": "hkg-043",
+      "category": "food",
+      "difficulty": "medium",
+      "text": "Hong Kong'un ünlü \"wonton\" eriştesinde wonton nedir?",
+      "options": [
+        "Soya filizi",
+        "İçi dolu mantı",
+        "Haşlanmış yumurta",
+        "Kızarmış balık"
+      ],
+      "answerIndex": 1,
+      "explanation": "Genellikle karideslidir; sıcak çorbada ince yumurtalı erişteyle gelir."
+    },
+    {
+      "id": "hkg-044",
+      "category": "food",
+      "difficulty": "hard",
+      "text": "Poon choi yemeği nasıl servis edilir?",
+      "options": [
+        "Büyük bir kapta kat kat",
+        "Muz yaprağında",
+        "Küçük şişlerde",
+        "Buz üstünde"
+      ],
+      "answerIndex": 0,
+      "explanation": "Yeni Topraklar'daki köylerin bayram yemeğidir; herkes aynı kaptan yer."
+    },
+    {
+      "id": "hkg-045",
+      "category": "food",
+      "difficulty": "medium",
+      "text": "Hong Kong usulü Fransız tostunun içine en sık ne konur?",
+      "options": [
+        "Peynir",
+        "Sucuk",
+        "Fıstık ezmesi",
+        "Domates"
+      ],
+      "answerIndex": 2,
+      "explanation": "Ekmek yumurtaya bulanıp kızartılır, tereyağı ve şurupla yenir."
+    },
+    {
+      "id": "hkg-046",
+      "category": "food",
+      "difficulty": "hard",
+      "text": "Çayı ikramla dolduran kişiye masada nasıl teşekkür edilir?",
+      "options": [
+        "El çırparak",
+        "Parmaklarla masaya vurarak",
+        "Ayağa kalkarak",
+        "Fincanı ters çevirerek"
+      ],
+      "answerIndex": 1,
+      "explanation": "Söylenceye göre bu hareket, kılık değiştirmiş imparatora gizlice eğilmekten kalmıştır."
+    },
+    {
+      "id": "hkg-047",
+      "category": "food",
+      "difficulty": "medium",
+      "text": "Çaydanlığın kapağını aralık bırakmak dim sum lokantasında ne demektir?",
+      "options": [
+        "Hesap lütfen",
+        "Çay kötü",
+        "Masa boş",
+        "Sıcak su istiyorum"
+      ],
+      "answerIndex": 3,
+      "explanation": "Garson bunu görünce çaydanlığa sıcak su ekler."
+    },
+    {
+      "id": "hkg-048",
+      "category": "food",
+      "difficulty": "hard",
+      "text": "Mango, pomelo ve sago ile yapılan Hong Kong tatlısı hangisidir?",
+      "options": [
+        "Yeung chi gam lo",
+        "Lo mai chi",
+        "Tong yuen",
+        "Dau fu fa"
+      ],
+      "answerIndex": 0,
+      "explanation": "Adı, merhamet tanrıçası Guanyin'in söğüt dalıyla serptiği kutsal suya gönderme yapar; soğuk yenir."
+    },
+    {
+      "id": "hkg-049",
+      "category": "food",
+      "difficulty": "medium",
+      "text": "\"Dau fu fa\" tatlısı neyden yapılır?",
+      "options": [
+        "Yumurtadan",
+        "Hindistan cevizinden",
+        "Yumuşak tofudan",
+        "Pirinç unundan"
+      ],
+      "answerIndex": 2,
+      "explanation": "İpeksi tofu, şeker ya da zencefil şurubuyla yenir."
+    },
+    {
+      "id": "hkg-050",
+      "category": "food",
+      "difficulty": "hard",
+      "text": "Tai O köyünün kokusuyla ünlü geleneksel ürünü nedir?",
+      "options": [
+        "Sarımsak turşusu",
+        "Kuru biber",
+        "Peynir",
+        "Karides ezmesi"
+      ],
+      "answerIndex": 3,
+      "explanation": "Ezme güneşte bekletilerek yapılır; köyün tuzlu balığı da ünlüdür."
+    },
+    {
+      "id": "hkg-051",
+      "category": "culture",
+      "difficulty": "easy",
+      "text": "Hong Kong'da en yaygın konuşulan Çince hangisidir?",
+      "options": [
+        "Hokkien",
+        "Kantonca",
+        "Hakka",
+        "Şanghayca"
+      ],
+      "answerIndex": 1,
+      "explanation": "Resmî diller Çince ve İngilizcedir; tabelalar iki dilde yazılır."
+    },
+    {
+      "id": "hkg-052",
+      "category": "culture",
+      "difficulty": "medium",
+      "text": "Hong Kong'da kullanılan Çin yazısı hangisidir?",
+      "options": [
+        "Geleneksel karakterler",
+        "Basitleştirilmiş karakterler",
+        "Pinyin",
+        "Zhuyin"
+      ],
+      "answerIndex": 0,
+      "explanation": "Ana karada basitleştirilmiş, Hong Kong'da geleneksel karakterler yaygındır."
+    },
+    {
+      "id": "hkg-053",
+      "category": "culture",
+      "difficulty": "easy",
+      "text": "Çin Yeni Yılı'nda içinde para verilen kırmızı zarfın Kantonca adı nedir?",
+      "options": [
+        "Mah jong",
+        "Dim sum",
+        "Yum cha",
+        "Lai see"
+      ],
+      "answerIndex": 3,
+      "explanation": "Zarf iki elle verilir ve alınır."
+    },
+    {
+      "id": "hkg-054",
+      "category": "culture",
+      "difficulty": "medium",
+      "text": "Hong Kong'da hangi sayı \"ölüm\" sözcüğüne benzediği için uğursuz sayılır?",
+      "options": [
+        "4",
+        "6",
+        "3",
+        "8"
+      ],
+      "answerIndex": 0,
+      "explanation": "Bazı yüksek binalarda 4, 14 ve 24. katlar atlanır."
+    },
+    {
+      "id": "hkg-055",
+      "category": "culture",
+      "difficulty": "medium",
+      "text": "Hong Kong'da hangi sayı bolluk getirdiğine inanıldığı için sevilir?",
+      "options": [
+        "5",
+        "4",
+        "8",
+        "7"
+      ],
+      "answerIndex": 2,
+      "explanation": "Sekiz (baat), \"zenginleşmek\" anlamındaki sözcüğe (faat) benzer."
+    },
+    {
+      "id": "hkg-056",
+      "category": "culture",
+      "difficulty": "easy",
+      "text": "Dragon Boat Festivali'nde ne yarıştırılır?",
+      "options": [
+        "Atlar",
+        "Ejderha başlı kürekli tekneler",
+        "Yelkenliler",
+        "Uçurtmalar"
+      ],
+      "answerIndex": 1,
+      "explanation": "Festival, Ay takvimine göre beşinci ayın beşinci günündedir."
+    },
+    {
+      "id": "hkg-057",
+      "category": "culture",
+      "difficulty": "medium",
+      "text": "Dragon Boat Festivali hangi eski Çin şairinin anısıyla ilişkilendirilir?",
+      "options": [
+        "Qu Yuan",
+        "Du Fu",
+        "Konfüçyüs",
+        "Li Bai"
+      ],
+      "answerIndex": 0,
+      "explanation": "Söylenceye göre halk, nehre atlayan şairi aramak için kayıklarla denize açılmıştı."
+    },
+    {
+      "id": "hkg-058",
+      "category": "culture",
+      "difficulty": "easy",
+      "text": "Sonbahar Ortası Festivali'nde hangi çörek yenir?",
+      "options": [
+        "Bal keki",
+        "Pirinç topu",
+        "Paskalya çöreği",
+        "Ay çöreği"
+      ],
+      "answerIndex": 3,
+      "explanation": "Festivalde fenerler yakılır ve dolunay seyredilir."
+    },
+    {
+      "id": "hkg-059",
+      "category": "culture",
+      "difficulty": "medium",
+      "text": "Cheung Chau adasındaki ünlü festivalde yarışçılar neyle kaplı kuleye tırmanır?",
+      "options": [
+        "Balıklarla",
+        "Çiçeklerle",
+        "Çöreklerle",
+        "Fenerlerle"
+      ],
+      "answerIndex": 2,
+      "explanation": "Çörek Festivali'nde en yukarıdaki çörekler en çok puanı getirir."
+    },
+    {
+      "id": "hkg-060",
+      "category": "culture",
+      "difficulty": "hard",
+      "text": "Tai Hang mahallesinin sonbahar festivalindeki \"ateş ejderhası\" neyle kaplanır?",
+      "options": [
+        "Gazyağlı meşalelerle",
+        "Yanan tütsülerle",
+        "Havai fişekle",
+        "Fenerlerle"
+      ],
+      "answerIndex": 1,
+      "explanation": "67 metrelik ejderhayı yüzlerce kişi taşır; gelenek 1880'de salgını kovmak için başladı."
+    },
+    {
+      "id": "hkg-061",
+      "category": "culture",
+      "difficulty": "medium",
+      "text": "Bruce Lee'nin Hong Kong'daki heykeli nerededir?",
+      "options": [
+        "Ocean Park",
+        "Avenue of Stars",
+        "Victoria Peak",
+        "Stanley Pazarı"
+      ],
+      "answerIndex": 1,
+      "explanation": "Heykel, Tsim Sha Tsui sahilindeki yıldızlar yolundadır."
+    },
+    {
+      "id": "hkg-062",
+      "category": "culture",
+      "difficulty": "medium",
+      "text": "Bruce Lee hangi şehirde doğdu?",
+      "options": [
+        "Seattle",
+        "Hong Kong",
+        "San Francisco",
+        "Şanghay"
+      ],
+      "answerIndex": 2,
+      "explanation": "Ailesi turnedeyken 1940'ta doğdu, Hong Kong'da büyüdü."
+    },
+    {
+      "id": "hkg-063",
+      "category": "culture",
+      "difficulty": "hard",
+      "text": "Bruce Lee gençliğinde hangi ustadan Wing Chun öğrendi?",
+      "options": [
+        "Huo Yuanjia",
+        "Jackie Chan",
+        "Wong Fei-hung",
+        "Ip Man"
+      ],
+      "answerIndex": 3,
+      "explanation": "Ip Man'in hayatı da ünlü bir film dizisine konu oldu."
+    },
+    {
+      "id": "hkg-064",
+      "category": "culture",
+      "difficulty": "hard",
+      "text": "Bruce Lee 1958'de Hong Kong'da hangi dans dalında şampiyon oldu?",
+      "options": [
+        "Ça-ça",
+        "Vals",
+        "Tango",
+        "Salsa"
+      ],
+      "answerIndex": 0,
+      "explanation": "Kendi geliştirdiği dövüş sanatının adı ise Jeet Kune Do'dur."
+    },
+    {
+      "id": "hkg-065",
+      "category": "culture",
+      "difficulty": "medium",
+      "text": "\"Chungking Express\" ve \"Aşk Zamanı\" filmlerinin Hong Konglu yönetmeni kimdir?",
+      "options": [
+        "Ang Lee",
+        "Zhang Yimou",
+        "Wong Kar-wai",
+        "John Woo"
+      ],
+      "answerIndex": 2,
+      "explanation": "Aşk Zamanı'nın başrolü Tony Leung, Cannes'da En İyi Erkek Oyuncu seçildi."
+    },
+    {
+      "id": "hkg-066",
+      "category": "culture",
+      "difficulty": "medium",
+      "text": "Hong Kong'da çok oynanan, taşlarla oynanan dört kişilik oyun hangisidir?",
+      "options": [
+        "Tavla",
+        "Mahjong",
+        "Go",
+        "Domino"
+      ],
+      "answerIndex": 1,
+      "explanation": "El yapımı mahjong taşı oymacılığı kaybolmakta olan bir zanaattır."
+    },
+    {
+      "id": "hkg-067",
+      "category": "culture",
+      "difficulty": "hard",
+      "text": "Kantonca opera, UNESCO'nun hangi listesindedir?",
+      "options": [
+        "Somut olmayan kültürel miras",
+        "Dünya mirası",
+        "Dünya belleği",
+        "Yaratıcı şehirler"
+      ],
+      "answerIndex": 0,
+      "explanation": "Kantonca opera (Yueju) 2009'da listeye alındı."
+    },
+    {
+      "id": "hkg-068",
+      "category": "culture",
+      "difficulty": "medium",
+      "text": "Hong Kong bayrağındaki beyaz çiçek hangisidir?",
+      "options": [
+        "Şakayık",
+        "Kiraz çiçeği",
+        "Lotus",
+        "Bauhinia"
+      ],
+      "answerIndex": 3,
+      "explanation": "Bayrakta beyaz çizilir ama gerçek çiçek pembemsi mordur; 1880 dolaylarında Hong Kong Adası'nda bulundu."
+    },
+    {
+      "id": "hkg-069",
+      "category": "culture",
+      "difficulty": "hard",
+      "text": "Wong Tai Sin Tapınağı'nda fal bakmak için ne sallanır?",
+      "options": [
+        "Numaralı çubuklar",
+        "Çan",
+        "Kahve fincanı",
+        "Zarlar"
+      ],
+      "answerIndex": 0,
+      "explanation": "Bambu kaptan düşen çubuğun numarası falcıya yorumlatılır; buna \"kau chim\" denir."
+    },
+    {
+      "id": "hkg-070",
+      "category": "culture",
+      "difficulty": "hard",
+      "text": "Hungry Ghost (Aç Hayaletler) Festivali'nde atalara ne yakılır?",
+      "options": [
+        "Eski giysiler",
+        "Kâğıttan eşya ve para",
+        "Ay çörekleri",
+        "Pirinç"
+      ],
+      "answerIndex": 1,
+      "explanation": "Yakılan kâğıt eşyaların öbür dünyaya ulaştığına inanılır."
+    },
+    {
+      "id": "hkg-071",
+      "category": "city",
+      "difficulty": "easy",
+      "text": "Hong Kong'un limanı 1888'den beri aşan ünlü feribotları hangi adı taşır?",
+      "options": [
+        "Sun Ferry",
+        "Blue Whale",
+        "Dragon Line",
+        "Star Ferry"
+      ],
+      "answerIndex": 3,
+      "explanation": "Star Ferry, Central ve Wan Chai'yi Tsim Sha Tsui'ye bağlar."
+    },
+    {
+      "id": "hkg-072",
+      "category": "city",
+      "difficulty": "easy",
+      "text": "Hong Kong'da toplu taşımada kullanılan temassız kartın adı nedir?",
+      "options": [
+        "Suica",
+        "Panda",
+        "Octopus",
+        "Oyster"
+      ],
+      "answerIndex": 2,
+      "explanation": "Kart, 1997'den beri kullanılıyor; markette ve otomatta da geçer."
+    },
+    {
+      "id": "hkg-073",
+      "category": "city",
+      "difficulty": "medium",
+      "text": "Octopus kartının adı neden \"ahtapot\"tur?",
+      "options": [
+        "Mürekkep rengi",
+        "Sekiz sayısı ve her yere uzanması",
+        "Limandaki ahtapotlar",
+        "Kartın biçimi"
+      ],
+      "answerIndex": 1,
+      "explanation": "Kantonca adı \"her yöne ulaşan\" anlamına gelir ve içinde sekiz sayısı geçer."
+    },
+    {
+      "id": "hkg-074",
+      "category": "city",
+      "difficulty": "easy",
+      "text": "Hong Kong metrosunun kısaltması nedir?",
+      "options": [
+        "MRT",
+        "KMB",
+        "MTR",
+        "HKT"
+      ],
+      "answerIndex": 2,
+      "explanation": "MTR, Mass Transit Railway'in kısaltmasıdır."
+    },
+    {
+      "id": "hkg-075",
+      "category": "city",
+      "difficulty": "medium",
+      "text": "Hong Kong Adası'nın iki katlı tramvaylarına halk arasında ne denir?",
+      "options": [
+        "Ding ding",
+        "Tuk tuk",
+        "Bip bip",
+        "Star tram"
+      ],
+      "answerIndex": 0,
+      "explanation": "Adını çan sesinden alır; hat 1904'te açıldı."
+    },
+    {
+      "id": "hkg-076",
+      "category": "city",
+      "difficulty": "medium",
+      "text": "Victoria Peak'e çıkan Peak Tram nasıl bir araçtır?",
+      "options": [
+        "Teleferik",
+        "Otobüs",
+        "Metro",
+        "Füniküler"
+      ],
+      "answerIndex": 3,
+      "explanation": "1888'de açılan hat, Asya'nın ilk füniküleridir."
+    },
+    {
+      "id": "hkg-077",
+      "category": "city",
+      "difficulty": "medium",
+      "text": "Central'daki ünlü açık hava yürüyen merdiven sistemi yaklaşık kaç metredir?",
+      "options": [
+        "200",
+        "2500",
+        "400",
+        "800"
+      ],
+      "answerIndex": 3,
+      "explanation": "1993'te açıldı; saat 10.00'a kadar aşağı, sonra gece yarısına kadar yukarı yönde çalışır."
+    },
+    {
+      "id": "hkg-078",
+      "category": "city",
+      "difficulty": "easy",
+      "text": "Victoria Limanı'nda 2004'ten 2026'ya kadar her akşam yapılan ışık gösterisinin adı neydi?",
+      "options": [
+        "City of Stars",
+        "Harbour Dreams",
+        "A Symphony of Lights",
+        "Night of Dragons"
+      ],
+      "answerIndex": 2,
+      "explanation": "\"Işık Senfonisi\" son kez 18 Kasım 2026'da havai fişeklerle yapıldı; 40'tan fazla gökdelen katılıyordu."
+    },
+    {
+      "id": "hkg-079",
+      "category": "city",
+      "difficulty": "medium",
+      "text": "Hong Kong'un en yüksek binası hangisidir?",
+      "options": [
+        "Two IFC",
+        "International Commerce Centre",
+        "Bank of China Kulesi",
+        "Central Plaza"
+      ],
+      "answerIndex": 1,
+      "explanation": "Batı Kowloon'daki ICC 484 metredir."
+    },
+    {
+      "id": "hkg-080",
+      "category": "city",
+      "difficulty": "medium",
+      "text": "Keskin üçgen biçimli Bank of China Kulesi'ni hangi mimar tasarladı?",
+      "options": [
+        "I. M. Pei",
+        "Frank Gehry",
+        "Zaha Hadid",
+        "Norman Foster"
+      ],
+      "answerIndex": 0,
+      "explanation": "Pei, Louvre'un cam piramidinin de mimarıdır."
+    },
+    {
+      "id": "hkg-081",
+      "category": "city",
+      "difficulty": "hard",
+      "text": "Hong Kong'daki HSBC binasını hangi mimar tasarladı?",
+      "options": [
+        "Norman Foster",
+        "Renzo Piano",
+        "I. M. Pei",
+        "Richard Rogers"
+      ],
+      "answerIndex": 0,
+      "explanation": "1985'te tamamlanan binanın taşıyıcı sistemi dışarıdadır."
+    },
+    {
+      "id": "hkg-082",
+      "category": "city",
+      "difficulty": "easy",
+      "text": "Lantau'daki dev bronz Buda heykelinin adı nedir?",
+      "options": [
+        "Yeşim Buda",
+        "Tian Tan Buda",
+        "Zümrüt Buda",
+        "Yatan Buda"
+      ],
+      "answerIndex": 1,
+      "explanation": "34 metrelik heykel 1993'te tamamlandı; Po Lin Manastırı'nın yanındadır."
+    },
+    {
+      "id": "hkg-083",
+      "category": "city",
+      "difficulty": "medium",
+      "text": "Tian Tan Buda'ya ulaşmak için kaç basamak çıkılır?",
+      "options": [
+        "108",
+        "1000",
+        "268",
+        "500"
+      ],
+      "answerIndex": 2,
+      "explanation": "Heykelin adı, Pekin'deki Cennet Tapınağı'nı (Tian Tan) örnek alan tabanından gelir."
+    },
+    {
+      "id": "hkg-084",
+      "category": "city",
+      "difficulty": "medium",
+      "text": "Büyük Buda'ya giden teleferiğin adı nedir?",
+      "options": [
+        "Sky Lantau",
+        "Ocean Cable",
+        "Peak 360",
+        "Ngong Ping 360"
+      ],
+      "answerIndex": 3,
+      "explanation": "Teleferik Tung Chung'dan kalkar ve yaklaşık 5,7 kilometredir."
+    },
+    {
+      "id": "hkg-085",
+      "category": "city",
+      "difficulty": "medium",
+      "text": "Tai O balıkçı köyü nesiyle ünlüdür?",
+      "options": [
+        "Kaleleriyle",
+        "Mağaralarıyla",
+        "Kazıklı evleriyle",
+        "Deniz feneriyle"
+      ],
+      "answerIndex": 2,
+      "explanation": "Suyun üstündeki evler Tanka balıkçılarının mirasıdır."
+    },
+    {
+      "id": "hkg-086",
+      "category": "city",
+      "difficulty": "medium",
+      "text": "Mong Kok'taki \"Ladies' Market\" hangi sokaktadır?",
+      "options": [
+        "Hollywood Road",
+        "Temple Street",
+        "Nathan Road",
+        "Tung Choi Street"
+      ],
+      "answerIndex": 3,
+      "explanation": "Adı kadın giyimi satan tezgâhlardan gelir; bugün her tür eşya bulunur."
+    },
+    {
+      "id": "hkg-087",
+      "category": "city",
+      "difficulty": "medium",
+      "text": "Yau Ma Tei'deki ünlü gece pazarı hangisidir?",
+      "options": [
+        "Tung Choi Street",
+        "Temple Street",
+        "Queen's Road",
+        "Cat Street"
+      ],
+      "answerIndex": 1,
+      "explanation": "Adını yakınındaki Tin Hau Tapınağı'ndan alır; falcılarıyla da bilinir."
+    },
+    {
+      "id": "hkg-088",
+      "category": "city",
+      "difficulty": "hard",
+      "text": "Kowloon'un ana caddesi Nathan Road'un savaş sonrası yıllardaki lakabı neydi?",
+      "options": [
+        "Altın Mil",
+        "Gümüş Yol",
+        "Neon Vadisi",
+        "Ejderha Caddesi"
+      ],
+      "answerIndex": 0,
+      "explanation": "Cadde adını 1904–1907 valisi Matthew Nathan'dan alır."
+    },
+    {
+      "id": "hkg-089",
+      "category": "city",
+      "difficulty": "medium",
+      "text": "Hong Kong'un deniz memelileri ve pandalarıyla ünlü parkı hangisidir?",
+      "options": [
+        "Hong Kong Park",
+        "Ocean Park",
+        "Victoria Park",
+        "Kowloon Park"
+      ],
+      "answerIndex": 1,
+      "explanation": "1977'de açılan parkın iki bölümünü teleferik ve füniküler bağlar."
+    },
+    {
+      "id": "hkg-090",
+      "category": "city",
+      "difficulty": "hard",
+      "text": "Hong Kong'un para birimi 1983'ten beri hangi paraya bağlıdır?",
+      "options": [
+        "ABD doları",
+        "İngiliz sterlini",
+        "Euro",
+        "Çin yuanı"
+      ],
+      "answerIndex": 0,
+      "explanation": "Kur 1 ABD doları için yaklaşık 7,8 Hong Kong dolarıdır."
+    },
+    {
+      "id": "hkg-091",
+      "category": "city",
+      "difficulty": "medium",
+      "text": "Hong Kong'da trafik hangi yönden akar?",
+      "options": [
+        "Günün saatine göre değişir",
+        "Adalarda sağdan, Kowloon'da soldan",
+        "Sağdan",
+        "Soldan"
+      ],
+      "answerIndex": 3,
+      "explanation": "Ana Çin'de ise sağdan akar; Lok Ma Chau sınır geçişinde yollar yön değiştirir."
+    },
+    {
+      "id": "hkg-092",
+      "category": "city",
+      "difficulty": "medium",
+      "text": "Hong Kong'daki prizler hangi ülkeninkiyle aynıdır?",
+      "options": [
+        "Almanya",
+        "ABD",
+        "Birleşik Krallık",
+        "Türkiye"
+      ],
+      "answerIndex": 2,
+      "explanation": "Üç düz uçlu G tipi priz için adaptör gerekir."
+    },
+    {
+      "id": "hkg-093",
+      "category": "city",
+      "difficulty": "medium",
+      "text": "Hong Kong'un ünlü at yarışı pistlerinden biri şehrin ortasındadır. Hangisi?",
+      "options": [
+        "Causeway Bay",
+        "Happy Valley",
+        "Sha Tin",
+        "Stanley"
+      ],
+      "answerIndex": 1,
+      "explanation": "1845'te eskiden bataklık olan düzlükte kuruldu; yarışlar genellikle çarşamba akşamlarıdır."
+    },
+    {
+      "id": "hkg-094",
+      "category": "city",
+      "difficulty": "hard",
+      "text": "Hong Kong inşaatlarında iskele geleneksel olarak neyden yapılır?",
+      "options": [
+        "Halattan",
+        "Alüminyumdan",
+        "Bambudan",
+        "Meşeden"
+      ],
+      "answerIndex": 2,
+      "explanation": "Gökdelenlerde bile kullanıldı; 2025'ten beri güvenlik nedeniyle kademeli olarak metal iskeleye geçiliyor."
+    },
+    {
+      "id": "hkg-095",
+      "category": "city",
+      "difficulty": "medium",
+      "text": "M+ müzesi hangi alana odaklanır?",
+      "options": [
+        "Görsel kültür",
+        "Doğa tarihi",
+        "Havacılık",
+        "Denizcilik"
+      ],
+      "answerIndex": 0,
+      "explanation": "Müze, 2021'de West Kowloon kültür bölgesinde açıldı."
+    },
+    {
+      "id": "hkg-096",
+      "category": "city",
+      "difficulty": "hard",
+      "text": "Hong Kong'un eski merkez polis karakolu ve hapishanesi bugün hangi kültür merkezidir?",
+      "options": [
+        "PMQ",
+        "The Mills",
+        "M+",
+        "Tai Kwun"
+      ],
+      "answerIndex": 3,
+      "explanation": "\"Büyük karakol\" anlamındaki Tai Kwun 2018'de açıldı."
+    }
+  ],
+  "predictionTemplates": [
+    {
+      "id": "hotel-floor",
+      "type": "number",
+      "text": "Odamız kaçıncı katta olacak?",
+      "unit": "kat",
+      "step": 1,
+      "params": {
+        "min": {
+          "key": "minFloor",
+          "label": "En alt kat"
+        },
+        "max": {
+          "key": "maxFloor",
+          "label": "En üst kat"
+        }
+      }
+    },
+    {
+      "id": "flight-delay",
+      "type": "number",
+      "text": "Uçak planlanan saatten kaç dakika geç kalkacak? (Zamanında veya erken kalkarsa 0)",
+      "unit": "dk",
+      "format": "duration",
+      "min": 0,
+      "max": 600,
+      "step": 1
+    },
+    {
+      "id": "landing-temperature",
+      "type": "number",
+      "text": "Hong Kong'a indiğimizde hava kaç derece olacak?",
+      "unit": "°C",
+      "min": 0,
+      "max": 45,
+      "step": 1
+    },
+    {
+      "id": "humidity",
+      "type": "number",
+      "text": "İlk sabah nem oranı yüzde kaç olacak?",
+      "unit": "%",
+      "min": 20,
+      "max": 100,
+      "step": 1
+    },
+    {
+      "id": "airport-to-hotel",
+      "type": "number",
+      "text": "Havalimanından otele varmak kaç dakika sürecek?",
+      "unit": "dk",
+      "format": "duration",
+      "min": 0,
+      "max": 300,
+      "step": 1
+    },
+    {
+      "id": "first-day-steps",
+      "type": "number",
+      "text": "İlk tam gün en çok yürüyenimiz kaç adım atacak?",
+      "unit": "adım",
+      "min": 0,
+      "max": 60000,
+      "step": 100
+    },
+    {
+      "id": "mtr-rides",
+      "type": "number",
+      "text": "İlk tam gün metroya kaç kez bineceğiz?",
+      "unit": "kez",
+      "min": 0,
+      "max": 20,
+      "step": 1
+    },
+    {
+      "id": "dim-sum-baskets",
+      "type": "number",
+      "text": "İlk dim sum soframıza kaç tabak gelecek?",
+      "unit": "tabak",
+      "min": 0,
+      "max": 40,
+      "step": 1
+    },
+    {
+      "id": "star-ferry-rides",
+      "type": "number",
+      "text": "Gezi boyunca Star Ferry'ye kaç kez bineceğiz?",
+      "unit": "kez",
+      "min": 0,
+      "max": 20,
+      "step": 1
+    },
+    {
+      "id": "peak-wait",
+      "type": "number",
+      "text": "Peak Tram kuyruğunda kaç dakika bekleyeceğiz?",
+      "unit": "dk",
+      "format": "duration",
+      "min": 0,
+      "max": 300,
+      "step": 1
+    },
+    {
+      "id": "elevator-top",
+      "type": "number",
+      "text": "Bineceğimiz asansörlerden en yükseği kaçıncı kata çıkacak?",
+      "unit": "kat",
+      "min": 1,
+      "max": 118,
+      "step": 1
+    },
+    {
+      "id": "souvenir-count",
+      "type": "number",
+      "text": "Dönüşte bavulda toplam kaç hediyelik olacak?",
+      "unit": "adet",
+      "min": 0,
+      "max": 100,
+      "step": 1
+    },
+    {
+      "id": "first-local-dish",
+      "type": "choice",
+      "text": "İlk yiyeceğimiz Hong Kong lezzeti hangisi olacak?",
+      "options": [
+        "Dim sum",
+        "Wonton eriştesi",
+        "Yumurtalı turta",
+        "Yumurtalı waffle",
+        "Ananaslı ekmek",
+        "Diğer"
+      ]
+    },
+    {
+      "id": "skyline-spot",
+      "type": "choice",
+      "text": "Şehrin manzarasını ilk nereden göreceğiz?",
+      "options": [
+        "Tsim Sha Tsui sahili",
+        "Victoria Peak",
+        "Star Ferry",
+        "Otel odası",
+        "Diğer"
+      ]
+    }
+  ]
+}

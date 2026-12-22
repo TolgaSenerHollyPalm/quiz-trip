@@ -1,0 +1,3594 @@
+{
+  "schemaVersion": 1,
+  "id": "hk-disney-pixar",
+  "title": "Disney ve Pixar",
+  "country": "HK",
+  "city": "Hong Kong",
+  "cityId": "hong-kong",
+  "version": 1,
+  "updatedAt": "2026-12-23",
+  "categories": [
+    {
+      "id": "pixar",
+      "label": "Pixar"
+    },
+    {
+      "id": "disney",
+      "label": "Disney"
+    },
+    {
+      "id": "disneyland",
+      "label": "Hong Kong Disneyland"
+    }
+  ],
+  "questions": [
+    {
+      "id": "dsn-px-001",
+      "category": "pixar",
+      "difficulty": "easy",
+      "text": "Pixar'ın ilk uzun metrajlı filmi hangisidir?",
+      "options": [
+        "Kayıp Balık Nemo",
+        "Sevimli Canavarlar",
+        "Arabalar",
+        "Oyuncak Hikâyesi"
+      ],
+      "answerIndex": 3,
+      "explanation": "1995'te gösterime giren Oyuncak Hikâyesi (Toy Story), tamamı bilgisayarla yapılan ilk uzun metrajlı filmdir."
+    },
+    {
+      "id": "dsn-px-002",
+      "category": "pixar",
+      "difficulty": "easy",
+      "text": "Woody nasıl bir oyuncaktır?",
+      "options": [
+        "Astronot",
+        "Şövalye",
+        "Kovboy",
+        "Korsan"
+      ],
+      "answerIndex": 2,
+      "explanation": "Woody, ipi çekilince konuşan bir kovboy bebektir."
+    },
+    {
+      "id": "dsn-px-003",
+      "category": "pixar",
+      "difficulty": "easy",
+      "text": "Woody ile Buzz'ın ilk filmdeki sahibi kimdir?",
+      "options": [
+        "Sid",
+        "Andy",
+        "Al",
+        "Bonnie"
+      ],
+      "answerIndex": 1,
+      "explanation": "Andy'nin en sevdiği oyuncak Woody'dir; doğum gününde Buzz gelince işler karışır."
+    },
+    {
+      "id": "dsn-px-004",
+      "category": "pixar",
+      "difficulty": "medium",
+      "text": "Andy'nin soyadı nedir?",
+      "options": [
+        "Davis",
+        "Phillips",
+        "Anderson",
+        "Parker"
+      ],
+      "answerIndex": 0,
+      "explanation": "Andy Davis, annesi ve kız kardeşi Molly ile yaşar."
+    },
+    {
+      "id": "dsn-px-005",
+      "category": "pixar",
+      "difficulty": "medium",
+      "text": "Oyuncak Hikâyesi'nde oyuncakları söküp parçalayan komşu çocuk kimdir?",
+      "options": [
+        "Al",
+        "Sid",
+        "Andy",
+        "Russell"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sid Phillips, parçaladığı oyuncaklardan tuhaf yaratıklar yapar."
+    },
+    {
+      "id": "dsn-px-006",
+      "category": "pixar",
+      "difficulty": "medium",
+      "text": "Üç gözlü yeşil uzaylı oyuncaklar ilk filmde hangi mekândaki makinede yaşar?",
+      "options": [
+        "Pizza Planet",
+        "Al'ın oyuncakçısı",
+        "Bir benzin istasyonu",
+        "Sunnyside kreşi"
+      ],
+      "answerIndex": 0,
+      "explanation": "Uzaylılar, Pizza Planet'taki oyuncak kapma makinesindedir; kimin seçileceğini kıskacın belirlediğini söylerler."
+    },
+    {
+      "id": "dsn-px-007",
+      "category": "pixar",
+      "difficulty": "easy",
+      "text": "Oyuncak Hikâyesi'ndeki Rex ne tür bir oyuncaktır?",
+      "options": [
+        "Ejderha",
+        "Kertenkele",
+        "Dinozor",
+        "Timsah"
+      ],
+      "answerIndex": 2,
+      "explanation": "Rex ürkek bir tiranozordur; yeterince korkutucu olamamaktan endişelenir."
+    },
+    {
+      "id": "dsn-px-008",
+      "category": "pixar",
+      "difficulty": "medium",
+      "text": "Gövdesi yaylı oyuncak Slinky hangi hayvandır?",
+      "options": [
+        "At",
+        "Kedi",
+        "Tırtıl",
+        "Köpek"
+      ],
+      "answerIndex": 3,
+      "explanation": "Slinky, gövdesi yaydan bir sosis köpektir (dachshund)."
+    },
+    {
+      "id": "dsn-px-009",
+      "category": "pixar",
+      "difficulty": "medium",
+      "text": "Woody'nin sadık oyuncak atının adı nedir?",
+      "options": [
+        "Bullseye",
+        "Angus",
+        "Maximus",
+        "Buttercup"
+      ],
+      "answerIndex": 0,
+      "explanation": "Bullseye ilk kez Oyuncak Hikâyesi 2'de, kovboy kız Jessie ile birlikte görünür."
+    },
+    {
+      "id": "dsn-px-010",
+      "category": "pixar",
+      "difficulty": "medium",
+      "text": "Oyuncak Hikâyesi 2'de Woody'yi çalan Al'ın mesleği nedir?",
+      "options": [
+        "Kamyon şoförü",
+        "Müze bekçisi",
+        "Çizgi film yapımcısı",
+        "Oyuncakçı dükkânı sahibi"
+      ],
+      "answerIndex": 3,
+      "explanation": "Al, Woody'yi Japonya'daki bir müzeye satmak ister."
+    },
+    {
+      "id": "dsn-px-011",
+      "category": "pixar",
+      "difficulty": "hard",
+      "text": "Woody'nin yıldızı olduğu eski siyah beyaz televizyon programının adı nedir?",
+      "options": [
+        "Wild West Woody",
+        "Woody's Roundup",
+        "Woody's Rodeo",
+        "Sheriff Woody Show"
+      ],
+      "answerIndex": 1,
+      "explanation": "Woody, değerli bir koleksiyon parçası olduğunu ikinci filmde öğrenir."
+    },
+    {
+      "id": "dsn-px-012",
+      "category": "pixar",
+      "difficulty": "medium",
+      "text": "Oyuncak Hikâyesi 3'te oyuncaklar bir bağış kutusuyla nereye gider?",
+      "options": [
+        "Bir hastaneye",
+        "Bir huzurevine",
+        "Bir kreşe",
+        "Bir müzeye"
+      ],
+      "answerIndex": 2,
+      "explanation": "Sunnyside Kreşi ilk başta cennet gibi görünür ama Lotso'nun yönetimindedir."
+    },
+    {
+      "id": "dsn-px-013",
+      "category": "pixar",
+      "difficulty": "medium",
+      "text": "Oyuncak Hikâyesi 3'teki pembe ayı Lotso ne kokar?",
+      "options": [
+        "Lavanta",
+        "Çilek",
+        "Vanilya",
+        "Karpuz"
+      ],
+      "answerIndex": 1,
+      "explanation": "Lotso'nun tam adı Lots-o'-Huggin' Bear'dır."
+    },
+    {
+      "id": "dsn-px-014",
+      "category": "pixar",
+      "difficulty": "easy",
+      "text": "Oyuncak Hikâyesi 3'ün sonunda Andy oyuncaklarını kime verir?",
+      "options": [
+        "Bonnie",
+        "Molly",
+        "Boo",
+        "Sid"
+      ],
+      "answerIndex": 0,
+      "explanation": "Andy üniversiteye giderken oyuncaklarını küçük Bonnie'ye bırakır."
+    },
+    {
+      "id": "dsn-px-015",
+      "category": "pixar",
+      "difficulty": "easy",
+      "text": "Oyuncak Hikâyesi 4'te Bonnie, Forky'yi neyden yapar?",
+      "options": [
+        "Tahta mandaldan",
+        "Diş fırçasından",
+        "Çatal kaşıktan",
+        "Kurşun kalemden"
+      ],
+      "answerIndex": 2,
+      "explanation": "Forky kendini oyuncak değil çöp sanır ve sürekli çöpe kaçar."
+    },
+    {
+      "id": "dsn-px-016",
+      "category": "pixar",
+      "difficulty": "medium",
+      "text": "Oyuncak Hikâyesi 4'teki motosikletli gösterici Duke Caboom hangi ülkedendir?",
+      "options": [
+        "İngiltere",
+        "Meksika",
+        "Avustralya",
+        "Kanada"
+      ],
+      "answerIndex": 3,
+      "explanation": "Duke Caboom, 1970'lerden kalma Kanadalı bir oyuncaktır; onu Keanu Reeves seslendirdi."
+    },
+    {
+      "id": "dsn-px-017",
+      "category": "pixar",
+      "difficulty": "hard",
+      "text": "Oyuncak Hikâyesi 4'te Gabby Gabby, Woody'nin hangi parçasını ister?",
+      "options": [
+        "Şapkasını",
+        "Şerif yıldızını",
+        "Ses kutusunu",
+        "Çizmelerini"
+      ],
+      "answerIndex": 2,
+      "explanation": "Gabby Gabby'nin kendi ses kutusu fabrikadan bozuk çıkmıştır."
+    },
+    {
+      "id": "dsn-px-018",
+      "category": "pixar",
+      "difficulty": "hard",
+      "text": "İlk Oyuncak Hikâyesi filmini kim yönetti?",
+      "options": [
+        "Brad Bird",
+        "Pete Docter",
+        "Andrew Stanton",
+        "John Lasseter"
+      ],
+      "answerIndex": 3,
+      "explanation": "John Lasseter, Bir Böceğin Yaşamı ve Arabalar'ı da yönetti."
+    },
+    {
+      "id": "dsn-px-019",
+      "category": "pixar",
+      "difficulty": "hard",
+      "text": "Oyuncak Hikâyesi filmlerinin müziklerini kim besteledi?",
+      "options": [
+        "Randy Newman",
+        "Hans Zimmer",
+        "Michael Giacchino",
+        "Alan Menken"
+      ],
+      "answerIndex": 0,
+      "explanation": "Newman, dizinin ünlü dostluk şarkısını da yazıp seslendirdi."
+    },
+    {
+      "id": "dsn-px-020",
+      "category": "pixar",
+      "difficulty": "medium",
+      "text": "Buzz Işıkyılı'nın baş düşmanı kimdir?",
+      "options": [
+        "Syndrome",
+        "İmparator Zurg",
+        "Lotso",
+        "Hopper"
+      ],
+      "answerIndex": 1,
+      "explanation": "Zurg, Oyuncak Hikâyesi 2'de Buzz'ın karşısına çıkar."
+    },
+    {
+      "id": "dsn-px-021",
+      "category": "pixar",
+      "difficulty": "medium",
+      "text": "Buzz Işıkyılı adını hangi gerçek astronottan alır?",
+      "options": [
+        "Neil Armstrong",
+        "John Glenn",
+        "Yuri Gagarin",
+        "Buzz Aldrin"
+      ],
+      "answerIndex": 3,
+      "explanation": "Buzz Aldrin, Apollo 11 ile Ay'a ayak basan ikinci insandır."
+    },
+    {
+      "id": "dsn-px-022",
+      "category": "pixar",
+      "difficulty": "easy",
+      "text": "Bir Böceğin Yaşamı'nın kahramanı Flik hangi böcektir?",
+      "options": [
+        "Uğur böceği",
+        "Çekirge",
+        "Karınca",
+        "Arı"
+      ],
+      "answerIndex": 2,
+      "explanation": "Flik, buluşlarıyla kolonisinin başını derde sokan bir karıncadır (A Bug's Life, 1998)."
+    },
+    {
+      "id": "dsn-px-023",
+      "category": "pixar",
+      "difficulty": "medium",
+      "text": "Bir Böceğin Yaşamı'nda karıncalardan yiyecek isteyen böcekler hangileridir?",
+      "options": [
+        "Eşek arıları",
+        "Çekirgeler",
+        "Hamam böcekleri",
+        "Örümcekler"
+      ],
+      "answerIndex": 1,
+      "explanation": "Çekirgelerin lideri Hopper'dır."
+    },
+    {
+      "id": "dsn-px-024",
+      "category": "pixar",
+      "difficulty": "medium",
+      "text": "Bir Böceğin Yaşamı'nda Flik'in savaşçı sandığı böcekler aslında kimdir?",
+      "options": [
+        "Sirk göstericileri",
+        "Hırsızlar",
+        "Askerler",
+        "Aşçılar"
+      ],
+      "answerIndex": 0,
+      "explanation": "Flik, işsiz kalmış bir sirk ekibini savaşçı sanıp koloniye getirir."
+    },
+    {
+      "id": "dsn-px-025",
+      "category": "pixar",
+      "difficulty": "hard",
+      "text": "Bir Böceğin Yaşamı'ndaki Alman aksanlı, obur Heimlich hangi hayvandır?",
+      "options": [
+        "Salyangoz",
+        "Gergedan böceği",
+        "Tırtıl",
+        "Solucan"
+      ],
+      "answerIndex": 2,
+      "explanation": "Heimlich'in hayali güzel bir kelebek olmaktır."
+    },
+    {
+      "id": "dsn-px-026",
+      "category": "pixar",
+      "difficulty": "easy",
+      "text": "Sevimli Canavarlar'daki Mike Wazowski'nin kaç gözü vardır?",
+      "options": [
+        "Üç",
+        "Bir",
+        "İki",
+        "Beş"
+      ],
+      "answerIndex": 1,
+      "explanation": "Yeşil ve yuvarlak Mike, Sulley'nin en yakın arkadaşıdır (Monsters, Inc., 2001)."
+    },
+    {
+      "id": "dsn-px-027",
+      "category": "pixar",
+      "difficulty": "medium",
+      "text": "Sevimli Canavarlar'da canavarların yaşadığı şehrin adı nedir?",
+      "options": [
+        "Portorosso",
+        "Radiator Springs",
+        "Metroville",
+        "Monstropolis"
+      ],
+      "answerIndex": 3,
+      "explanation": "Şehrin enerjisini Monsters, Inc. şirketi sağlar."
+    },
+    {
+      "id": "dsn-px-028",
+      "category": "pixar",
+      "difficulty": "easy",
+      "text": "Sevimli Canavarlar'da şehrin enerjisi filmin başında neyden elde edilir?",
+      "options": [
+        "Çocuk çığlıklarından",
+        "Rüzgârdan",
+        "Güneş ışığından",
+        "Şimşekten"
+      ],
+      "answerIndex": 0,
+      "explanation": "Filmin sonunda kahkahanın çığlıktan çok daha güçlü olduğu anlaşılır."
+    },
+    {
+      "id": "dsn-px-029",
+      "category": "pixar",
+      "difficulty": "easy",
+      "text": "Sevimli Canavarlar'da canavarların dünyasına giren küçük kızın adı nedir?",
+      "options": [
+        "Boo",
+        "Riley",
+        "Molly",
+        "Bonnie"
+      ],
+      "answerIndex": 0,
+      "explanation": "Boo, Sulley'den hiç korkmaz."
+    },
+    {
+      "id": "dsn-px-030",
+      "category": "pixar",
+      "difficulty": "medium",
+      "text": "Sevimli Canavarlar'da renk değiştirip ortama karışabilen sürüngen benzeri rakip kimdir?",
+      "options": [
+        "Fungus",
+        "Randall",
+        "Waternoose",
+        "Roz"
+      ],
+      "answerIndex": 1,
+      "explanation": "Randall Boggs, bukalemun gibi bulunduğu yerin rengini alır."
+    },
+    {
+      "id": "dsn-px-031",
+      "category": "pixar",
+      "difficulty": "hard",
+      "text": "Sulley'nin tam adı nedir?",
+      "options": [
+        "John B. Sullivan",
+        "Henry J. Sullivan",
+        "James P. Sullivan",
+        "Michael Sullivan"
+      ],
+      "answerIndex": 2,
+      "explanation": "Mavi tüylü Sulley, şirketin en iyi korkutucusudur."
+    },
+    {
+      "id": "dsn-px-032",
+      "category": "pixar",
+      "difficulty": "hard",
+      "text": "Mike ile Sulley, Sevimli Canavarlar'da nereye sürülür?",
+      "options": [
+        "Amazon ormanları",
+        "Sahra Çölü",
+        "Grönland",
+        "Himalayalar"
+      ],
+      "answerIndex": 3,
+      "explanation": "Orada onları dost canlısı bir Yeti karşılar."
+    },
+    {
+      "id": "dsn-px-033",
+      "category": "pixar",
+      "difficulty": "medium",
+      "text": "Boo, Sulley'ye hangi hayvanın adıyla seslenir?",
+      "options": [
+        "Ayı",
+        "Tavşan",
+        "Köpek",
+        "Kedi"
+      ],
+      "answerIndex": 3,
+      "explanation": "Boo, dev tüylü canavara \"kedi\" der."
+    },
+    {
+      "id": "dsn-px-034",
+      "category": "pixar",
+      "difficulty": "medium",
+      "text": "Sevimli Canavarlar Üniversitesi'nde Mike ile Sulley birlikte hangi öğrenci grubunda yarışır?",
+      "options": [
+        "Jaws Theta Chi",
+        "Oozma Kappa",
+        "Python Nu Kappa",
+        "Slugma Slugma Kappa"
+      ],
+      "answerIndex": 1,
+      "explanation": "Oozma Kappa, korkutma programına giremeyenlerin grubudur; Korku Oyunları'na katılır (Monsters University, 2013)."
+    },
+    {
+      "id": "dsn-px-035",
+      "category": "pixar",
+      "difficulty": "hard",
+      "text": "Sevimli Canavarlar Üniversitesi'ndeki korkutucu dekanın adı nedir?",
+      "options": [
+        "Knight",
+        "Worthington",
+        "Hardscrabble",
+        "Waternoose"
+      ],
+      "answerIndex": 2,
+      "explanation": "Dekan Hardscrabble, yarasa kanatlı ve çok ayaklı bir canavardır; onu Helen Mirren seslendirdi."
+    },
+    {
+      "id": "dsn-px-036",
+      "category": "pixar",
+      "difficulty": "easy",
+      "text": "Nemo ne tür bir balıktır?",
+      "options": [
+        "Palyaço balığı",
+        "Balon balığı",
+        "Köpekbalığı",
+        "Japon balığı"
+      ],
+      "answerIndex": 0,
+      "explanation": "Nemo ve babası Marlin bir deniz şakayığında yaşar (Finding Nemo, 2003)."
+    },
+    {
+      "id": "dsn-px-037",
+      "category": "pixar",
+      "difficulty": "easy",
+      "text": "Dori'nin en belirgin sorunu nedir?",
+      "options": [
+        "Çabuk unutması",
+        "Yüzememesi",
+        "Çok uyuması",
+        "Karanlıktan korkması"
+      ],
+      "answerIndex": 0,
+      "explanation": "Dori'nin kısa süreli hafıza kaybı vardır."
+    },
+    {
+      "id": "dsn-px-038",
+      "category": "pixar",
+      "difficulty": "medium",
+      "text": "Nemo yakalandıktan sonra hangi şehirdeki bir akvaryuma konur?",
+      "options": [
+        "Miami",
+        "Melbourne",
+        "Sidney",
+        "Honolulu"
+      ],
+      "answerIndex": 2,
+      "explanation": "Akvaryum, Sidney'de bir dişçinin muayenehanesindedir."
+    },
+    {
+      "id": "dsn-px-039",
+      "category": "pixar",
+      "difficulty": "medium",
+      "text": "Nemo'nun hangi yüzgeci öbüründen küçüktür?",
+      "options": [
+        "Kuyruk yüzgeci",
+        "Sağ yüzgeci",
+        "Sırt yüzgeci",
+        "Sol yüzgeci"
+      ],
+      "answerIndex": 1,
+      "explanation": "Marlin buna \"şanslı yüzgeç\" der."
+    },
+    {
+      "id": "dsn-px-040",
+      "category": "pixar",
+      "difficulty": "hard",
+      "text": "Dori'nin ezberlediği dalgıç maskesindeki adres hangi sokaktadır?",
+      "options": [
+        "Koala Street",
+        "Coral Road",
+        "Harbour Lane",
+        "Wallaby Way"
+      ],
+      "answerIndex": 3,
+      "explanation": "Adres \"P. Sherman, 42 Wallaby Way, Sidney\"dir; Nemo da dişçi Philip Sherman'ın akvaryumundadır."
+    },
+    {
+      "id": "dsn-px-041",
+      "category": "pixar",
+      "difficulty": "medium",
+      "text": "Kayıp Balık Nemo'daki sakin tavırlı Crush hangi hayvandır?",
+      "options": [
+        "Yunus",
+        "Denizatı",
+        "Ahtapot",
+        "Deniz kaplumbağası"
+      ],
+      "answerIndex": 3,
+      "explanation": "Crush 150 yaşındadır ve oğlunun adı Squirt'tür."
+    },
+    {
+      "id": "dsn-px-042",
+      "category": "pixar",
+      "difficulty": "medium",
+      "text": "Kayıp Balık Nemo'da balık yemeyi bırakmaya çalışan Bruce hangi türdendir?",
+      "options": [
+        "Büyük beyaz köpekbalığı",
+        "Katil balina",
+        "Barakuda",
+        "Çekiçbaş köpekbalığı"
+      ],
+      "answerIndex": 0,
+      "explanation": "Bruce, balık yememeye çalışan köpekbalıklarının destek grubundadır."
+    },
+    {
+      "id": "dsn-px-043",
+      "category": "pixar",
+      "difficulty": "medium",
+      "text": "Marlin ile Dori, kaplumbağalarla birlikte hangi akıntıya katılır?",
+      "options": [
+        "Kuroşio Akıntısı",
+        "Doğu Avustralya Akıntısı",
+        "Humboldt Akıntısı",
+        "Gulf Stream"
+      ],
+      "answerIndex": 1,
+      "explanation": "Bu akıntı gerçekten vardır ve Avustralya'nın doğu kıyısı boyunca güneye iner."
+    },
+    {
+      "id": "dsn-px-044",
+      "category": "pixar",
+      "difficulty": "hard",
+      "text": "Nemo'nun annesinin adı nedir?",
+      "options": [
+        "Pearl",
+        "Peach",
+        "Coral",
+        "Deb"
+      ],
+      "answerIndex": 2,
+      "explanation": "Coral ve yumurtaların neredeyse hepsi filmin başında bir barakudaya yem olur."
+    },
+    {
+      "id": "dsn-px-045",
+      "category": "pixar",
+      "difficulty": "hard",
+      "text": "Dori hangi balık türündendir?",
+      "options": [
+        "Mavi cerrah balığı",
+        "Papağan balığı",
+        "Kelebek balığı",
+        "Melek balığı"
+      ],
+      "answerIndex": 0,
+      "explanation": "Mavi tang da denen tür, Hint ve Pasifik okyanuslarındaki mercan resiflerinde yaşar."
+    },
+    {
+      "id": "dsn-px-046",
+      "category": "pixar",
+      "difficulty": "medium",
+      "text": "Kayıp Balık Dori'deki ahtapot Hank'in kaç kolu vardır?",
+      "options": [
+        "6",
+        "7",
+        "10",
+        "8"
+      ],
+      "answerIndex": 1,
+      "explanation": "Bir kolunu kaybeden Hank'e Dori \"septopus\" der (Finding Dory, 2016)."
+    },
+    {
+      "id": "dsn-px-047",
+      "category": "pixar",
+      "difficulty": "hard",
+      "text": "Kayıp Balık Dori'de Dori'nin çocukluk arkadaşı Destiny hangi türdendir?",
+      "options": [
+        "Deniz aslanı",
+        "Beluga",
+        "Yunus",
+        "Balina köpekbalığı"
+      ],
+      "answerIndex": 3,
+      "explanation": "Destiny iyi göremez; komşusu Bailey ise bir belugadır."
+    },
+    {
+      "id": "dsn-px-048",
+      "category": "pixar",
+      "difficulty": "easy",
+      "text": "İnanılmaz Aile'de Dash'in süper gücü nedir?",
+      "options": [
+        "Görünmez olmak",
+        "Esnemek",
+        "Çok hızlı koşmak",
+        "Uçmak"
+      ],
+      "answerIndex": 2,
+      "explanation": "Dash suyun üstünde bile koşabilir (The Incredibles, 2004)."
+    },
+    {
+      "id": "dsn-px-049",
+      "category": "pixar",
+      "difficulty": "easy",
+      "text": "İnanılmaz Aile'de Violet hangi güce sahiptir?",
+      "options": [
+        "Buz üretmek",
+        "Işınlanmak",
+        "Zihin okumak",
+        "Görünmez olmak"
+      ],
+      "answerIndex": 3,
+      "explanation": "Violet ayrıca güç alanı da oluşturabilir."
+    },
+    {
+      "id": "dsn-px-050",
+      "category": "pixar",
+      "difficulty": "easy",
+      "text": "İnanılmaz Aile'nin annesi Helen'in süper gücü nedir?",
+      "options": [
+        "Uçmak",
+        "Esnemek",
+        "Küçülmek",
+        "Ateş çıkarmak"
+      ],
+      "answerIndex": 1,
+      "explanation": "Helen'in süper kahraman adı Türkçede Elastikkız, İngilizcede Elastigirl'dür."
+    },
+    {
+      "id": "dsn-px-051",
+      "category": "pixar",
+      "difficulty": "medium",
+      "text": "Frozone hangi güçle savaşır?",
+      "options": [
+        "Buz",
+        "Ateş",
+        "Ses",
+        "Şimşek"
+      ],
+      "answerIndex": 0,
+      "explanation": "Frozone, havadaki nemi dondurur; onu Samuel L. Jackson seslendirdi."
+    },
+    {
+      "id": "dsn-px-052",
+      "category": "pixar",
+      "difficulty": "medium",
+      "text": "Kostüm tasarımcısı Edna'nın kostümlerde kesinlikle istemediği şey nedir?",
+      "options": [
+        "Maske",
+        "Kemer",
+        "Pelerin",
+        "Eldiven"
+      ],
+      "answerIndex": 2,
+      "explanation": "Edna'ya göre pelerin, birçok süper kahramanın başına kaza açmıştır."
+    },
+    {
+      "id": "dsn-px-053",
+      "category": "pixar",
+      "difficulty": "medium",
+      "text": "İnanılmaz Aile'nin en küçük üyesinin adı nedir?",
+      "options": [
+        "Buddy",
+        "Tony",
+        "Dash",
+        "Jack-Jack"
+      ],
+      "answerIndex": 3,
+      "explanation": "Bebek Jack-Jack'in güçleri ilk filmin sonunda ortaya çıkar."
+    },
+    {
+      "id": "dsn-px-054",
+      "category": "pixar",
+      "difficulty": "hard",
+      "text": "İnanılmaz Aile'nin kötü adamı Syndrome'un gerçek adı nedir?",
+      "options": [
+        "Winston Deavor",
+        "Buddy Pine",
+        "Lucius Best",
+        "Bob Parr"
+      ],
+      "answerIndex": 1,
+      "explanation": "Çocukken Bay İnanılmaz'ın yardımcısı olmak istemiş ama reddedilmiştir."
+    },
+    {
+      "id": "dsn-px-055",
+      "category": "pixar",
+      "difficulty": "hard",
+      "text": "İnanılmaz Aile'de Edna Mode'u kim seslendirdi?",
+      "options": [
+        "John Lasseter",
+        "Meryl Streep",
+        "Filmin yönetmeni Brad Bird",
+        "Holly Hunter"
+      ],
+      "answerIndex": 2,
+      "explanation": "Brad Bird her iki filmi de yazıp yönetti."
+    },
+    {
+      "id": "dsn-px-056",
+      "category": "pixar",
+      "difficulty": "hard",
+      "text": "İnanılmaz Aile 2'de insanları ekranlarla hipnotize eden kötünün takma adı nedir?",
+      "options": [
+        "Screenslaver",
+        "Underminer",
+        "Bomb Voyage",
+        "Syndrome"
+      ],
+      "answerIndex": 0,
+      "explanation": "Maskenin arkasındaki kişi Evelyn Deavor'dır."
+    },
+    {
+      "id": "dsn-px-057",
+      "category": "pixar",
+      "difficulty": "easy",
+      "text": "Arabalar'da Şimşek McQueen'in yarış numarası kaçtır?",
+      "options": [
+        "51",
+        "95",
+        "43",
+        "86"
+      ],
+      "answerIndex": 1,
+      "explanation": "95 sayısı, Oyuncak Hikâyesi'nin çıktığı 1995 yılına göndermedir (Cars, 2006)."
+    },
+    {
+      "id": "dsn-px-058",
+      "category": "pixar",
+      "difficulty": "easy",
+      "text": "Arabalar'daki Mater ne tür bir araçtır?",
+      "options": [
+        "İtfaiye aracı",
+        "Traktör",
+        "Otobüs",
+        "Çekici"
+      ],
+      "answerIndex": 3,
+      "explanation": "Paslı çekici Mater, McQueen'in en yakın arkadaşı olur."
+    },
+    {
+      "id": "dsn-px-059",
+      "category": "pixar",
+      "difficulty": "medium",
+      "text": "Şimşek McQueen'in yolunun düştüğü küçük kasabanın adı nedir?",
+      "options": [
+        "Monstropolis",
+        "Piston Valley",
+        "Radiator Springs",
+        "Paradise Falls"
+      ],
+      "answerIndex": 2,
+      "explanation": "Kasaba, otoyol açılınca unutulmuş eski bir duraktır."
+    },
+    {
+      "id": "dsn-px-060",
+      "category": "pixar",
+      "difficulty": "medium",
+      "text": "Radiator Springs hangi ünlü yolun üzerindedir?",
+      "options": [
+        "Route 66",
+        "Route 1",
+        "Broadway",
+        "Pasifik Kıyı Yolu"
+      ],
+      "answerIndex": 0,
+      "explanation": "Route 66, Chicago ile Kaliforniya'yı bağlayan tarihî yoldur."
+    },
+    {
+      "id": "dsn-px-061",
+      "category": "pixar",
+      "difficulty": "hard",
+      "text": "Arabalar'daki Doc Hudson yarışçıyken kaç Piston Kupası kazanmıştır?",
+      "options": [
+        "1",
+        "5",
+        "3",
+        "7"
+      ],
+      "answerIndex": 2,
+      "explanation": "Yarışlarda Fabulous Hudson Hornet adıyla tanınan Doc'un kariyeri büyük bir kazayla bitmiştir."
+    },
+    {
+      "id": "dsn-px-062",
+      "category": "pixar",
+      "difficulty": "medium",
+      "text": "Arabalar'daki Luigi'nin dükkânı ne satar?",
+      "options": [
+        "Benzin",
+        "Boya",
+        "Korna",
+        "Lastik"
+      ],
+      "answerIndex": 3,
+      "explanation": "Luigi, Ferrari hayranı bir Fiat 500'dür; yardımcısı forklift Guido'dur."
+    },
+    {
+      "id": "dsn-px-063",
+      "category": "pixar",
+      "difficulty": "hard",
+      "text": "Arabalar'daki Sally hangi marka otomobildir?",
+      "options": [
+        "Jaguar",
+        "Porsche",
+        "Ferrari",
+        "Chevrolet"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sally Carrera, mavi bir Porsche 911'dir."
+    },
+    {
+      "id": "dsn-px-064",
+      "category": "pixar",
+      "difficulty": "medium",
+      "text": "Arabalar filminde yarışçıların kazanmak istediği kupanın adı nedir?",
+      "options": [
+        "Piston Kupası",
+        "Motor Kupası",
+        "Şampiyon Tekeri",
+        "Altın Direksiyon"
+      ],
+      "answerIndex": 0,
+      "explanation": "McQueen ilk filmde kupayı kazanmak yerine kaza yapan Kral'ın (The King) yarışı bitirmesine yardım eder."
+    },
+    {
+      "id": "dsn-px-065",
+      "category": "pixar",
+      "difficulty": "hard",
+      "text": "Arabalar 2'de Mater'ı ajan sanan İngiliz casus arabanın adı nedir?",
+      "options": [
+        "Finn McMissile",
+        "Miles Axlerod",
+        "Siddeley",
+        "Francesco Bernoulli"
+      ],
+      "answerIndex": 0,
+      "explanation": "Finn'i Michael Caine seslendirdi (Cars 2, 2011)."
+    },
+    {
+      "id": "dsn-px-066",
+      "category": "pixar",
+      "difficulty": "medium",
+      "text": "Arabalar 3'te McQueen'in antrenörü kimdir?",
+      "options": [
+        "Holley Shiftwell",
+        "Sally",
+        "Cruz Ramirez",
+        "Jackson Storm"
+      ],
+      "answerIndex": 2,
+      "explanation": "Cruz'un hayali de yarışçı olmaktır (Cars 3, 2017)."
+    },
+    {
+      "id": "dsn-px-067",
+      "category": "pixar",
+      "difficulty": "easy",
+      "text": "Ratatuy'un kahramanı Remy hangi hayvandır?",
+      "options": [
+        "Kedi",
+        "Sıçan",
+        "Sincap",
+        "Köstebek"
+      ],
+      "answerIndex": 1,
+      "explanation": "Remy'nin koku ve tat alma duyusu çok güçlüdür (Ratatouille, 2007)."
+    },
+    {
+      "id": "dsn-px-068",
+      "category": "pixar",
+      "difficulty": "easy",
+      "text": "Ratatuy filmi hangi şehirde geçer?",
+      "options": [
+        "Brüksel",
+        "Roma",
+        "Lyon",
+        "Paris"
+      ],
+      "answerIndex": 3,
+      "explanation": "Yönetmen Brad Bird ve ekipten bazı kişiler ilham almak için Paris'e gitti."
+    },
+    {
+      "id": "dsn-px-069",
+      "category": "pixar",
+      "difficulty": "medium",
+      "text": "Remy, Linguini'nin hareketlerini nasıl yönetir?",
+      "options": [
+        "Saçlarını çekerek",
+        "Kulağına fısıldayarak",
+        "Kaşıkla vurarak",
+        "Notlar yazarak"
+      ],
+      "answerIndex": 0,
+      "explanation": "Remy, aşçı şapkasının altına saklanır."
+    },
+    {
+      "id": "dsn-px-070",
+      "category": "pixar",
+      "difficulty": "medium",
+      "text": "Ratatuy'daki korkulan restoran eleştirmeninin adı nedir?",
+      "options": [
+        "Skinner",
+        "Auguste Gusteau",
+        "Anton Ego",
+        "Horst"
+      ],
+      "answerIndex": 2,
+      "explanation": "Ego'nun çalışma odası tabut biçimindedir."
+    },
+    {
+      "id": "dsn-px-071",
+      "category": "pixar",
+      "difficulty": "medium",
+      "text": "Anton Ego'yu bir anda çocukluğuna götüren yemek hangisidir?",
+      "options": [
+        "Kruvasan",
+        "Soğan çorbası",
+        "Omlet",
+        "Ratatuy"
+      ],
+      "answerIndex": 3,
+      "explanation": "Ratatuy, Fransa'nın güneyinden sebzeli bir köylü yemeğidir."
+    },
+    {
+      "id": "dsn-px-072",
+      "category": "pixar",
+      "difficulty": "medium",
+      "text": "Ratatuy'da Remy'nin idolü olan ünlü aşçı kimdir?",
+      "options": [
+        "Django",
+        "Auguste Gusteau",
+        "Skinner",
+        "Lalo"
+      ],
+      "answerIndex": 1,
+      "explanation": "Gusteau'nun kitabı, herkesin yemek yapabileceğini söyler."
+    },
+    {
+      "id": "dsn-px-073",
+      "category": "pixar",
+      "difficulty": "hard",
+      "text": "Gusteau'nun mutfağındaki tek kadın aşçının adı nedir?",
+      "options": [
+        "Camille",
+        "Colette",
+        "Giselle",
+        "Amélie"
+      ],
+      "answerIndex": 1,
+      "explanation": "Colette Tatou, Linguini'ye mutfağın kurallarını öğretir."
+    },
+    {
+      "id": "dsn-px-074",
+      "category": "pixar",
+      "difficulty": "hard",
+      "text": "Ratatuy'da Remy'nin erkek kardeşinin adı nedir?",
+      "options": [
+        "Emile",
+        "Marcel",
+        "Gusteau",
+        "Django"
+      ],
+      "answerIndex": 0,
+      "explanation": "Emile, ne bulursa yer; babaları Django ise sürünün lideridir."
+    },
+    {
+      "id": "dsn-px-075",
+      "category": "pixar",
+      "difficulty": "easy",
+      "text": "Vol-i'nin Dünya'daki işi nedir?",
+      "options": [
+        "Yıldızları saymak",
+        "Ağaç dikmek",
+        "Çöpleri sıkıştırmak",
+        "Yemek yapmak"
+      ],
+      "answerIndex": 2,
+      "explanation": "Vol-i, terk edilmiş Dünya'da çalışan son çöp robotudur (WALL-E, 2008)."
+    },
+    {
+      "id": "dsn-px-076",
+      "category": "pixar",
+      "difficulty": "medium",
+      "text": "Vol-i filminde Eve, Dünya'da ne arar?",
+      "options": [
+        "Temiz su",
+        "Kayıp bir robot",
+        "İnsan kemikleri",
+        "Canlı bir bitki"
+      ],
+      "answerIndex": 3,
+      "explanation": "Bulduğu bitki, Dünya'da yeniden yaşanabileceğinin kanıtıdır."
+    },
+    {
+      "id": "dsn-px-077",
+      "category": "pixar",
+      "difficulty": "medium",
+      "text": "Vol-i filminde insanların yaşadığı uzay gemisinin adı nedir?",
+      "options": [
+        "Discovery",
+        "Axiom",
+        "Odyssey",
+        "Nostromo"
+      ],
+      "answerIndex": 1,
+      "explanation": "Gemideki insanlar uçan koltuklardan inmez hâle gelmiştir."
+    },
+    {
+      "id": "dsn-px-078",
+      "category": "pixar",
+      "difficulty": "medium",
+      "text": "Vol-i, bulduğu küçük bitkiyi neyin içine diker?",
+      "options": [
+        "Bir çaydanlığa",
+        "Bir kaska",
+        "Eski bir bota",
+        "Bir kahve kutusuna"
+      ],
+      "answerIndex": 2,
+      "explanation": "Vol-i bitkiyi Eve'e gösterince Eve bekleme konumuna geçer."
+    },
+    {
+      "id": "dsn-px-079",
+      "category": "pixar",
+      "difficulty": "medium",
+      "text": "Vol-i'nin Dünya'daki tek arkadaşı hangi hayvandır?",
+      "options": [
+        "Örümcek",
+        "Fare",
+        "Kuş",
+        "Hamam böceği"
+      ],
+      "answerIndex": 3,
+      "explanation": "Ekip böceğe Hal adını verdi."
+    },
+    {
+      "id": "dsn-px-080",
+      "category": "pixar",
+      "difficulty": "hard",
+      "text": "Vol-i'nin videokasetten tekrar tekrar izlediği müzikal hangisidir?",
+      "options": [
+        "Hello, Dolly!",
+        "Grease",
+        "Neşeli Günler",
+        "Mary Poppins"
+      ],
+      "answerIndex": 0,
+      "explanation": "Vol-i, el ele tutuşmayı bu 1969 yapımı filmden öğrenir."
+    },
+    {
+      "id": "dsn-px-081",
+      "category": "pixar",
+      "difficulty": "hard",
+      "text": "Vol-i filminde Dünya'yı çöple dolduran dev şirketin adı nedir?",
+      "options": [
+        "Buy n Large",
+        "Monsters, Inc.",
+        "Dinoco",
+        "Pizza Planet"
+      ],
+      "answerIndex": 0,
+      "explanation": "Şirket, insanları dev uzay gemileriyle Dünya'dan tahliye etmiştir."
+    },
+    {
+      "id": "dsn-px-082",
+      "category": "pixar",
+      "difficulty": "easy",
+      "text": "Yukarı Bak filminde Carl'ın evini ne uçurur?",
+      "options": [
+        "Pervaneler",
+        "Roketler",
+        "Balonlar",
+        "Kuşlar"
+      ],
+      "answerIndex": 2,
+      "explanation": "Carl evine binlerce helyum balonu bağlar (Up, 2009)."
+    },
+    {
+      "id": "dsn-px-083",
+      "category": "pixar",
+      "difficulty": "medium",
+      "text": "Yukarı Bak'ta Carl evini nereye götürmek ister?",
+      "options": [
+        "Niagara'ya",
+        "Everest'e",
+        "Büyük Kanyon'a",
+        "Cennet Şelaleleri'ne"
+      ],
+      "answerIndex": 3,
+      "explanation": "Şelale, Venezuela'daki Angel Şelalesi'nden esinlenmiştir."
+    },
+    {
+      "id": "dsn-px-084",
+      "category": "pixar",
+      "difficulty": "medium",
+      "text": "Yukarı Bak'taki Kevin nedir?",
+      "options": [
+        "Konuşan bir köpek",
+        "Dev bir kuş",
+        "Bir izci",
+        "Bir pilot"
+      ],
+      "answerIndex": 1,
+      "explanation": "Russell ona Kevin adını verir; sonra dişi olduğu anlaşılır."
+    },
+    {
+      "id": "dsn-px-085",
+      "category": "pixar",
+      "difficulty": "medium",
+      "text": "Yukarı Bak'ta köpek Dug nasıl konuşur?",
+      "options": [
+        "Sihirle",
+        "Bir papağan aracılığıyla",
+        "Telsizle",
+        "Özel tasmasıyla"
+      ],
+      "answerIndex": 3,
+      "explanation": "Tasmayı kâşif Charles Muntz icat etmiştir."
+    },
+    {
+      "id": "dsn-px-086",
+      "category": "pixar",
+      "difficulty": "medium",
+      "text": "Yukarı Bak'ta Russell'ın eksik olan rozeti ne içindir?",
+      "options": [
+        "Yaşlılara yardım",
+        "Kuş gözlemi",
+        "Kamp ateşi yakma",
+        "İlk yardım"
+      ],
+      "answerIndex": 0,
+      "explanation": "Russell bu yüzden Carl'ın kapısını çalar."
+    },
+    {
+      "id": "dsn-px-087",
+      "category": "pixar",
+      "difficulty": "hard",
+      "text": "Carl Fredricksen emekli olmadan önce ne iş yapıyordu?",
+      "options": [
+        "Postacı",
+        "Pilot",
+        "Balon satıcısı",
+        "Marangoz"
+      ],
+      "answerIndex": 2,
+      "explanation": "Eşi Ellie ile aynı hayvanat bahçesinde çalışırlardı."
+    },
+    {
+      "id": "dsn-px-088",
+      "category": "pixar",
+      "difficulty": "hard",
+      "text": "Yukarı Bak'ta Carl'ın çocukluk kahramanı olan kâşif kimdir?",
+      "options": [
+        "Percy Fawcett",
+        "Charles Muntz",
+        "Miles Axlerod",
+        "Tom Skinner"
+      ],
+      "answerIndex": 1,
+      "explanation": "Muntz'ın zeplininin adı \"Spirit of Adventure\"dır (Macera Ruhu)."
+    },
+    {
+      "id": "dsn-px-089",
+      "category": "pixar",
+      "difficulty": "easy",
+      "text": "Cesur filminin kahramanı Merida hangi silahta ustadır?",
+      "options": [
+        "Balta",
+        "Ok ve yay",
+        "Mızrak",
+        "Sapan"
+      ],
+      "answerIndex": 1,
+      "explanation": "Merida, onunla evlenecek kişiyi belirleyecek yarışmaya kendisi de katılır (Brave, 2012)."
+    },
+    {
+      "id": "dsn-px-090",
+      "category": "pixar",
+      "difficulty": "medium",
+      "text": "Cesur filmi nerede geçer?",
+      "options": [
+        "İrlanda",
+        "Norveç",
+        "Galler",
+        "İskoçya"
+      ],
+      "answerIndex": 3,
+      "explanation": "Hikâye Orta Çağ İskoçya'sında, Highlands'te geçer."
+    },
+    {
+      "id": "dsn-px-091",
+      "category": "pixar",
+      "difficulty": "medium",
+      "text": "Cesur filminde Merida'nın annesi büyü yüzünden neye dönüşür?",
+      "options": [
+        "Ayıya",
+        "Kurda",
+        "Geyiğe",
+        "Kuğuya"
+      ],
+      "answerIndex": 0,
+      "explanation": "Büyünün ikinci gün doğumundan önce bozulması gerekir."
+    },
+    {
+      "id": "dsn-px-092",
+      "category": "pixar",
+      "difficulty": "hard",
+      "text": "Merida'nın yaramaz erkek kardeşleri kaç kişidir?",
+      "options": [
+        "Beş",
+        "Dört",
+        "Üç",
+        "İki"
+      ],
+      "answerIndex": 2,
+      "explanation": "Üçüzlerin adları Harris, Hubert ve Hamish'tir."
+    },
+    {
+      "id": "dsn-px-093",
+      "category": "pixar",
+      "difficulty": "easy",
+      "text": "Ters Yüz'deki beş duygudan biri olmayan hangisidir?",
+      "options": [
+        "Merak",
+        "Neşe",
+        "Korku",
+        "Tiksinti"
+      ],
+      "answerIndex": 0,
+      "explanation": "Beş duygu Neşe, Üzüntü, Öfke, Korku ve Tiksinti'dir (Inside Out, 2015)."
+    },
+    {
+      "id": "dsn-px-094",
+      "category": "pixar",
+      "difficulty": "easy",
+      "text": "Ters Yüz'de Öfke ne renktir?",
+      "options": [
+        "Mavi",
+        "Yeşil",
+        "Kırmızı",
+        "Mor"
+      ],
+      "answerIndex": 2,
+      "explanation": "Öfke'nin görevi, Riley için işlerin adil olmasını sağlamaktır."
+    },
+    {
+      "id": "dsn-px-095",
+      "category": "pixar",
+      "difficulty": "easy",
+      "text": "Ters Yüz'de Üzüntü ne renktir?",
+      "options": [
+        "Sarı",
+        "Yeşil",
+        "Turuncu",
+        "Mavi"
+      ],
+      "answerIndex": 3,
+      "explanation": "Üzüntü mavi, Neşe sarı, Tiksinti yeşil, Korku mordur."
+    },
+    {
+      "id": "dsn-px-096",
+      "category": "pixar",
+      "difficulty": "medium",
+      "text": "Ters Yüz'de Riley'nin hayalî arkadaşının adı nedir?",
+      "options": [
+        "Ding Dong",
+        "Bing Bong",
+        "Boo",
+        "Forky"
+      ],
+      "answerIndex": 1,
+      "explanation": "Bing Bong pembe, pamuk şekerinden bir yaratıktır ve ağlayınca şeker döker."
+    },
+    {
+      "id": "dsn-px-097",
+      "category": "pixar",
+      "difficulty": "medium",
+      "text": "Ters Yüz'de Riley'nin ailesi hangi şehre taşınır?",
+      "options": [
+        "Chicago",
+        "San Francisco",
+        "New York",
+        "Seattle"
+      ],
+      "answerIndex": 1,
+      "explanation": "Aile Minnesota'dan gelir; Riley eski evini ve arkadaşlarını özler."
+    },
+    {
+      "id": "dsn-px-098",
+      "category": "pixar",
+      "difficulty": "medium",
+      "text": "Ters Yüz'de Riley hangi sporu yapar?",
+      "options": [
+        "Buz hokeyi",
+        "Yüzme",
+        "Futbol",
+        "Basketbol"
+      ],
+      "answerIndex": 0,
+      "explanation": "Ters Yüz 2 de bir hokey kampında geçer."
+    },
+    {
+      "id": "dsn-px-099",
+      "category": "pixar",
+      "difficulty": "medium",
+      "text": "Ters Yüz 2'de merkeze gelen turuncu duygu hangisidir?",
+      "options": [
+        "Gıpta",
+        "Utanç",
+        "Bıkkınlık",
+        "Kaygı"
+      ],
+      "answerIndex": 3,
+      "explanation": "Riley 13 yaşına basınca dört yeni duygu gelir (Inside Out 2, 2024)."
+    },
+    {
+      "id": "dsn-px-100",
+      "category": "pixar",
+      "difficulty": "medium",
+      "text": "İyi Bir Dinozor'da Arlo'nun arkadaşı Spot nedir?",
+      "options": [
+        "Mamut",
+        "Yavru dinozor",
+        "İnsan yavrusu",
+        "Kurt yavrusu"
+      ],
+      "answerIndex": 2,
+      "explanation": "Filmde dinozorlar hiç yok olmamıştır; insan ise köpek gibi davranır (The Good Dinosaur, 2015)."
+    },
+    {
+      "id": "dsn-px-101",
+      "category": "pixar",
+      "difficulty": "easy",
+      "text": "Coco filminde Miguel'in en büyük tutkusu nedir?",
+      "options": [
+        "Futbol",
+        "Müzik",
+        "Resim",
+        "Yemek"
+      ],
+      "answerIndex": 1,
+      "explanation": "Ailesi müziği yasakladığı için gizlice gitar çalar (Coco, 2017)."
+    },
+    {
+      "id": "dsn-px-102",
+      "category": "pixar",
+      "difficulty": "medium",
+      "text": "Coco filmi hangi bayramda geçer?",
+      "options": [
+        "Cinco de Mayo",
+        "Yılbaşı",
+        "Paskalya",
+        "Ölüler Günü"
+      ],
+      "answerIndex": 3,
+      "explanation": "Meksika'da Día de Muertos'ta aileler ölen yakınlarını anar."
+    },
+    {
+      "id": "dsn-px-103",
+      "category": "pixar",
+      "difficulty": "medium",
+      "text": "Coco'da Miguel'in ailesi hangi işi yapar?",
+      "options": [
+        "Çiçekçilik",
+        "Fırıncılık",
+        "Ayakkabıcılık",
+        "Terzilik"
+      ],
+      "answerIndex": 2,
+      "explanation": "İşi, kocası müzik için evden giden büyük büyük büyükanne Imelda kurmuştur."
+    },
+    {
+      "id": "dsn-px-104",
+      "category": "pixar",
+      "difficulty": "medium",
+      "text": "Coco'da ölülerin dünyasına giden köprü hangi çiçeğin yapraklarından yapılmıştır?",
+      "options": [
+        "Kadife çiçeği",
+        "Papatya",
+        "Gül",
+        "Orkide"
+      ],
+      "answerIndex": 0,
+      "explanation": "Turuncu kadife çiçeği (cempasúchil), Ölüler Günü'nün simgesidir."
+    },
+    {
+      "id": "dsn-px-105",
+      "category": "pixar",
+      "difficulty": "medium",
+      "text": "Coco filmine adını veren Coco, Miguel'in nesidir?",
+      "options": [
+        "Büyük büyükannesi",
+        "Köpeği",
+        "Kız kardeşi",
+        "Teyzesi"
+      ],
+      "answerIndex": 0,
+      "explanation": "Mamá Coco, Héctor'un kızıdır."
+    },
+    {
+      "id": "dsn-px-106",
+      "category": "pixar",
+      "difficulty": "hard",
+      "text": "Coco'da Miguel'in köpeği Dante hangi ırktandır?",
+      "options": [
+        "Dalmaçyalı",
+        "Xoloitzcuintli",
+        "Buldok",
+        "Chihuahua"
+      ],
+      "answerIndex": 1,
+      "explanation": "\"Xolo\", kökeni çok eskiye uzanan, çoğu tüysüz bir Meksika köpek ırkıdır."
+    },
+    {
+      "id": "dsn-px-107",
+      "category": "pixar",
+      "difficulty": "hard",
+      "text": "Coco'da Miguel'in hayranı olduğu ünlü şarkıcı kimdir?",
+      "options": [
+        "Chicharrón",
+        "Julio Rivera",
+        "Héctor Rivera",
+        "Ernesto de la Cruz"
+      ],
+      "answerIndex": 3,
+      "explanation": "Şarkıların asıl sahibinin Héctor olduğu sonradan ortaya çıkar."
+    },
+    {
+      "id": "dsn-px-108",
+      "category": "pixar",
+      "difficulty": "medium",
+      "text": "Hadi Gidelim'deki Ian ve Barley kardeşler hangi türdendir?",
+      "options": [
+        "Trol",
+        "Cüce",
+        "Elf",
+        "Dev"
+      ],
+      "answerIndex": 2,
+      "explanation": "İki elf kardeş, sihrin unutulduğu bir fantezi dünyasında yaşar (Onward, 2020)."
+    },
+    {
+      "id": "dsn-px-109",
+      "category": "pixar",
+      "difficulty": "medium",
+      "text": "Hadi Gidelim'de büyü yarım kalınca babalarının nesi geri gelir?",
+      "options": [
+        "Yalnız bacakları",
+        "Yalnız kolları",
+        "Yalnız gölgesi",
+        "Yalnız sesi"
+      ],
+      "answerIndex": 0,
+      "explanation": "Kardeşlerin büyüyü tamamlamak için 24 saati vardır."
+    },
+    {
+      "id": "dsn-px-110",
+      "category": "pixar",
+      "difficulty": "hard",
+      "text": "Hadi Gidelim'de Barley'nin minibüsünün adı nedir?",
+      "options": [
+        "Lancelot",
+        "Excalibur",
+        "Guinevere",
+        "Pegasus"
+      ],
+      "answerIndex": 2,
+      "explanation": "Minibüsün yanında kanatlı bir at resmi vardır."
+    },
+    {
+      "id": "dsn-px-111",
+      "category": "pixar",
+      "difficulty": "easy",
+      "text": "Soul filminde Joe Gardner hangi çalgıyı çalar?",
+      "options": [
+        "Trompet",
+        "Davul",
+        "Gitar",
+        "Piyano"
+      ],
+      "answerIndex": 3,
+      "explanation": "Joe, New York'ta müzik öğretmenliği yapan bir caz piyanistidir (Soul, 2020)."
+    },
+    {
+      "id": "dsn-px-112",
+      "category": "pixar",
+      "difficulty": "medium",
+      "text": "Soul'da Joe'nun eşlik ettiği, Dünya'ya gitmek istemeyen ruhun adı nedir?",
+      "options": [
+        "42",
+        "22",
+        "101",
+        "7"
+      ],
+      "answerIndex": 1,
+      "explanation": "22'yi eğitmek için Gandhi ve Rahibe Teresa gibi ünlüler bile yetmemiştir."
+    },
+    {
+      "id": "dsn-px-113",
+      "category": "pixar",
+      "difficulty": "easy",
+      "text": "Luka filminde Luka sudan çıkıp kuruyunca neye dönüşür?",
+      "options": [
+        "Kediye",
+        "Balığa",
+        "Martıya",
+        "İnsana"
+      ],
+      "answerIndex": 3,
+      "explanation": "Luka ve Alberto, ıslanınca yeniden deniz canavarı olur (Luca, 2021)."
+    },
+    {
+      "id": "dsn-px-114",
+      "category": "pixar",
+      "difficulty": "medium",
+      "text": "Luka filmi hangi ülkenin kıyısında geçer?",
+      "options": [
+        "İspanya",
+        "İtalya",
+        "Yunanistan",
+        "Fransa"
+      ],
+      "answerIndex": 1,
+      "explanation": "Hayalî Portorosso kasabası, Ligurya kıyısındaki köylerden esinlenmiştir."
+    },
+    {
+      "id": "dsn-px-115",
+      "category": "pixar",
+      "difficulty": "medium",
+      "text": "Luka ile Alberto neye sahip olmanın hayalini kurar?",
+      "options": [
+        "Bir yelkenliye",
+        "Bir balıkçı teknesine",
+        "Bir Vespa'ya",
+        "Bir bisiklete"
+      ],
+      "answerIndex": 2,
+      "explanation": "Bunun için kasabadaki üçlü yarışa katılırlar: yüzme, makarna yeme ve bisiklet."
+    },
+    {
+      "id": "dsn-px-116",
+      "category": "pixar",
+      "difficulty": "easy",
+      "text": "Kırmızı filminde Mei çok heyecanlanınca neye dönüşür?",
+      "options": [
+        "Dev bir kırmızı pandaya",
+        "Bir ejderhaya",
+        "Kırmızı bir tilkiye",
+        "Bir kaplana"
+      ],
+      "answerIndex": 0,
+      "explanation": "Dönüşüm, ailesindeki kadınlara atalarından geçmiştir (Turning Red, 2022)."
+    },
+    {
+      "id": "dsn-px-117",
+      "category": "pixar",
+      "difficulty": "medium",
+      "text": "Kırmızı filmi hangi şehirde geçer?",
+      "options": [
+        "Vancouver",
+        "Toronto",
+        "San Francisco",
+        "Şanghay"
+      ],
+      "answerIndex": 1,
+      "explanation": "Hikâye 2002'de, Toronto'nun Çin Mahallesi'nde geçer."
+    },
+    {
+      "id": "dsn-px-118",
+      "category": "pixar",
+      "difficulty": "hard",
+      "text": "Kırmızı'da Mei ve arkadaşlarının hayran olduğu erkek grubunun adı nedir?",
+      "options": [
+        "4*Town",
+        "5th Street",
+        "Boyz Panda",
+        "Red Boys"
+      ],
+      "answerIndex": 0,
+      "explanation": "Adında dört olsa da grup beş kişidir."
+    },
+    {
+      "id": "dsn-px-119",
+      "category": "pixar",
+      "difficulty": "hard",
+      "text": "Kırmızı'nın yönetmeni Domee Shi hangi kısa filmle Oscar kazandı?",
+      "options": [
+        "Lou",
+        "Geri's Game",
+        "Bao",
+        "Piper"
+      ],
+      "answerIndex": 2,
+      "explanation": "Bao, canlanan bir buharda pişmiş çörek (baozi) ile onu büyüten annenin hikâyesidir."
+    },
+    {
+      "id": "dsn-px-120",
+      "category": "pixar",
+      "difficulty": "medium",
+      "text": "Işıkyılı filminde Buzz'a eşlik eden robot Sox hangi hayvan biçimindedir?",
+      "options": [
+        "Köpek",
+        "Baykuş",
+        "Maymun",
+        "Kedi"
+      ],
+      "answerIndex": 3,
+      "explanation": "Film, Andy'nin izleyip Buzz oyuncağını istediği film olarak sunulur (Lightyear, 2022)."
+    },
+    {
+      "id": "dsn-px-121",
+      "category": "pixar",
+      "difficulty": "easy",
+      "text": "Elemental filminde Ember hangi elementtendir?",
+      "options": [
+        "Ateş",
+        "Toprak",
+        "Hava",
+        "Su"
+      ],
+      "answerIndex": 0,
+      "explanation": "Ember ile sudan yapılmış Wade arasında beklenmedik bir yakınlık doğar (Elemental, 2023)."
+    },
+    {
+      "id": "dsn-px-122",
+      "category": "pixar",
+      "difficulty": "medium",
+      "text": "Elemental'de Ember'ın babası ne işletir?",
+      "options": [
+        "Bir okul",
+        "Bir tren hattı",
+        "Bir dükkân",
+        "Bir çiçek serası"
+      ],
+      "answerIndex": 2,
+      "explanation": "Ailenin dükkânının adı \"Fireplace\"dir; babası dükkânı Ember'a devretmek ister."
+    },
+    {
+      "id": "dsn-px-123",
+      "category": "pixar",
+      "difficulty": "medium",
+      "text": "Elio filminde uzaylılar Elio'yu ne sanır?",
+      "options": [
+        "Bir savaş pilotu",
+        "Dünya'nın lideri",
+        "Bir robot",
+        "Bir casus"
+      ],
+      "answerIndex": 1,
+      "explanation": "11 yaşındaki Elio, gezegenlerin temsilcilerinin buluştuğu yere ışınlanır (Elio, 2025)."
+    },
+    {
+      "id": "dsn-px-124",
+      "category": "pixar",
+      "difficulty": "easy",
+      "text": "Pixar'ın logosunda zıplayan nesne nedir?",
+      "options": [
+        "Yıldız",
+        "Kalem",
+        "Top",
+        "Masa lambası"
+      ],
+      "answerIndex": 3,
+      "explanation": "Lamba, 1986 tarihli kısa film Luxo Jr.'dan gelir ve logodaki \"I\" harfinin üstünde zıplayıp onu ezer."
+    },
+    {
+      "id": "dsn-px-125",
+      "category": "pixar",
+      "difficulty": "hard",
+      "text": "Pixar filmlerinde sık sık gizlenen \"A113\" aslında nedir?",
+      "options": [
+        "Bir uzay görevinin kodu",
+        "İlk bilgisayarın modeli",
+        "Stüdyonun posta kodu",
+        "Bir üniversite dersliğinin numarası"
+      ],
+      "answerIndex": 3,
+      "explanation": "A113, pek çok animatörün okuduğu CalArts'taki dersliktir."
+    },
+    {
+      "id": "dsn-px-126",
+      "category": "pixar",
+      "difficulty": "medium",
+      "text": "Oyuncak Hikâyesi'nden sonra birçok Pixar filminde gizlice görünen araç hangisidir?",
+      "options": [
+        "Dondurma arabası",
+        "Pizza Planet kamyoneti",
+        "Okul otobüsü",
+        "Kırmızı motosiklet"
+      ],
+      "answerIndex": 1,
+      "explanation": "Kamyoneti filmlerde aramak hayranlar için bir oyuna dönüşmüştür."
+    },
+    {
+      "id": "dsn-px-127",
+      "category": "pixar",
+      "difficulty": "medium",
+      "text": "1986'da Pixar'ı Lucasfilm'den satın alan kimdir?",
+      "options": [
+        "Steve Jobs",
+        "Bill Gates",
+        "Walt Disney",
+        "George Lucas"
+      ],
+      "answerIndex": 0,
+      "explanation": "Şirket o güne kadar Lucasfilm'in bilgisayar bölümüydü."
+    },
+    {
+      "id": "dsn-px-128",
+      "category": "pixar",
+      "difficulty": "hard",
+      "text": "Disney, Pixar'ı hangi yıl satın aldı?",
+      "options": [
+        "2001",
+        "2012",
+        "2006",
+        "1995"
+      ],
+      "answerIndex": 2,
+      "explanation": "Anlaşmanın değeri yaklaşık 7,4 milyar dolardı."
+    },
+    {
+      "id": "dsn-px-129",
+      "category": "pixar",
+      "difficulty": "hard",
+      "text": "En İyi Animasyon Filmi Oscar'ını kazanan ilk Pixar filmi hangisidir?",
+      "options": [
+        "Sevimli Canavarlar",
+        "Oyuncak Hikâyesi",
+        "İnanılmaz Aile",
+        "Kayıp Balık Nemo"
+      ],
+      "answerIndex": 3,
+      "explanation": "Ödül ilk kez 2002'de verildi ve Şrek kazandı; Nemo 2004'te aldı."
+    },
+    {
+      "id": "dsn-px-130",
+      "category": "pixar",
+      "difficulty": "hard",
+      "text": "Pixar'ın Geri's Game adlı kısa filminde yaşlı Geri ne oynar?",
+      "options": [
+        "Tavla",
+        "Satranç",
+        "Kâğıt",
+        "Dama"
+      ],
+      "answerIndex": 1,
+      "explanation": "Geri kendi kendine karşı oynar; film 1998'de Oscar kazandı."
+    },
+    {
+      "id": "dsn-px-131",
+      "category": "pixar",
+      "difficulty": "hard",
+      "text": "En İyi Film Oscar'ına aday olan ilk Pixar filmi hangisidir?",
+      "options": [
+        "Vol-i",
+        "Ratatuy",
+        "Yukarı Bak",
+        "Oyuncak Hikâyesi 3"
+      ],
+      "answerIndex": 2,
+      "explanation": "Daha önce bu dalda aday olan tek animasyon Güzel ve Çirkin'di."
+    },
+    {
+      "id": "dsn-ds-001",
+      "category": "disney",
+      "difficulty": "easy",
+      "text": "Mickey Mouse'un köpeğinin adı nedir?",
+      "options": [
+        "Pluto",
+        "Bolt",
+        "Max",
+        "Goofy"
+      ],
+      "answerIndex": 0,
+      "explanation": "Goofy de köpektir ama Mickey'nin arkadaşıdır, evcil hayvanı değil."
+    },
+    {
+      "id": "dsn-ds-002",
+      "category": "disney",
+      "difficulty": "medium",
+      "text": "Mickey Mouse'un doğum günü sayılan 18 Kasım 1928'de hangi kısa film gösterime girdi?",
+      "options": [
+        "Plane Crazy",
+        "Fantasia",
+        "The Skeleton Dance",
+        "Steamboat Willie"
+      ],
+      "answerIndex": 3,
+      "explanation": "Steamboat Willie, eş zamanlı sesi olan ilk çizgi filmlerdendir."
+    },
+    {
+      "id": "dsn-ds-003",
+      "category": "disney",
+      "difficulty": "hard",
+      "text": "Mickey'den önce Walt Disney'in yarattığı, haklarını kaybettiği tavşanın adı nedir?",
+      "options": [
+        "Roger",
+        "Oswald",
+        "Thumper",
+        "Judy"
+      ],
+      "answerIndex": 1,
+      "explanation": "Disney, Şanslı Tavşan Oswald'ın haklarını 2006'da geri aldı."
+    },
+    {
+      "id": "dsn-ds-004",
+      "category": "disney",
+      "difficulty": "medium",
+      "text": "Huey, Dewey ve Louie'nin dayısı kimdir?",
+      "options": [
+        "Donald Duck",
+        "Pete",
+        "Mickey Mouse",
+        "Goofy"
+      ],
+      "answerIndex": 0,
+      "explanation": "Üçüzler, Donald'ın kız kardeşi Della'nın çocuklarıdır."
+    },
+    {
+      "id": "dsn-ds-005",
+      "category": "disney",
+      "difficulty": "easy",
+      "text": "Donald Duck üstüne ne giyer?",
+      "options": [
+        "Tulum",
+        "Smokin",
+        "Denizci kıyafeti",
+        "Pelerin"
+      ],
+      "answerIndex": 2,
+      "explanation": "Donald ilk kez 1934'te The Wise Little Hen kısa filminde göründü."
+    },
+    {
+      "id": "dsn-ds-006",
+      "category": "disney",
+      "difficulty": "medium",
+      "text": "Walt Disney'in ilk uzun metrajlı animasyon filmi hangisidir?",
+      "options": [
+        "Sindirella",
+        "Pamuk Prenses ve Yedi Cüceler",
+        "Bambi",
+        "Pinokyo"
+      ],
+      "answerIndex": 1,
+      "explanation": "Film Aralık 1937'de gösterildi (Snow White and the Seven Dwarfs)."
+    },
+    {
+      "id": "dsn-ds-007",
+      "category": "disney",
+      "difficulty": "hard",
+      "text": "Walt Disney'e Pamuk Prenses için nasıl bir özel Oscar verildi?",
+      "options": [
+        "Bir büyük, yedi küçük heykelcik",
+        "Ayna biçiminde bir heykelcik",
+        "Sekiz eş heykelcik",
+        "Altın bir elma"
+      ],
+      "answerIndex": 0,
+      "explanation": "Ödülü 1939'da çocuk oyuncu Shirley Temple verdi."
+    },
+    {
+      "id": "dsn-ds-008",
+      "category": "disney",
+      "difficulty": "easy",
+      "text": "Pamuk Prenses hangi zehirli meyveyi yer?",
+      "options": [
+        "Erik",
+        "Armut",
+        "Elma",
+        "Kiraz"
+      ],
+      "answerIndex": 2,
+      "explanation": "Elmayı, yaşlı kadın kılığına giren kötü kraliçe verir."
+    },
+    {
+      "id": "dsn-ds-009",
+      "category": "disney",
+      "difficulty": "medium",
+      "text": "Yedi cüceler geçimlerini nasıl sağlar?",
+      "options": [
+        "Oduncululukla",
+        "Çiftçilikle",
+        "Balıkçılıkla",
+        "Madencilikle"
+      ],
+      "answerIndex": 3,
+      "explanation": "Cüceler madenden elmas ve değerli taş çıkarır."
+    },
+    {
+      "id": "dsn-ds-010",
+      "category": "disney",
+      "difficulty": "easy",
+      "text": "Pinokyo yalan söyleyince ne olur?",
+      "options": [
+        "Burnu uzar",
+        "Sesi kısılır",
+        "Kulakları büyür",
+        "Küçülür"
+      ],
+      "answerIndex": 0,
+      "explanation": "Film 1940'ta gösterime girdi (Pinocchio)."
+    },
+    {
+      "id": "dsn-ds-011",
+      "category": "disney",
+      "difficulty": "medium",
+      "text": "Pinokyo'nun vicdanı olan küçük hayvan hangisidir?",
+      "options": [
+        "Serçe",
+        "Cırcır böceği",
+        "Fare",
+        "Uğur böceği"
+      ],
+      "answerIndex": 1,
+      "explanation": "Jiminy Cricket, Mavi Peri tarafından bu işe atanır."
+    },
+    {
+      "id": "dsn-ds-012",
+      "category": "disney",
+      "difficulty": "easy",
+      "text": "Dumbo uçmayı neyle başarır?",
+      "options": [
+        "Balonlarla",
+        "Pelerinle",
+        "Kanatlarla",
+        "Kocaman kulaklarıyla"
+      ],
+      "answerIndex": 3,
+      "explanation": "Yavru fil Dumbo'ya sihirli olduğuna inandığı bir tüy cesaret verir (Dumbo, 1941)."
+    },
+    {
+      "id": "dsn-ds-013",
+      "category": "disney",
+      "difficulty": "medium",
+      "text": "Bambi'nin tavşan arkadaşı Thumper adını (İngilizce \"vuran\") neden almıştır?",
+      "options": [
+        "Çok zıpladığı için",
+        "Kapı çaldığı için",
+        "Ayağını yere vurduğu için",
+        "Davul çaldığı için"
+      ],
+      "answerIndex": 2,
+      "explanation": "Bambi 1942'de gösterime girdi; kokarca arkadaşının adı Flower'dır."
+    },
+    {
+      "id": "dsn-ds-014",
+      "category": "disney",
+      "difficulty": "easy",
+      "text": "Sindirella'nın balo arabası neyden yapılır?",
+      "options": [
+        "Karpuzdan",
+        "Balkabağından",
+        "Fıçıdan",
+        "Sepetten"
+      ],
+      "answerIndex": 1,
+      "explanation": "Büyü gece yarısı bozulur (Cinderella, 1950)."
+    },
+    {
+      "id": "dsn-ds-015",
+      "category": "disney",
+      "difficulty": "medium",
+      "text": "Sindirella'nın üvey annesinin kedisinin adı nedir?",
+      "options": [
+        "Si",
+        "Marie",
+        "Lucifer",
+        "Figaro"
+      ],
+      "answerIndex": 2,
+      "explanation": "Lucifer, fareler Jaq ve Gus'ın baş belasıdır."
+    },
+    {
+      "id": "dsn-ds-016",
+      "category": "disney",
+      "difficulty": "medium",
+      "text": "Alice, Harikalar Diyarı'na hangi hayvanın peşinden gider?",
+      "options": [
+        "Mavi tırtıl",
+        "Kırmızı kuş",
+        "Kara kedi",
+        "Beyaz tavşan"
+      ],
+      "answerIndex": 3,
+      "explanation": "Tavşan geç kaldığı için telaşlıdır (Alice in Wonderland, 1951)."
+    },
+    {
+      "id": "dsn-ds-017",
+      "category": "disney",
+      "difficulty": "easy",
+      "text": "Peter Pan'ın baş düşmanı Kaptan Hook'un bir elinin yerinde ne vardır?",
+      "options": [
+        "Kanca",
+        "Zincir",
+        "Kılıç",
+        "Tahta el"
+      ],
+      "answerIndex": 0,
+      "explanation": "Elini bir timsah yutmuştur ve hâlâ Hook'un peşindedir (Peter Pan, 1953)."
+    },
+    {
+      "id": "dsn-ds-018",
+      "category": "disney",
+      "difficulty": "medium",
+      "text": "Peter Pan'daki timsahın yaklaştığı nasıl anlaşılır?",
+      "options": [
+        "Kokusundan",
+        "Işığından",
+        "Tik tak sesinden",
+        "Çan sesinden"
+      ],
+      "answerIndex": 2,
+      "explanation": "Timsah bir çalar saat yutmuştur."
+    },
+    {
+      "id": "dsn-ds-019",
+      "category": "disney",
+      "difficulty": "easy",
+      "text": "Leydi ile Sokak Köpeği'nin ünlü akşam yemeğinde iki köpek ne yer?",
+      "options": [
+        "Pizza",
+        "Biftek",
+        "Çorba",
+        "Köfteli spagetti"
+      ],
+      "answerIndex": 3,
+      "explanation": "İki köpek, aynı makarnanın iki ucunu yer (Lady and the Tramp, 1955)."
+    },
+    {
+      "id": "dsn-ds-020",
+      "category": "disney",
+      "difficulty": "medium",
+      "text": "Uyuyan Güzel'de Aurora parmağını neye batırır?",
+      "options": [
+        "Çıkrık iğine",
+        "Gül dikenine",
+        "Dikiş iğnesine",
+        "Hançere"
+      ],
+      "answerIndex": 0,
+      "explanation": "Laneti kötü peri Malefiz koymuştur (Sleeping Beauty, 1959)."
+    },
+    {
+      "id": "dsn-ds-021",
+      "category": "disney",
+      "difficulty": "medium",
+      "text": "Uyuyan Güzel'in sonunda Malefiz neye dönüşür?",
+      "options": [
+        "Kurda",
+        "Ejderhaya",
+        "Kartala",
+        "Yılana"
+      ],
+      "answerIndex": 1,
+      "explanation": "Prens Phillip onu Doğruluk Kılıcı'yla yener."
+    },
+    {
+      "id": "dsn-ds-022",
+      "category": "disney",
+      "difficulty": "easy",
+      "text": "101 Dalmaçyalı'da yavrulardan kürk yapmak isteyen kötü kadın kimdir?",
+      "options": [
+        "Ursula",
+        "Yzma",
+        "Cruella de Vil",
+        "Lady Tremaine"
+      ],
+      "answerIndex": 2,
+      "explanation": "Film 1961'de gösterime girdi (One Hundred and One Dalmatians)."
+    },
+    {
+      "id": "dsn-ds-023",
+      "category": "disney",
+      "difficulty": "medium",
+      "text": "101 Dalmaçyalı'nın anne ve babasının adları nedir?",
+      "options": [
+        "Perdita ve Pongo",
+        "Leydi ve Tramp",
+        "Düşes ve O'Malley",
+        "Nala ve Simba"
+      ],
+      "answerIndex": 0,
+      "explanation": "Çiftin 15 yavrusuna kurtarılan 84 yavru eklenir; anne ve babayla birlikte sayı 101 olur."
+    },
+    {
+      "id": "dsn-ds-024",
+      "category": "disney",
+      "difficulty": "easy",
+      "text": "Orman Çocuğu'nda Mowgli'nin rahatına düşkün ayı arkadaşı kimdir?",
+      "options": [
+        "Kaa",
+        "Baloo",
+        "Shere Khan",
+        "Bagheera"
+      ],
+      "answerIndex": 1,
+      "explanation": "Bagheera panter, Kaa yılan, Shere Khan kaplandır (The Jungle Book, 1967)."
+    },
+    {
+      "id": "dsn-ds-025",
+      "category": "disney",
+      "difficulty": "hard",
+      "text": "Walt Disney'in yapımında bizzat çalıştığı son uzun animasyon hangisidir?",
+      "options": [
+        "Robin Hood",
+        "Uyuyan Güzel",
+        "Aristokediler",
+        "Orman Çocuğu"
+      ],
+      "answerIndex": 3,
+      "explanation": "Disney 1966'da öldü; film 1967'de gösterildi."
+    },
+    {
+      "id": "dsn-ds-026",
+      "category": "disney",
+      "difficulty": "medium",
+      "text": "Aristokediler filmi hangi şehirde geçer?",
+      "options": [
+        "Viyana",
+        "Londra",
+        "Paris",
+        "Venedik"
+      ],
+      "answerIndex": 2,
+      "explanation": "Düşes ve üç yavrusunu sokak kedisi O'Malley eve götürür (The Aristocats, 1970)."
+    },
+    {
+      "id": "dsn-ds-027",
+      "category": "disney",
+      "difficulty": "easy",
+      "text": "Winnie the Pooh en çok neyi sever?",
+      "options": [
+        "Peynir",
+        "Bal",
+        "Reçel",
+        "Havuç"
+      ],
+      "answerIndex": 1,
+      "explanation": "Pooh ve arkadaşları Yüz Dönüm Ormanı'nda yaşar."
+    },
+    {
+      "id": "dsn-ds-028",
+      "category": "disney",
+      "difficulty": "medium",
+      "text": "Winnie the Pooh'un her zaman üzgün olan eşek arkadaşının adı nedir?",
+      "options": [
+        "Tigger",
+        "Piglet",
+        "Roo",
+        "Eeyore"
+      ],
+      "answerIndex": 3,
+      "explanation": "Eeyore'un kuyruğu çiviyle tutturulmuştur ve sık sık düşer."
+    },
+    {
+      "id": "dsn-ds-029",
+      "category": "disney",
+      "difficulty": "easy",
+      "text": "Küçük Deniz Kızı Ariel bacakları karşılığında cadıya neyini verir?",
+      "options": [
+        "Sesini",
+        "Kolyesini",
+        "Saçını",
+        "Yüzgecini"
+      ],
+      "answerIndex": 0,
+      "explanation": "Deniz cadısı Ursula sesi bir deniz kabuğuna hapseder (The Little Mermaid, 1989)."
+    },
+    {
+      "id": "dsn-ds-030",
+      "category": "disney",
+      "difficulty": "medium",
+      "text": "Ariel'in yengeç arkadaşının adı nedir?",
+      "options": [
+        "Flounder",
+        "Scuttle",
+        "Triton",
+        "Sebastian"
+      ],
+      "answerIndex": 3,
+      "explanation": "Sebastian aynı zamanda saray bestecisidir; Flounder balık, Scuttle martıdır."
+    },
+    {
+      "id": "dsn-ds-031",
+      "category": "disney",
+      "difficulty": "hard",
+      "text": "Ariel'in insan eşyaları arasında \"dinglehopper\" dediği nesne nedir?",
+      "options": [
+        "Pipo",
+        "Çatal",
+        "Tarak",
+        "Şamdan"
+      ],
+      "answerIndex": 1,
+      "explanation": "Martı Scuttle bunun saç taramaya yaradığını söyler."
+    },
+    {
+      "id": "dsn-ds-032",
+      "category": "disney",
+      "difficulty": "easy",
+      "text": "Güzel ve Çirkin'de Belle en çok ne yapmayı sever?",
+      "options": [
+        "Resim yapmak",
+        "Dans etmek",
+        "Kitap okumak",
+        "Ata binmek"
+      ],
+      "answerIndex": 2,
+      "explanation": "Çirkin ona şatonun kütüphanesini armağan eder (Beauty and the Beast, 1991)."
+    },
+    {
+      "id": "dsn-ds-033",
+      "category": "disney",
+      "difficulty": "medium",
+      "text": "Güzel ve Çirkin'deki şamdanın adı nedir?",
+      "options": [
+        "Lumière",
+        "Chip",
+        "Cogsworth",
+        "LeFou"
+      ],
+      "answerIndex": 0,
+      "explanation": "Cogsworth saat, Bayan Potts çaydanlık, Chip ise fincandır."
+    },
+    {
+      "id": "dsn-ds-034",
+      "category": "disney",
+      "difficulty": "hard",
+      "text": "En İyi Film Oscar'ına aday olan ilk animasyon hangisidir?",
+      "options": [
+        "Aslan Kral",
+        "Oyuncak Hikâyesi",
+        "Pamuk Prenses ve Yedi Cüceler",
+        "Güzel ve Çirkin"
+      ],
+      "answerIndex": 3,
+      "explanation": "Film 1992 töreninde aday oldu; ödülü Kuzuların Sessizliği aldı."
+    },
+    {
+      "id": "dsn-ds-035",
+      "category": "disney",
+      "difficulty": "easy",
+      "text": "Alaaddin'in lambasından çıkan Cin ne renktir?",
+      "options": [
+        "Mavi",
+        "Kırmızı",
+        "Yeşil",
+        "Mor"
+      ],
+      "answerIndex": 0,
+      "explanation": "Cin'i özgün filmde Robin Williams seslendirdi (Aladdin, 1992)."
+    },
+    {
+      "id": "dsn-ds-036",
+      "category": "disney",
+      "difficulty": "medium",
+      "text": "Alaaddin'in maymununun adı nedir?",
+      "options": [
+        "Iago",
+        "Abu",
+        "Rajah",
+        "Rafiki"
+      ],
+      "answerIndex": 1,
+      "explanation": "Iago Cafer'in papağanı, Rajah ise Yasemin'in kaplanıdır."
+    },
+    {
+      "id": "dsn-ds-037",
+      "category": "disney",
+      "difficulty": "medium",
+      "text": "Alaaddin'de Cin'in yerine getiremeyeceğini söylediği dilek hangisidir?",
+      "options": [
+        "Birini zengin etmek",
+        "Birini prens yapmak",
+        "Birini âşık etmek",
+        "Bir sarayı taşımak"
+      ],
+      "answerIndex": 2,
+      "explanation": "Cin ayrıca kimseyi öldüremez ve ölüleri diriltemez."
+    },
+    {
+      "id": "dsn-ds-038",
+      "category": "disney",
+      "difficulty": "easy",
+      "text": "Aslan Kral'da Simba'nın babasının adı nedir?",
+      "options": [
+        "Mufasa",
+        "Kovu",
+        "Scar",
+        "Rafiki"
+      ],
+      "answerIndex": 0,
+      "explanation": "Mufasa, kardeşi Scar'ın tuzağıyla ölür (The Lion King, 1994)."
+    },
+    {
+      "id": "dsn-ds-039",
+      "category": "disney",
+      "difficulty": "easy",
+      "text": "Aslan Kral'daki Pumbaa hangi hayvandır?",
+      "options": [
+        "Sırtlan",
+        "Gergedan",
+        "Mirket",
+        "Yaban domuzu"
+      ],
+      "answerIndex": 3,
+      "explanation": "Pumbaa bir yaban domuzu türü olan warthog, Timon ise mirkettir."
+    },
+    {
+      "id": "dsn-ds-040",
+      "category": "disney",
+      "difficulty": "medium",
+      "text": "Aslan Kral'daki \"Hakuna Matata\" hangi dildendir?",
+      "options": [
+        "Arapça",
+        "Svahili",
+        "Zuluca",
+        "Amharca"
+      ],
+      "answerIndex": 1,
+      "explanation": "Anlamı \"sorun yok\"tur; \"simba\" da Svahilicede aslan demektir."
+    },
+    {
+      "id": "dsn-ds-041",
+      "category": "disney",
+      "difficulty": "hard",
+      "text": "Aslan Kral'ın özgün film müziğini kim besteledi?",
+      "options": [
+        "Phil Collins",
+        "John Williams",
+        "Hans Zimmer",
+        "Randy Newman"
+      ],
+      "answerIndex": 2,
+      "explanation": "Zimmer bu müzikle ilk Oscar'ını aldı; şarkıları Elton John besteledi."
+    },
+    {
+      "id": "dsn-ds-042",
+      "category": "disney",
+      "difficulty": "medium",
+      "text": "Pocahontas'ın rakun arkadaşının adı nedir?",
+      "options": [
+        "Pascal",
+        "Percy",
+        "Meeko",
+        "Flit"
+      ],
+      "answerIndex": 2,
+      "explanation": "Flit sinekkuşu, Percy ise köpektir (Pocahontas, 1995)."
+    },
+    {
+      "id": "dsn-ds-043",
+      "category": "disney",
+      "difficulty": "medium",
+      "text": "Disney'in Herkül filminde yeraltının efendisi olan kötü karakter kimdir?",
+      "options": [
+        "Zeus",
+        "Poseidon",
+        "Ares",
+        "Hades"
+      ],
+      "answerIndex": 3,
+      "explanation": "Hades'in mavi alevden saçları vardır (Hercules, 1997)."
+    },
+    {
+      "id": "dsn-ds-044",
+      "category": "disney",
+      "difficulty": "easy",
+      "text": "Mulan orduya kimin yerine katılır?",
+      "options": [
+        "Ağabeyinin",
+        "Babasının",
+        "Amcasının",
+        "Dedesinin"
+      ],
+      "answerIndex": 1,
+      "explanation": "Erkek kılığına giren Mulan, Ping adını kullanır (Mulan, 1998)."
+    },
+    {
+      "id": "dsn-ds-045",
+      "category": "disney",
+      "difficulty": "medium",
+      "text": "Mulan'ın küçük ejderha yardımcısının adı nedir?",
+      "options": [
+        "Mushu",
+        "Cri-Kee",
+        "Sisu",
+        "Khan"
+      ],
+      "answerIndex": 0,
+      "explanation": "Mushu'yu Eddie Murphy seslendirdi; Cri-Kee şans getiren cırcır böceğidir."
+    },
+    {
+      "id": "dsn-ds-046",
+      "category": "disney",
+      "difficulty": "medium",
+      "text": "Disney'in Tarzan filmindeki şarkıları kim yazıp seslendirdi?",
+      "options": [
+        "Sting",
+        "Phil Collins",
+        "Bryan Adams",
+        "Elton John"
+      ],
+      "answerIndex": 1,
+      "explanation": "Collins, bu filmdeki bir şarkıyla Oscar kazandı (Tarzan, 1999)."
+    },
+    {
+      "id": "dsn-ds-047",
+      "category": "disney",
+      "difficulty": "medium",
+      "text": "Lilo ve Stiç filmi nerede geçer?",
+      "options": [
+        "Fiji",
+        "Kaliforniya",
+        "Hawaii",
+        "Florida"
+      ],
+      "answerIndex": 2,
+      "explanation": "Hikâye Kauai adasında geçer (Lilo & Stitch, 2002)."
+    },
+    {
+      "id": "dsn-ds-048",
+      "category": "disney",
+      "difficulty": "medium",
+      "text": "Stiç'in deney numarası kaçtır?",
+      "options": [
+        "999",
+        "113",
+        "101",
+        "626"
+      ],
+      "answerIndex": 3,
+      "explanation": "Stiç, çılgın bilim adamı Jumba'nın 626 numaralı deneyidir."
+    },
+    {
+      "id": "dsn-ds-049",
+      "category": "disney",
+      "difficulty": "hard",
+      "text": "Lilo, Stiç'e hangi şarkıcıyı örnek gösterir?",
+      "options": [
+        "Elvis Presley",
+        "Michael Jackson",
+        "Bob Marley",
+        "Frank Sinatra"
+      ],
+      "answerIndex": 0,
+      "explanation": "Filmde Elvis'in pek çok şarkısı çalar."
+    },
+    {
+      "id": "dsn-ds-050",
+      "category": "disney",
+      "difficulty": "hard",
+      "text": "Define Gezegeni hangi romanın uzayda geçen uyarlamasıdır?",
+      "options": [
+        "Moby Dick",
+        "Denizler Altında Yirmi Bin Fersah",
+        "Robinson Crusoe",
+        "Define Adası"
+      ],
+      "answerIndex": 3,
+      "explanation": "Romanı Robert Louis Stevenson yazdı (Treasure Planet, 2002)."
+    },
+    {
+      "id": "dsn-ds-051",
+      "category": "disney",
+      "difficulty": "medium",
+      "text": "Prenses ve Kurbağa'da Tiana'nın hayali nedir?",
+      "options": [
+        "Kraliçe olmak",
+        "Restoran açmak",
+        "Şarkıcı olmak",
+        "Dünyayı gezmek"
+      ],
+      "answerIndex": 1,
+      "explanation": "Film 1920'lerin New Orleans'ında geçer (The Princess and the Frog, 2009)."
+    },
+    {
+      "id": "dsn-ds-052",
+      "category": "disney",
+      "difficulty": "easy",
+      "text": "Karmakarışık filmindeki uzun saçlı prenses kimdir?",
+      "options": [
+        "Rapunzel",
+        "Aurora",
+        "Merida",
+        "Anna"
+      ],
+      "answerIndex": 0,
+      "explanation": "Rapunzel'in saçları iyileştirme gücü taşır (Tangled, 2010)."
+    },
+    {
+      "id": "dsn-ds-053",
+      "category": "disney",
+      "difficulty": "medium",
+      "text": "Rapunzel'in bukalemununun adı nedir?",
+      "options": [
+        "Maximus",
+        "Meeko",
+        "Pascal",
+        "Sven"
+      ],
+      "answerIndex": 2,
+      "explanation": "Maximus ise Flynn'in peşindeki saray atıdır."
+    },
+    {
+      "id": "dsn-ds-054",
+      "category": "disney",
+      "difficulty": "hard",
+      "text": "Karmakarışık'taki Flynn Rider'ın gerçek adı nedir?",
+      "options": [
+        "Kristoff Bjorgman",
+        "John Smith",
+        "Hans Westergaard",
+        "Eugene Fitzherbert"
+      ],
+      "answerIndex": 3,
+      "explanation": "Flynn Rider adını, yetimhanede okuduğu kitabın kahramanı Flynnigan Rider'dan almıştır."
+    },
+    {
+      "id": "dsn-ds-055",
+      "category": "disney",
+      "difficulty": "medium",
+      "text": "Oyunbozan Ralph hangi video oyununun kötü adamıdır?",
+      "options": [
+        "Fix-It Felix, Jr.",
+        "Pac-Man",
+        "Sugar Rush",
+        "Hero's Duty"
+      ],
+      "answerIndex": 0,
+      "explanation": "Ralph binayı yıkar, Felix altın çekiciyle onarır (Wreck-It Ralph, 2012)."
+    },
+    {
+      "id": "dsn-ds-056",
+      "category": "disney",
+      "difficulty": "easy",
+      "text": "Karlar Ülkesi'ndeki Elsa'nın kız kardeşi kimdir?",
+      "options": [
+        "Aurora",
+        "Ariel",
+        "Anna",
+        "Belle"
+      ],
+      "answerIndex": 2,
+      "explanation": "İki kardeş Arendelle prensesleridir; Elsa filmde kraliçe olarak taç giyer (Frozen, 2013)."
+    },
+    {
+      "id": "dsn-ds-057",
+      "category": "disney",
+      "difficulty": "easy",
+      "text": "Kardan adam Olaf en çok neyi görmek ister?",
+      "options": [
+        "Şatoyu",
+        "Yazı",
+        "Balıkları",
+        "Denizi"
+      ],
+      "answerIndex": 1,
+      "explanation": "Olaf, sıcakta eriyeceğinin farkında değildir."
+    },
+    {
+      "id": "dsn-ds-058",
+      "category": "disney",
+      "difficulty": "easy",
+      "text": "Karlar Ülkesi'ndeki Sven hangi hayvandır?",
+      "options": [
+        "Kurt",
+        "Ren geyiği",
+        "At",
+        "Ayı"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sven, buz satıcısı Kristoff'un en iyi arkadaşıdır."
+    },
+    {
+      "id": "dsn-ds-059",
+      "category": "disney",
+      "difficulty": "medium",
+      "text": "Karlar Ülkesi'nde Anna'nın buz tutan kalbini ne çözer?",
+      "options": [
+        "Güneş ışığı",
+        "Hans'ın öpücüğü",
+        "Trollerin iksiri",
+        "Kendi fedakârlığı"
+      ],
+      "answerIndex": 3,
+      "explanation": "Anna, Elsa'yı korumak için kılıcın önüne atlar."
+    },
+    {
+      "id": "dsn-ds-060",
+      "category": "disney",
+      "difficulty": "medium",
+      "text": "Karlar Ülkesi hangi yazarın masalından esinlenmiştir?",
+      "options": [
+        "Lewis Carroll",
+        "Charles Perrault",
+        "Hans Christian Andersen",
+        "Grimm Kardeşler"
+      ],
+      "answerIndex": 2,
+      "explanation": "Esin kaynağı \"Karlar Kraliçesi\" masalıdır."
+    },
+    {
+      "id": "dsn-ds-061",
+      "category": "disney",
+      "difficulty": "hard",
+      "text": "Karlar Ülkesi 2'de Elsa'nın aradığı efsanevi nehrin adı nedir?",
+      "options": [
+        "Ahtohallan",
+        "Corona",
+        "Weselton",
+        "Arendelle"
+      ],
+      "answerIndex": 0,
+      "explanation": "Efsaneye göre nehir geçmişle ilgili cevapları saklar (Frozen II, 2019)."
+    },
+    {
+      "id": "dsn-ds-062",
+      "category": "disney",
+      "difficulty": "medium",
+      "text": "Karlar Ülkesi 2'deki küçük semenderin adı nedir?",
+      "options": [
+        "Bruni",
+        "Marshmallow",
+        "Olaf",
+        "Pascal"
+      ],
+      "answerIndex": 0,
+      "explanation": "Bruni, Büyülü Orman'ın ateş ruhudur."
+    },
+    {
+      "id": "dsn-ds-063",
+      "category": "disney",
+      "difficulty": "easy",
+      "text": "6 Süper Kahraman'daki şişme sağlık robotunun adı nedir?",
+      "options": [
+        "Eve",
+        "Baymax",
+        "Bolt",
+        "Sox"
+      ],
+      "answerIndex": 1,
+      "explanation": "Baymax'i Hiro'nun ağabeyi Tadashi yapmıştır (Big Hero 6, 2014)."
+    },
+    {
+      "id": "dsn-ds-064",
+      "category": "disney",
+      "difficulty": "medium",
+      "text": "6 Süper Kahraman'ın geçtiği şehir hangi iki kentin karışımıdır?",
+      "options": [
+        "Londra ile Hong Kong",
+        "New York ile Seul",
+        "San Francisco ile Tokyo",
+        "Los Angeles ile Osaka"
+      ],
+      "answerIndex": 2,
+      "explanation": "Şehrin adı San Fransokyo'dur."
+    },
+    {
+      "id": "dsn-ds-065",
+      "category": "disney",
+      "difficulty": "easy",
+      "text": "Zootropolis'te polis olan Judy Hopps hangi hayvandır?",
+      "options": [
+        "Tilki",
+        "Koala",
+        "Fare",
+        "Tavşan"
+      ],
+      "answerIndex": 3,
+      "explanation": "Judy, şehrin ilk tavşan polisidir (Zootopia, 2016)."
+    },
+    {
+      "id": "dsn-ds-066",
+      "category": "disney",
+      "difficulty": "medium",
+      "text": "Zootropolis'te Judy'nin ortağı Nick Wilde hangi hayvandır?",
+      "options": [
+        "Kurt",
+        "Çakal",
+        "Rakun",
+        "Tilki"
+      ],
+      "answerIndex": 3,
+      "explanation": "Nick başta küçük çaplı bir dolandırıcıdır."
+    },
+    {
+      "id": "dsn-ds-067",
+      "category": "disney",
+      "difficulty": "medium",
+      "text": "Zootropolis'te çok yavaş çalışan memur Flash hangi hayvandır?",
+      "options": [
+        "Kaplumbağa",
+        "Tembel hayvan",
+        "Salyangoz",
+        "Koala"
+      ],
+      "answerIndex": 1,
+      "explanation": "Flash araç kayıt dairesinde çalışır ama arabayı çok hızlı kullanır."
+    },
+    {
+      "id": "dsn-ds-068",
+      "category": "disney",
+      "difficulty": "medium",
+      "text": "Zootropolis 2'de şehri karıştıran Gary hangi hayvandır?",
+      "options": [
+        "Yılan",
+        "Timsah",
+        "Kunduz",
+        "Ayı"
+      ],
+      "answerIndex": 0,
+      "explanation": "Gary De'Snake'i Ke Huy Quan seslendirdi (Zootopia 2, 2025)."
+    },
+    {
+      "id": "dsn-ds-069",
+      "category": "disney",
+      "difficulty": "easy",
+      "text": "Moana, denizleri aşarken kime ait kalbi geri götürür?",
+      "options": [
+        "Maui'ye",
+        "Tala'ya",
+        "Te Fiti'ye",
+        "Tamatoa'ya"
+      ],
+      "answerIndex": 2,
+      "explanation": "Kalbi yıllar önce yarı tanrı Maui çalmıştır (Moana, 2016)."
+    },
+    {
+      "id": "dsn-ds-070",
+      "category": "disney",
+      "difficulty": "medium",
+      "text": "Yarı tanrı Maui biçim değiştirmek için neyi kullanır?",
+      "options": [
+        "Asasını",
+        "Dev balık kancasını",
+        "Dövmelerini",
+        "Kolyesini"
+      ],
+      "answerIndex": 1,
+      "explanation": "Kanca büyülüdür; Maui'nin en sevdiği biçim dev bir şahindir."
+    },
+    {
+      "id": "dsn-ds-071",
+      "category": "disney",
+      "difficulty": "medium",
+      "text": "Moana'nın teknesine kaçak binen hayvan hangisidir?",
+      "options": [
+        "Köpek",
+        "Maymun",
+        "Papağan",
+        "Horoz"
+      ],
+      "answerIndex": 3,
+      "explanation": "Horozun adı Heihei'dir; domuz Pua ise adada kalır."
+    },
+    {
+      "id": "dsn-ds-072",
+      "category": "disney",
+      "difficulty": "hard",
+      "text": "Moana'da parlak eşyalara düşkün dev yengecin adı nedir?",
+      "options": [
+        "Sebastian",
+        "Te Kā",
+        "Tamatoa",
+        "Kakamora"
+      ],
+      "answerIndex": 2,
+      "explanation": "Maui'nin kancası onun kabuğundadır."
+    },
+    {
+      "id": "dsn-ds-073",
+      "category": "disney",
+      "difficulty": "medium",
+      "text": "Raya ve Son Ejderha'daki su ejderhasının adı nedir?",
+      "options": [
+        "Sisu",
+        "Mushu",
+        "Boun",
+        "Tuk Tuk"
+      ],
+      "answerIndex": 0,
+      "explanation": "Raya'nın bindiği dev yuvarlanan hayvan ise Tuk Tuk'tur (Raya and the Last Dragon, 2021)."
+    },
+    {
+      "id": "dsn-ds-074",
+      "category": "disney",
+      "difficulty": "medium",
+      "text": "Enkanto filmi hangi ülkede geçer?",
+      "options": [
+        "Peru",
+        "Kolombiya",
+        "Küba",
+        "Meksika"
+      ],
+      "answerIndex": 1,
+      "explanation": "Madrigal ailesi dağlardaki büyülü bir evde yaşar (Encanto, 2021)."
+    },
+    {
+      "id": "dsn-ds-075",
+      "category": "disney",
+      "difficulty": "easy",
+      "text": "Enkanto'da Mirabel'i ailesinden farklı kılan nedir?",
+      "options": [
+        "Uçabilmesi",
+        "Konuşamaması",
+        "Sihirli gücünün olmaması",
+        "Evden hiç çıkmaması"
+      ],
+      "answerIndex": 2,
+      "explanation": "Aile üyelerine küçükken kapılarında bir güç verilir; Mirabel'in kapısı kaybolmuştur."
+    },
+    {
+      "id": "dsn-ds-076",
+      "category": "disney",
+      "difficulty": "medium",
+      "text": "Enkanto'da ailenin adını anmak istemediği, geleceği gören dayı kimdir?",
+      "options": [
+        "Antonio",
+        "Félix",
+        "Agustín",
+        "Bruno"
+      ],
+      "answerIndex": 3,
+      "explanation": "Bruno yıllardır evin duvarlarının arkasında yaşamaktadır."
+    },
+    {
+      "id": "dsn-ds-077",
+      "category": "disney",
+      "difficulty": "hard",
+      "text": "Enkanto'daki Luisa'nın gücü nedir?",
+      "options": [
+        "Çok kuvvetli olmak",
+        "Hayvanlarla konuşmak",
+        "Çiçek açtırmak",
+        "Her sesi duymak"
+      ],
+      "answerIndex": 0,
+      "explanation": "Isabela çiçek açtırır, Dolores her sesi duyar, Antonio hayvanlarla konuşur."
+    },
+    {
+      "id": "dsn-hk-001",
+      "category": "disneyland",
+      "difficulty": "easy",
+      "text": "Hong Kong Disneyland hangi adadadır?",
+      "options": [
+        "Hong Kong Adası",
+        "Lantau",
+        "Lamma",
+        "Cheung Chau"
+      ],
+      "answerIndex": 1,
+      "explanation": "Park, adanın kuzeydoğusundaki Penny's Bay'de (Penny Koyu) kuruludur."
+    },
+    {
+      "id": "dsn-hk-002",
+      "category": "disneyland",
+      "difficulty": "medium",
+      "text": "Hong Kong Disneyland hangi yıl açıldı?",
+      "options": [
+        "1997",
+        "2016",
+        "2012",
+        "2005"
+      ],
+      "answerIndex": 3,
+      "explanation": "Park 12 Eylül 2005'te açıldı."
+    },
+    {
+      "id": "dsn-hk-003",
+      "category": "disneyland",
+      "difficulty": "easy",
+      "text": "Hong Kong Disneyland'e giden trenin camları hangi karakterin başı biçimindedir?",
+      "options": [
+        "Donald Duck",
+        "Olaf",
+        "Mickey Mouse",
+        "Elsa"
+      ],
+      "answerIndex": 2,
+      "explanation": "Trenin içinde Disney karakterlerinin heykelcikleri de vardır."
+    },
+    {
+      "id": "dsn-hk-004",
+      "category": "disneyland",
+      "difficulty": "medium",
+      "text": "Metroda Disneyland Resort hattına hangi istasyonda aktarma yapılır?",
+      "options": [
+        "Sunny Bay",
+        "Central",
+        "Kowloon Tong",
+        "Tsing Yi"
+      ],
+      "answerIndex": 0,
+      "explanation": "Sunny Bay, Tung Chung hattı üzerindedir; Disneyland hattında yalnız iki istasyon var."
+    },
+    {
+      "id": "dsn-hk-005",
+      "category": "disneyland",
+      "difficulty": "medium",
+      "text": "2020'de tamamlanan yeni şatonun adı nedir?",
+      "options": [
+        "Cinderella Castle",
+        "Castle of Magical Dreams",
+        "Enchanted Storybook Castle",
+        "Sleeping Beauty Castle"
+      ],
+      "answerIndex": 1,
+      "explanation": "Adı \"Büyülü Hayaller Şatosu\" demektir; eski Uyuyan Güzel Şatosu'nun dönüşmüş hâlidir."
+    },
+    {
+      "id": "dsn-hk-006",
+      "category": "disneyland",
+      "difficulty": "hard",
+      "text": "Hong Kong Disneyland'deki şatonun tasarımı kaç Disney prenses ve kraliçe öyküsünden esinlenir?",
+      "options": [
+        "10",
+        "21",
+        "13",
+        "7"
+      ],
+      "answerIndex": 2,
+      "explanation": "Anna ile Elsa aynı öyküden gelir. Kulelerde Merida'nın yayı ve Pamuk Prenses'in elması gibi simgeler aranabilir."
+    },
+    {
+      "id": "dsn-hk-007",
+      "category": "disneyland",
+      "difficulty": "hard",
+      "text": "Hong Kong Disneyland'in ilk şatosu hangi parktaki şatonun kopyasıydı?",
+      "options": [
+        "Florida'daki Magic Kingdom",
+        "Disneyland Paris",
+        "Tokyo Disneyland",
+        "Kaliforniya'daki Disneyland"
+      ],
+      "answerIndex": 3,
+      "explanation": "1955'te Anaheim'da açılan Uyuyan Güzel Şatosu örnek alınmıştı."
+    },
+    {
+      "id": "dsn-hk-008",
+      "category": "disneyland",
+      "difficulty": "easy",
+      "text": "Hong Kong Disneyland'deki \"World of Frozen\" hangi filmin dünyasıdır?",
+      "options": [
+        "Karlar Ülkesi",
+        "Aslan Kral",
+        "Buz Devri",
+        "Moana"
+      ],
+      "answerIndex": 0,
+      "explanation": "Alan, Arendelle krallığını canlandırır."
+    },
+    {
+      "id": "dsn-hk-009",
+      "category": "disneyland",
+      "difficulty": "medium",
+      "text": "\"World of Frozen\" alanı hangi yıl açıldı?",
+      "options": [
+        "2023",
+        "2020",
+        "2017",
+        "2013"
+      ],
+      "answerIndex": 0,
+      "explanation": "Kasım 2023'te açılan alan, dünyadaki ilk Karlar Ülkesi temalı alandı."
+    },
+    {
+      "id": "dsn-hk-010",
+      "category": "disneyland",
+      "difficulty": "medium",
+      "text": "\"Wandering Oaken's Sliding Sleighs\" nasıl bir eğlencedir?",
+      "options": [
+        "Tekne turu",
+        "Hız treni",
+        "Sinema gösterisi",
+        "Dönme dolap"
+      ],
+      "answerIndex": 1,
+      "explanation": "Adını Karlar Ülkesi'ndeki dükkân ve sauna sahibi Oaken'dan alır."
+    },
+    {
+      "id": "dsn-hk-011",
+      "category": "disneyland",
+      "difficulty": "medium",
+      "text": "\"Frozen Ever After\" ile ziyaretçiler Arendelle'i nasıl gezer?",
+      "options": [
+        "Balonla",
+        "Trenle",
+        "Tekneyle",
+        "Kızakla"
+      ],
+      "answerIndex": 2,
+      "explanation": "Yolculukta Olaf, Anna ve Elsa ile karşılaşılır."
+    },
+    {
+      "id": "dsn-hk-012",
+      "category": "disneyland",
+      "difficulty": "medium",
+      "text": "\"Mystic Manor\" malikânesinin sahibi olan kâşif kimdir?",
+      "options": [
+        "Charles Muntz",
+        "Kont Dracula",
+        "Kaptan Hook",
+        "Lord Henry Mystic"
+      ],
+      "answerIndex": 3,
+      "explanation": "Lord Henry, dünyanın dört yanından antika toplayan hayalî bir kâşiftir."
+    },
+    {
+      "id": "dsn-hk-013",
+      "category": "disneyland",
+      "difficulty": "medium",
+      "text": "\"Mystic Manor\"da Lord Henry'nin yoldaşı Albert hangi hayvandır?",
+      "options": [
+        "Kedi",
+        "Papağan",
+        "Maymun",
+        "Fil"
+      ],
+      "answerIndex": 2,
+      "explanation": "Albert büyülü nesneyi açınca malikânedeki eserler canlanır."
+    },
+    {
+      "id": "dsn-hk-014",
+      "category": "disneyland",
+      "difficulty": "medium",
+      "text": "\"Mystic Manor\"da eşyaları canlandıran büyülü nesne nedir?",
+      "options": [
+        "Kitap",
+        "Müzik kutusu",
+        "Ayna",
+        "Lamba"
+      ],
+      "answerIndex": 1,
+      "explanation": "Kutudan çıkan müzik tozu dokunduğu her şeyi canlandırır."
+    },
+    {
+      "id": "dsn-hk-015",
+      "category": "disneyland",
+      "difficulty": "hard",
+      "text": "\"Mystic Manor\"un müziğini hangi besteci yazdı?",
+      "options": [
+        "Danny Elfman",
+        "Hans Zimmer",
+        "Alan Menken",
+        "John Williams"
+      ],
+      "answerIndex": 0,
+      "explanation": "Elfman, Noel Gecesi Kâbusu'nun müziklerinin de bestecisidir."
+    },
+    {
+      "id": "dsn-hk-016",
+      "category": "disneyland",
+      "difficulty": "hard",
+      "text": "Diğer Disneyland'lerdeki hangi ünlü eğlencenin yerini Hong Kong'da \"Mystic Manor\" tutar?",
+      "options": [
+        "Dumbo",
+        "Space Mountain",
+        "Jungle Cruise",
+        "Haunted Mansion"
+      ],
+      "answerIndex": 3,
+      "explanation": "Perili ev yerine, hayaletsiz ve büyülü bir müze hikâyesi anlatılır."
+    },
+    {
+      "id": "dsn-hk-017",
+      "category": "disneyland",
+      "difficulty": "medium",
+      "text": "\"Big Grizzly Mountain\" treninde raylara ve patlayıcılara hangi hayvanlar karışır?",
+      "options": [
+        "Maymunlar",
+        "Ayılar",
+        "Kartallar",
+        "Kurtlar"
+      ],
+      "answerIndex": 1,
+      "explanation": "Hikâye, altına hücum döneminin bir maden kasabasında geçer."
+    },
+    {
+      "id": "dsn-hk-018",
+      "category": "disneyland",
+      "difficulty": "hard",
+      "text": "\"Big Grizzly Mountain\" treninin sürprizi nedir?",
+      "options": [
+        "Ters dönmesi",
+        "Suya dalması",
+        "Tamamen karanlıkta gitmesi",
+        "Bir bölümde geri geri gitmesi"
+      ],
+      "answerIndex": 3,
+      "explanation": "Tren bir yokuşta geri kayar, sonra patlamayla ileri fırlatılır."
+    },
+    {
+      "id": "dsn-hk-019",
+      "category": "disneyland",
+      "difficulty": "easy",
+      "text": "Hong Kong Disneyland'de Woody, Rex ve Slinky'yi hangi alanda görürsün?",
+      "options": [
+        "Fantasyland",
+        "Adventureland",
+        "Toy Story Land",
+        "Grizzly Gulch"
+      ],
+      "answerIndex": 2,
+      "explanation": "Alanda ziyaretçi, Andy'nin bahçesinde oyuncak boyuna inmiş gibi olur."
+    },
+    {
+      "id": "dsn-hk-020",
+      "category": "disneyland",
+      "difficulty": "medium",
+      "text": "Toy Story Land'deki \"RC Racer\"ın pisti hangi biçimdedir?",
+      "options": [
+        "Yarım boru (U)",
+        "Sekiz",
+        "Düz çizgi",
+        "Tam daire"
+      ],
+      "answerIndex": 0,
+      "explanation": "Uzaktan kumandalı araba RC, yaklaşık 27 metre yükselir."
+    },
+    {
+      "id": "dsn-hk-021",
+      "category": "disneyland",
+      "difficulty": "medium",
+      "text": "\"Toy Soldier Parachute Drop\" hangi oyuncakların eğlencesidir?",
+      "options": [
+        "Uzaylılar",
+        "Robotlar",
+        "Yeşil plastik askerler",
+        "Kovboylar"
+      ],
+      "answerIndex": 2,
+      "explanation": "İlk Oyuncak Hikâyesi filminde askerlerin paraşütle indiği sahneden esinlenir."
+    },
+    {
+      "id": "dsn-hk-022",
+      "category": "disneyland",
+      "difficulty": "hard",
+      "text": "Hong Kong Disneyland'deki Toy Story Land, dünyadaki kaçıncı Toy Story Land'di?",
+      "options": [
+        "Beşinci",
+        "Üçüncü",
+        "Birinci",
+        "İkinci"
+      ],
+      "answerIndex": 3,
+      "explanation": "İlki 2010'da Disneyland Paris'in ikinci parkında açıldı; Hong Kong'daki 2011'de geldi."
+    },
+    {
+      "id": "dsn-hk-023",
+      "category": "disneyland",
+      "difficulty": "medium",
+      "text": "\"Iron Man Experience\" hangi açıdan bir ilkti?",
+      "options": [
+        "Bir Disney parkındaki ilk Marvel eğlencesi",
+        "İlk su kaydırağı",
+        "İlk üç boyutlu film",
+        "İlk gece gösterisi"
+      ],
+      "answerIndex": 0,
+      "explanation": "Ocak 2017'de açıldı; hikâye Hong Kong semalarında geçer."
+    },
+    {
+      "id": "dsn-hk-024",
+      "category": "disneyland",
+      "difficulty": "medium",
+      "text": "\"Ant-Man and The Wasp: Nano Battle!\"da ziyaretçiler ne yapar?",
+      "options": [
+        "Labirentte gezer",
+        "Lazerle hedef vurur",
+        "Araba yarıştırır",
+        "Kürek çeker"
+      ],
+      "answerIndex": 1,
+      "explanation": "2019'da açılan oyunda Hydra'nın böcek robotlarına karşı savaşılır."
+    },
+    {
+      "id": "dsn-hk-025",
+      "category": "disneyland",
+      "difficulty": "medium",
+      "text": "Duffy'nin Hong Kong Disneyland'de ortaya çıkan köpek arkadaşının adı nedir?",
+      "options": [
+        "Gelatoni",
+        "CookieAnn",
+        "StellaLou",
+        "LinaBell"
+      ],
+      "answerIndex": 1,
+      "explanation": "2018'de burada Cookie adıyla tanıtıldı, sonra CookieAnn oldu. Yeni tarifler denemeyi sever."
+    },
+    {
+      "id": "dsn-hk-026",
+      "category": "disneyland",
+      "difficulty": "easy",
+      "text": "Mickey Mouse'un arkadaşı Duffy nedir?",
+      "options": [
+        "Tilki",
+        "Kedi",
+        "Tavşan",
+        "Oyuncak ayı"
+      ],
+      "answerIndex": 3,
+      "explanation": "Hikâyeye göre onu denize açılan Mickey'ye Minnie dikmiştir."
+    },
+    {
+      "id": "dsn-hk-027",
+      "category": "disneyland",
+      "difficulty": "medium",
+      "text": "Duffy'nin arkadaşı StellaLou'nun hayali nedir?",
+      "options": [
+        "Ressam olmak",
+        "Aşçı olmak",
+        "Dansçı olmak",
+        "Müzisyen olmak"
+      ],
+      "answerIndex": 2,
+      "explanation": "StellaLou lavanta rengi bir tavşandır; bale ayakkabısı ve tütü giyer."
+    },
+    {
+      "id": "dsn-hk-028",
+      "category": "disneyland",
+      "difficulty": "hard",
+      "text": "Park girişinin yönü hangi geleneğe göre yaklaşık 12 derece çevrildi?",
+      "options": [
+        "Feng şui",
+        "Çin takvimi",
+        "Kaligrafi",
+        "Tai chi"
+      ],
+      "answerIndex": 0,
+      "explanation": "Girişten akan enerjinin (çi) denize kaçmaması için yola bir kıvrım da eklendi."
+    },
+    {
+      "id": "dsn-hk-029",
+      "category": "disneyland",
+      "difficulty": "hard",
+      "text": "Hong Kong Disneyland'in ilk iki oteli yapılırken uğursuz sayıldığı için atlanan kat hangisiydi?",
+      "options": [
+        "9",
+        "8",
+        "4",
+        "2"
+      ],
+      "answerIndex": 2,
+      "explanation": "Kantoncada \"dört\" ile \"ölüm\" sözcükleri birbirine benzer."
+    },
+    {
+      "id": "dsn-hk-030",
+      "category": "disneyland",
+      "difficulty": "medium",
+      "text": "Hong Kong Disneyland'in girişindeki eski Amerikan kasabası alanının adı nedir?",
+      "options": [
+        "Main Street, U.S.A.",
+        "Frontierland",
+        "Tomorrowland",
+        "Grizzly Gulch"
+      ],
+      "answerIndex": 0,
+      "explanation": "Alan, 1900'lerin başındaki küçük bir Amerikan kasabasını canlandırır."
+    },
+    {
+      "id": "dsn-hk-031",
+      "category": "disneyland",
+      "difficulty": "medium",
+      "text": "Kâşiflik temasıyla 2017'de açılan otelin adı nedir?",
+      "options": [
+        "Disney's Hollywood Hotel",
+        "Disney Explorers Lodge",
+        "Hong Kong Disneyland Hotel",
+        "Grand Californian"
+      ],
+      "answerIndex": 1,
+      "explanation": "Otel Asya, Afrika, Güney Amerika ve Okyanusya bölümlerine ayrılmıştır."
+    },
+    {
+      "id": "dsn-hk-032",
+      "category": "disneyland",
+      "difficulty": "medium",
+      "text": "Ekim 2026'da yenilenmek üzere kapanan Viktorya tarzı Hong Kong Disneyland oteli hangisidir?",
+      "options": [
+        "Disney's Hollywood Hotel",
+        "Disney Explorers Lodge",
+        "Aulani",
+        "Hong Kong Disneyland Hotel"
+      ],
+      "answerIndex": 3,
+      "explanation": "Kapanış 12 Ekim 2026'da başladı. Otelin bahçesi Mickey biçimli labirentiyle bilinirdi."
+    },
+    {
+      "id": "dsn-hk-033",
+      "category": "disneyland",
+      "difficulty": "hard",
+      "text": "\"Jungle River Cruise\" turunda rehberler hangi üç dilde anlatım yapar?",
+      "options": [
+        "Kantonca, Fransızca, İngilizce",
+        "İngilizce, Japonca, Korece",
+        "Kantonca, Mandarin, İngilizce",
+        "Mandarin, Tayca, İngilizce"
+      ],
+      "answerIndex": 2,
+      "explanation": "Dillere göre kuyruk düzeni zaman zaman değişir; girişteki tabelaya bak."
+    },
+    {
+      "id": "dsn-hk-034",
+      "category": "disneyland",
+      "difficulty": "hard",
+      "text": "Hong Kong Disneyland, dünyada açılan kaçıncı Disney tatil beldesiydi?",
+      "options": [
+        "Üçüncü",
+        "Dördüncü",
+        "Altıncı",
+        "Beşinci"
+      ],
+      "answerIndex": 3,
+      "explanation": "Kaliforniya, Florida, Tokyo ve Paris'ten sonra geldi; Şanghay 2016'da eklendi."
+    },
+    {
+      "id": "dsn-hk-035",
+      "category": "disneyland",
+      "difficulty": "easy",
+      "text": "Hong Kong Disneyland'deki \"Mickey's PhilharMagic\" nedir?",
+      "options": [
+        "Üç boyutlu film gösterisi",
+        "Su kaydırağı",
+        "Hız treni",
+        "Restoran"
+      ],
+      "answerIndex": 0,
+      "explanation": "Donald, Mickey'nin sihirli şapkasını takınca Disney filmlerinin içine düşer."
+    },
+    {
+      "id": "dsn-hk-036",
+      "category": "disneyland",
+      "difficulty": "medium",
+      "text": "\"Festival of the Lion King\" gösterisi hangi filme dayanır?",
+      "options": [
+        "Tarzan",
+        "Aslan Kral",
+        "Orman Çocuğu",
+        "Moana"
+      ],
+      "answerIndex": 1,
+      "explanation": "Şarkı, dans ve akrobasi içeren gösteri Adventureland'de sahnelenir."
+    },
+    {
+      "id": "dsn-hk-037",
+      "category": "disneyland",
+      "difficulty": "medium",
+      "text": "\"it's a small world\" eğlencesinde ziyaretçiler neyin arasından geçer?",
+      "options": [
+        "Canlı hayvanlar",
+        "Şarkı söyleyen bebekler",
+        "Balmumu heykeller",
+        "Dinozor robotları"
+      ],
+      "answerIndex": 1,
+      "explanation": "Tekneyle geçilen yolda dünyanın dört bir yanından çocuk bebekleri vardır."
+    },
+    {
+      "id": "dsn-hk-038",
+      "category": "disneyland",
+      "difficulty": "easy",
+      "text": "\"Hyperspace Mountain\" hangi film dizisinin temasını taşır?",
+      "options": [
+        "Yıldız Savaşları",
+        "Arabalar",
+        "Marvel",
+        "Oyuncak Hikâyesi"
+      ],
+      "answerIndex": 0,
+      "explanation": "Space Mountain hız treni 2016'da bu temaya büründü."
+    }
+  ],
+  "predictionTemplates": [
+    {
+      "id": "longest-queue",
+      "type": "number",
+      "text": "En uzun kuyrukta kaç dakika bekleyeceğiz?",
+      "unit": "dk",
+      "min": 0,
+      "max": 300,
+      "step": 5
+    },
+    {
+      "id": "rides-count",
+      "type": "number",
+      "text": "Parkta bir günde kaç farklı eğlenceye bineceğiz?",
+      "unit": "adet",
+      "min": 0,
+      "max": 30,
+      "step": 1
+    },
+    {
+      "id": "character-photos",
+      "type": "number",
+      "text": "Kaç Disney karakteriyle fotoğraf çektireceğiz?",
+      "unit": "adet",
+      "min": 0,
+      "max": 30,
+      "step": 1
+    },
+    {
+      "id": "mickey-shapes",
+      "type": "number",
+      "text": "Parkta kaç tane gizli ya da açık Mickey biçimi sayacağız?",
+      "unit": "adet",
+      "min": 0,
+      "max": 300,
+      "step": 1
+    },
+    {
+      "id": "park-steps",
+      "type": "number",
+      "text": "Park gününde en çok yürüyenimiz kaç adım atacak?",
+      "unit": "adım",
+      "min": 0,
+      "max": 60000,
+      "step": 100
+    },
+    {
+      "id": "same-ride",
+      "type": "number",
+      "text": "En sevdiğimiz eğlenceye kaç kez bineceğiz?",
+      "unit": "kez",
+      "min": 0,
+      "max": 15,
+      "step": 1
+    },
+    {
+      "id": "ears-count",
+      "type": "number",
+      "text": "Grupta kaç kişi Mickey kulaklı taç takacak?",
+      "unit": "kişi",
+      "min": 0,
+      "max": 20,
+      "step": 1
+    },
+    {
+      "id": "photos-taken",
+      "type": "number",
+      "text": "Park gününde grubun telefonlarında kaç fotoğraf birikecek?",
+      "unit": "fotoğraf",
+      "min": 0,
+      "max": 3000,
+      "step": 10
+    },
+    {
+      "id": "first-ride",
+      "type": "choice",
+      "text": "Parkta ilk neye bineceğiz?",
+      "options": [
+        "Hız treni",
+        "Dönen oyuncak",
+        "Tekne turu",
+        "Trenle tur",
+        "Diğer"
+      ]
+    },
+    {
+      "id": "first-character",
+      "type": "choice",
+      "text": "Yakından göreceğimiz ilk karakter kim olacak?",
+      "options": [
+        "Mickey",
+        "Minnie",
+        "Duffy",
+        "Elsa ya da Anna",
+        "Donald",
+        "Diğer"
+      ]
+    },
+    {
+      "id": "best-land",
+      "type": "choice",
+      "text": "Günün sonunda en sevdiğimiz alan hangisi olacak?",
+      "options": [
+        "World of Frozen",
+        "Toy Story Land",
+        "Mystic Point",
+        "Grizzly Gulch",
+        "Fantasyland",
+        "Diğer"
+      ]
+    },
+    {
+      "id": "first-snack",
+      "type": "choice",
+      "text": "Parkta ilk alacağımız atıştırmalık ne olacak?",
+      "options": [
+        "Patlamış mısır",
+        "Dondurma",
+        "Waffle",
+        "İçecek",
+        "Diğer"
+      ]
+    }
+  ]
+}

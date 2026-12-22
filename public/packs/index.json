@@ -30,6 +30,35 @@
       "file": "tr-mardin.json",
       "questionCount": 49,
       "updatedAt": "2026-09-30"
+    },
+    {
+      "id": "cy-kuzey-kibris",
+      "title": "Kuzey Kıbrıs",
+      "country": "CY",
+      "version": 1,
+      "file": "cy-kuzey-kibris.json",
+      "questionCount": 95,
+      "updatedAt": "2026-12-23"
+    },
+    {
+      "id": "hk-hong-kong",
+      "title": "Hong Kong",
+      "country": "HK",
+      "cityId": "hong-kong",
+      "version": 1,
+      "file": "hk-hong-kong.json",
+      "questionCount": 96,
+      "updatedAt": "2026-12-23"
+    },
+    {
+      "id": "hk-disney-pixar",
+      "title": "Disney ve Pixar",
+      "country": "HK",
+      "cityId": "hong-kong",
+      "version": 1,
+      "file": "hk-disney-pixar.json",
+      "questionCount": 246,
+      "updatedAt": "2026-12-23"
     }
   ]
 }

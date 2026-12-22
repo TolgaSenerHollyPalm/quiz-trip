@@ -140,6 +140,115 @@
     {
       "code": "CY",
       "name": "Kuzey Kıbrıs",
+      "souvenirs": [
+        {
+          "id": "cy-ceviz-macunu",
+          "text": "Ceviz macunu",
+          "note": "Yeşil cevizden yapılır; kavanozda satılır"
+        },
+        {
+          "id": "cy-harnup",
+          "text": "Harnup pekmezi",
+          "note": "Keçiboynuzundan; adanın \"kara altını\""
+        },
+        {
+          "id": "cy-lefkara",
+          "text": "Lefkara işi örtü",
+          "note": "Elde işlenir; makine işiyle karıştırma"
+        },
+        {
+          "id": "cy-koza",
+          "text": "Koza işi pano",
+          "note": "İpekböceği kozasından kesilen şekiller kumaşa dikilir"
+        },
+        {
+          "id": "cy-sepet",
+          "text": "Hasır ve kamış sepet",
+          "note": "Köy işi; ekmek sepetleri bavula sığar"
+        },
+        {
+          "id": "cy-kahve",
+          "text": "Kıbrıs Türk kahvesi",
+          "note": "Yerel marka paket al; Türkiye'ye girişte yolcu başına sınır 1 kg"
+        },
+        {
+          "id": "cy-zivaniya",
+          "text": "Zivaniya",
+          "note": "Üzümden sert içki; Türkiye'ye girişte sınır 1 litre, yalnız 18 yaş üstü"
+        },
+        {
+          "id": "cy-molehiya-kuru",
+          "text": "Kuru molehiya",
+          "note": "Evde pişirmek isteyene; yolcu başına 1 kg'ı aşma"
+        },
+        {
+          "id": "cy-sucuk",
+          "text": "Üzüm sucuğu",
+          "note": "Et değil, tatlı: ipe dizili badem ya da ceviz, üzüm suyuyla kaplanır"
+        }
+      ],
+      "tastes": [
+        {
+          "id": "cy-hellim-izgara",
+          "text": "Izgara hellim",
+          "note": "Sıcakken ye; karpuzla da çok yakışır"
+        },
+        {
+          "id": "cy-seftali",
+          "text": "Şeftali kebabı",
+          "note": "İçinde şeftali yok: kuzu gömleğine sarılı kıyma"
+        },
+        {
+          "id": "cy-molehiya",
+          "text": "Molehiya",
+          "note": "Kurutulmuş yapraklarla etli ya da tavuklu yemek"
+        },
+        {
+          "id": "cy-kolokas",
+          "text": "Kolokas",
+          "note": "Patatese benzer kök sebze; etle ve kerevizle pişer"
+        },
+        {
+          "id": "cy-kleftiko",
+          "text": "Hırsız kebabı (küp kebabı)",
+          "note": "Kapalı fırında saatlerce pişen kuzu"
+        },
+        {
+          "id": "cy-pilavuna",
+          "text": "Pilavuna",
+          "note": "Hellimli, üzümlü çörek; kahvaltılık"
+        },
+        {
+          "id": "cy-magarina",
+          "text": "Magarına bulli",
+          "note": "Tavuk suyunda makarna, üstüne hellim ve nane"
+        },
+        {
+          "id": "cy-pirohu",
+          "text": "Pirohu",
+          "note": "Peynirli ve naneli mantı"
+        },
+        {
+          "id": "cy-cakistes",
+          "text": "Çakıstes",
+          "note": "Sarımsaklı, kişnişli kırma yeşil zeytin"
+        },
+        {
+          "id": "cy-meze",
+          "text": "Kıbrıs meze sofrası",
+          "note": "Küçük tabaklar art arda gelir; aç git"
+        },
+        {
+          "id": "cy-samisi",
+          "text": "Şamişi",
+          "note": "İrmik muhallebili, kızarmış hamur tatlısı"
+        },
+        {
+          "id": "cy-ekmek-kadayifi",
+          "text": "Ekmek kadayıfı",
+          "note": "Kıbrıs usulü: iki kat arasında nor, badem ve tarçın; şerbetli"
+        }
+      ],
       "cities": [
         {
           "id": "gazimagusa",
@@ -170,6 +279,175 @@
     {
       "code": "HK",
       "name": "Hong Kong",
+      "souvenirs": [
+        {
+          "id": "hk-cay",
+          "text": "Çin çayı",
+          "note": "Pu-erh ya da oolong; çay evinde tadarak seç. Türkiye'ye kişi başı en çok 1 kg"
+        },
+        {
+          "id": "hk-muhur",
+          "text": "Adına oyulmuş mühür",
+          "note": "Sheung Wan'daki Man Wa Lane'de yapılır"
+        },
+        {
+          "id": "hk-cubuk",
+          "text": "Yemek çubukları",
+          "note": "Stanley Market'te bulunur; hafif hediye"
+        },
+        {
+          "id": "hk-mahjong",
+          "text": "Mahjong seti",
+          "note": "El oyması pahalıdır, makine yapımı çok daha ucuz; tam set 144 taştır"
+        },
+        {
+          "id": "hk-minibus",
+          "text": "Minibüs tabelası",
+          "note": "Kırmızı minibüslerin el yazısı levhalarından anahtarlık"
+        },
+        {
+          "id": "hk-tramvay",
+          "text": "Ding ding tramvay maketi",
+          "note": "İki katlı tarihî tramvayın küçüğü"
+        },
+        {
+          "id": "hk-kurabiye",
+          "text": "Tereyağlı kurabiye kutusu",
+          "note": "Jenny Bakery'nin ayıcıklı kutusu ünlü; taklidine dikkat"
+        },
+        {
+          "id": "hk-yumurta-rulosu",
+          "text": "Yumurtalı rulo (egg roll)",
+          "note": "Teneke kutuda çıtır bisküvi; kırılmasın diye el bagajına"
+        },
+        {
+          "id": "hk-porselen",
+          "text": "El boyaması porselen",
+          "note": "Yuet Tung, şehrin eski porselen atölyesi"
+        },
+        {
+          "id": "hk-lai-see",
+          "text": "Lai see zarfı",
+          "note": "Kırmızı şans zarfları; paket paket satılır"
+        },
+        {
+          "id": "hk-beyaz-cicek",
+          "text": "White Flower yağı",
+          "note": "Hong Kong'un ünlü mentollü yağı; küçük şişe"
+        },
+        {
+          "id": "hk-dl-duffy",
+          "text": "Disneyland: Duffy ve arkadaşları",
+          "note": "CookieAnn ilk kez bu parkta tanıtıldı"
+        },
+        {
+          "id": "hk-dl-taci",
+          "text": "Disneyland: Mickey kulaklı taç",
+          "note": "Parka girince al, bütün gün tak"
+        },
+        {
+          "id": "hk-dl-rozet",
+          "text": "Disneyland: rozet (pin)",
+          "note": "Park görevlileriyle takas da edilir"
+        },
+        {
+          "id": "hk-dl-frozen",
+          "text": "Disneyland: World of Frozen hediyesi",
+          "note": "Arendelle'deki dükkânlardan Olaf ya da Elsa"
+        },
+        {
+          "id": "hk-dl-mystic",
+          "text": "Disneyland: Mystic Manor hediyesi",
+          "note": "Maymun Albert'ın peluşu; bu malikâne yalnız burada var"
+        },
+        {
+          "id": "hk-dl-sato",
+          "text": "Disneyland: şato hatırası",
+          "note": "Castle of Magical Dreams yalnız Hong Kong'da"
+        }
+      ],
+      "tastes": [
+        {
+          "id": "hk-dim-sum",
+          "text": "Dim sum",
+          "note": "Sabah ya da öğlen git; karidesli har gow ile başla"
+        },
+        {
+          "id": "hk-wonton",
+          "text": "Wonton eriştesi",
+          "note": "Karidesli mantı ve ince erişte; içinde domuz olabilir, sor"
+        },
+        {
+          "id": "hk-dan-tat",
+          "text": "Yumurtalı turta (dan tat)",
+          "note": "Fırından yeni çıkmışını yakala; hamurunda domuz yağı olabilir, sor"
+        },
+        {
+          "id": "hk-waffle",
+          "text": "Yumurtalı waffle (gai daan jai)",
+          "note": "Baloncuklu sokak waffle'ı"
+        },
+        {
+          "id": "hk-bo-lo-bao",
+          "text": "Ananaslı ekmek (bo lo bao)",
+          "note": "Ananas yok; arasına tereyağı koydur. Üstünde domuz yağı olabilir, sor"
+        },
+        {
+          "id": "hk-sutlu-cay",
+          "text": "Hong Kong usulü sütlü çay",
+          "note": "Koyu ve ipeksi; cha chaan teng'de iç"
+        },
+        {
+          "id": "hk-tost",
+          "text": "Hong Kong usulü Fransız tostu",
+          "note": "İçi fıstık ezmeli, üstü tereyağlı ve şuruplu"
+        },
+        {
+          "id": "hk-kaz",
+          "text": "Kızarmış kaz",
+          "note": "Derisi çıtır; erik sosuyla gelir"
+        },
+        {
+          "id": "hk-cheung-fun",
+          "text": "Cheung fun",
+          "note": "Buharda pişen pirinç hamuru ruloları"
+        },
+        {
+          "id": "hk-balik-koftesi",
+          "text": "Körili balık köftesi",
+          "note": "Şişte satılan klasik sokak lezzeti"
+        },
+        {
+          "id": "hk-claypot",
+          "text": "Toprak kapta pilav (claypot rice)",
+          "note": "Dibindeki çıtır pirinci kazı; içinde domuz olabilir, sor"
+        },
+        {
+          "id": "hk-mango",
+          "text": "Mango pomelo sago",
+          "note": "Soğuk mangolu tatlı"
+        },
+        {
+          "id": "hk-tofu",
+          "text": "Dau fu fa",
+          "note": "İpeksi tofu, zencefil ya da şeker şurubuyla"
+        },
+        {
+          "id": "hk-dl-dim-sum",
+          "text": "Disneyland: karakterli dim sum",
+          "note": "Main Street'teki Plaza Inn'de; Crystal Lotus tadilat için kapalı"
+        },
+        {
+          "id": "hk-dl-waffle",
+          "text": "Disneyland: Mickey waffle",
+          "note": "Park klasiği; Main Street Market'te ara"
+        },
+        {
+          "id": "hk-dl-misir",
+          "text": "Disneyland: patlamış mısır",
+          "note": "Tezgâha göre tadı değişir; karakterli kovası hatıra olur"
+        }
+      ],
       "cities": [
         {
           "id": "hong-kong",
