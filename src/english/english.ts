@@ -1,8 +1,12 @@
 import type { TripState } from '../game/types.ts'
 import { ENGLISH_TOPICS, findItem, type FoundItem } from './content.ts'
 
-/** Travel English is for trips abroad: a country is chosen and it is not Türkiye. */
-export const isAbroad = (trip: Pick<TripState, 'country'>): boolean => trip.country !== undefined && trip.country !== 'TR'
+// CY stands for Kuzey Kıbrıs only; the code is the whole island's, so adding the south needs a finer rule.
+const TURKISH_SPOKEN = ['TR', 'CY']
+
+/** Travel English is for trips abroad: a country is chosen and Turkish is not spoken there. */
+export const isAbroad = (trip: Pick<TripState, 'country'>): boolean =>
+  trip.country !== undefined && !TURKISH_SPOKEN.includes(trip.country)
 
 // Turkish case rules, so "İ" and "I" find "i" and "ı"; punctuation and the gap mark do not count.
 export function searchable(text: string, locale: 'tr' | 'en' = 'tr'): string {

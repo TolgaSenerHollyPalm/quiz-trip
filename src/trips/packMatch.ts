@@ -30,17 +30,13 @@ export function wantedByTrips(pin: PackPin, trips: readonly TripState[]): boolea
 }
 
 /**
- * The packs a trip gets without asking (plan 10): every pack of its city, or a country's only pack. A country
- * with several packs, or no country at all, gets none: the player picks.
+ * The packs a trip gets without asking (plan 10): every pack of its city and those of its whole country, or,
+ * with no city chosen, a country's only pack. Several packs there, or no country, bring none: the player picks.
  */
 export function defaultPacks(destination: Destination, candidates: readonly PackPin[]): string[] {
   if (destination.country === undefined) return []
-  const ids = (pins: readonly PackPin[]) => [...new Set(pins.map((pin) => pin.id))]
-  if (destination.cityId !== undefined) {
-    return ids(candidates.filter((pin) => pin.country === destination.country && pin.cityId === destination.cityId))
-  }
-  const fitting = ids(candidates.filter((pin) => matchesDestination(pin, destination)))
-  return fitting.length === 1 ? fitting : []
+  const fitting = [...new Set(candidates.filter((pin) => matchesDestination(pin, destination)).map((pin) => pin.id))]
+  return destination.cityId !== undefined || fitting.length === 1 ? fitting : []
 }
 
 /** "Türkiye — Mardin" read as "Mardin" once the country is known; any other title stays as it is. */

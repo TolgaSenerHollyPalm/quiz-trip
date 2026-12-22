@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { BUNDLED_DESTINATIONS, destinationName, findCity, findCountry } from './destinations.ts'
+import { BUNDLED_DESTINATIONS, destinationName, findCity, findCountry, onlyCity } from './destinations.ts'
 
 describe('the destination list', () => {
   it('names every country once and every city once within its country', () => {
@@ -28,5 +28,18 @@ describe('the destination list', () => {
     expect(destinationName(BUNDLED_DESTINATIONS, 'TR', 'antalya')).toBe('Türkiye — Antalya')
     expect(destinationName(BUNDLED_DESTINATIONS, 'TR')).toBe('Türkiye')
     expect(destinationName(BUNDLED_DESTINATIONS, undefined)).toBe('')
+  })
+
+  it('writes Hong Kong once, whether its city is chosen or not', () => {
+    expect(destinationName(BUNDLED_DESTINATIONS, 'HK', 'hong-kong')).toBe('Hong Kong')
+    expect(destinationName(BUNDLED_DESTINATIONS, 'HK')).toBe('Hong Kong')
+    expect(destinationName(BUNDLED_DESTINATIONS, 'CY', 'girne')).toBe('Kuzey Kıbrıs — Girne')
+  })
+
+  it('leaves no city to choose only where the one city is the country', () => {
+    expect(onlyCity(BUNDLED_DESTINATIONS, 'HK')?.id).toBe('hong-kong')
+    expect(onlyCity(BUNDLED_DESTINATIONS, 'EG')).toBeUndefined() // one city, but not all of Mısır
+    expect(onlyCity(BUNDLED_DESTINATIONS, 'CY')).toBeUndefined()
+    expect(onlyCity(BUNDLED_DESTINATIONS, undefined)).toBeUndefined()
   })
 })

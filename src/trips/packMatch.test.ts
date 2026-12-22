@@ -87,6 +87,20 @@ describe('defaultPacks', () => {
     expect(defaultPacks({ country: 'TR', cityId: 'istanbul' }, published)).toEqual([])
   })
 
+  it('brings a whole country’s pack to every city of it, beside the city’s own', () => {
+    const cyprus = [...published, { id: 'cy-kuzey-kibris', country: 'CY' }]
+    expect(defaultPacks({ country: 'CY', cityId: 'girne' }, cyprus)).toEqual(['cy-kuzey-kibris'])
+    expect(defaultPacks({ country: 'CY' }, cyprus)).toEqual(['cy-kuzey-kibris'])
+    const both = [...cyprus, { id: 'cy-girne', country: 'CY', cityId: 'girne' }]
+    expect(defaultPacks({ country: 'CY', cityId: 'girne' }, both)).toEqual(['cy-kuzey-kibris', 'cy-girne'])
+    expect(defaultPacks({ country: 'CY', cityId: 'iskele' }, both)).toEqual(['cy-kuzey-kibris'])
+  })
+
+  it('brings both Hong Kong packs', () => {
+    const hongKong = ['hk-hong-kong', 'hk-disney-pixar'].map((id) => ({ id, country: 'HK', cityId: 'hong-kong' }))
+    expect(defaultPacks({ country: 'HK', cityId: 'hong-kong' }, [...published, ...hongKong])).toEqual(['hk-hong-kong', 'hk-disney-pixar'])
+  })
+
   it('counts a pack known twice (on the phone and in the list) once', () => {
     expect(defaultPacks({ country: 'EG' }, [...published, published[0]])).toEqual(['eg-sharm-el-sheikh'])
   })

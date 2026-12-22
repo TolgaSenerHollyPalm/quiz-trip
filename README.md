@@ -47,8 +47,12 @@ which every KitShelf kit uses; `package.json` pins its tag. In the code:
 imports it as the copy built into the app, which a first, offline launch uses. Adding a city there is enough —
 no code change — but the app only picks up the published file after a deploy.
 
-Packs are pinned to a destination: `country` plus `cityId`, both in the pack and in `index.json`. A trip that
-names only a country gets every pack of that country; a trip that also names a city gets that city's packs.
+Packs are pinned to a destination: `country` plus `cityId`, both in the pack and in `index.json`. A pack without a
+`cityId` is for the whole country. A trip that names only a country gets every pack of that country; a trip that also
+names a city gets that city's packs and the whole country's.
+
+`CY` is listed as Kuzey Kıbrıs, but the code is the whole island's: adding the south means telling the two apart in the
+name, in the packs without a city and in `isAbroad`, which hides travel English there.
 
 ## Question packs
 
@@ -57,7 +61,7 @@ Packs live in `public/packs/` and are listed in `public/packs/index.json`. The `
 `npm test` checks every pack against the schema and against `index.json` (question count, version, title…). The deploy workflow runs the tests first, so a broken pack is never published. Bump a pack's `version` (in the pack and in `index.json`) whenever its content changes.
 
 To publish a new pack or an update: put the file in `public/packs/`, list it in `index.json` with its `country`
-and `cityId`, bump `version` if the pack already existed, and push to `main`. Once the deploy has finished,
+and `cityId` (none for a whole country), bump `version` if the pack already existed, and push to `main`. Once the deploy has finished,
 players press **Paketleri getir ve güncelle** on the trip's own **Soru paketleri** screen; a trip only ever
 downloads the packs of the place it goes to. Packs with a higher version replace the old copy, and a pack that
 fails to download or validate keeps its old copy; trips are never touched.

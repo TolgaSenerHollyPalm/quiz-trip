@@ -7,10 +7,12 @@ const ids = (groups: ReturnType<typeof searchEnglish>) => groups.flatMap((group)
 describe('isAbroad', () => {
   it('is true for a country other than Türkiye', () => {
     expect(isAbroad({ country: 'EG' })).toBe(true)
+    expect(isAbroad({ country: 'HK' })).toBe(true)
   })
 
-  it('is false in Türkiye and for a trip with no country', () => {
+  it('is false where Turkish is spoken and for a trip with no country', () => {
     expect(isAbroad({ country: 'TR' })).toBe(false)
+    expect(isAbroad({ country: 'CY' })).toBe(false)
     expect(isAbroad({})).toBe(false)
   })
 })

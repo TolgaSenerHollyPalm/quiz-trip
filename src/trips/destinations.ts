@@ -37,10 +37,16 @@ export function findCity(countries: readonly Country[], code: string | undefined
   return cityId === undefined ? undefined : findCountry(countries, code)?.cities.find((city) => city.id === cityId)
 }
 
-/** "Mısır — Sharm el-Sheikh", or just the country when no city is chosen. */
+/** The city that is the whole country, as in Hong Kong: there is nothing to choose there. */
+export function onlyCity(countries: readonly Country[], code: string | undefined): City | undefined {
+  const country = findCountry(countries, code)
+  return country?.cities.length === 1 && country.cities[0].name === country.name ? country.cities[0] : undefined
+}
+
+/** "Mısır — Sharm el-Sheikh", or one name when no city is chosen or the city is the country (Hong Kong). */
 export function destinationName(countries: readonly Country[], code: string | undefined, cityId?: string): string {
   const country = findCountry(countries, code)
   if (!country) return ''
   const city = findCity(countries, code, cityId)
-  return city ? `${country.name} — ${city.name}` : country.name
+  return city && city.name !== country.name ? `${country.name} — ${city.name}` : country.name
 }

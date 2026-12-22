@@ -136,6 +136,46 @@
           "name": "Sharm el-Sheikh"
         }
       ]
+    },
+    {
+      "code": "CY",
+      "name": "Kuzey Kıbrıs",
+      "cities": [
+        {
+          "id": "gazimagusa",
+          "name": "Gazimağusa"
+        },
+        {
+          "id": "girne",
+          "name": "Girne"
+        },
+        {
+          "id": "guzelyurt",
+          "name": "Güzelyurt"
+        },
+        {
+          "id": "iskele",
+          "name": "İskele"
+        },
+        {
+          "id": "lefke",
+          "name": "Lefke"
+        },
+        {
+          "id": "lefkosa",
+          "name": "Lefkoşa"
+        }
+      ]
+    },
+    {
+      "code": "HK",
+      "name": "Hong Kong",
+      "cities": [
+        {
+          "id": "hong-kong",
+          "name": "Hong Kong"
+        }
+      ]
     }
   ]
 }

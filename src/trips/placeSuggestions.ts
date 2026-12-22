@@ -23,11 +23,12 @@ export function placeSuggestions(countries: readonly Country[], destination: Des
 
 /** The names of the places the suggestions come from, in their order: "Mısır", "Mardin". */
 export function placeNames(countries: readonly Country[], lists: readonly PlaceSuggestions[]): string[] {
-  return lists.flatMap(({ source }) => {
+  const names = lists.flatMap(({ source }) => {
     const [code, cityId] = source.split('/')
     const name = cityId === undefined ? findCountry(countries, code)?.name : findCity(countries, code, cityId)?.name
     return name ? [name] : []
   })
+  return [...new Set(names)] // Hong Kong is both the country and the city
 }
 
 /**

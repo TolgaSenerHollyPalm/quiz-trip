@@ -6,7 +6,7 @@ import type { TripState } from '../game/types.ts'
 import { bundledPacks } from '../packs/bundled.ts'
 import { fetchPackList, type IndexEntry } from '../packs/sync.ts'
 import { applySuggestions } from '../trips/checklist.ts'
-import { destinationName, findCountry } from '../trips/destinations.ts'
+import { destinationName, findCountry, onlyCity } from '../trips/destinations.ts'
 import { defaultPacks, matchesDestination, packOfferOnCreate, shortPackTitle } from '../trips/packMatch.ts'
 import { applyPlaceLists } from '../trips/placeSuggestions.ts'
 import { todayIso } from '../trips/dates.ts'
@@ -49,6 +49,7 @@ export default function TripWizardScreen() {
   const suggestedName = destinationName(destinations, country, cityId === ANY_CITY ? undefined : cityId)
   const name = typedName ?? suggestedName // the destination names the trip until the player does
   const cities = findCountry(destinations, country)?.cities ?? []
+  const cityIsCountry = onlyCity(destinations, country) !== undefined
   const countryName = findCountry(destinations, country)?.name
   // The country was the first answer, so a pack titled "Mısır — Sharm el-Şeyh" shows as "Sharm el-Şeyh".
   const shortTitle = (title: string) => shortPackTitle(title, countryName)
@@ -177,7 +178,7 @@ export default function TripWizardScreen() {
             selected={country ? [country] : []}
             pickOne
             placeholder="Ülke seç…"
-            onToggle={(code) => changeDestination(code, ANY_CITY)}
+            onToggle={(code) => changeDestination(code, onlyCity(destinations, code)?.id ?? ANY_CITY)}
           />
           <p className={text.hint}>Ülke, seyahatinin soru ve eğlence paketlerini getirir. Gerisini sonra da değiştirebilirsin.</p>
         </>
@@ -188,16 +189,18 @@ export default function TripWizardScreen() {
           <ChoiceGroup
             label="Şehir"
             options={[
-              { value: ANY_CITY, label: 'Farketmez' },
+              ...(cityIsCountry ? [] : [{ value: ANY_CITY, label: 'Farketmez' }]),
               ...cities.map((city) => ({ value: city.id, label: city.name })),
             ]}
             selected={[cityId]}
             onToggle={(id) => changeDestination(country, id)}
             pickOne
           />
-          <p className={text.hint}>
-            Şehir seçersen o şehrin paketi gelir. Seçmezsen ülkenin bütün paketleri bu seyahate eklenebilir.
-          </p>
+          {!cityIsCountry && (
+            <p className={text.hint}>
+              Şehir seçersen o şehrin paketi gelir. Seçmezsen ülkenin bütün paketleri bu seyahate eklenebilir.
+            </p>
+          )}
         </>
       )}
 

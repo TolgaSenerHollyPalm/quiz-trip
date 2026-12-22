@@ -3,7 +3,7 @@ import { useAppData } from '../app/appData.ts'
 import { href, navigate } from '../app/router.ts'
 import type { TripState } from '../game/types.ts'
 import { applySuggestions } from '../trips/checklist.ts'
-import { findCountry } from '../trips/destinations.ts'
+import { findCountry, onlyCity } from '../trips/destinations.ts'
 import { applyPlaceLists } from '../trips/placeSuggestions.ts'
 import { TRANSPORTS, TRIP_KINDS, type Transport, type TripKind } from '../trips/types.ts'
 import { Button } from 'kitshelf-ui/ui/Button.tsx'
@@ -142,13 +142,13 @@ export default function TripFormScreen({ tripId }: { tripId: string }) {
         placeholder="Ülke seç…"
         onToggle={(code) => {
           setCountry(code)
-          setCityId('')
+          setCityId(onlyCity(destinations, code)?.id ?? '')
         }}
       />
       <ChoiceGroup
         label="Şehir"
         options={[
-          { value: '', label: 'Farketmez' },
+          ...(onlyCity(destinations, country) ? [] : [{ value: '', label: 'Farketmez' }]),
           ...(findCountry(destinations, country)?.cities ?? []).map((city) => ({ value: city.id, label: city.name })),
         ]}
         selected={[cityId]}
