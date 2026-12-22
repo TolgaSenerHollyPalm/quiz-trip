@@ -50,23 +50,25 @@ export async function offerWaitingPacks(deps: OfferDeps): Promise<void> {
     const latest = deps.trips().find((candidate) => candidate.id === id)
     if (added.length === 0 || latest?.packOffer !== 'waiting') continue
     const linked = added.filter((pack) => !latest.packIds.includes(pack.id))
-    deps.save({ ...settled(latest), packIds: [...latest.packIds, ...linked.map((pack) => pack.id)] })
+    // One of two packs may fail alone: the trip keeps waiting for that one.
+    const complete = added.length === wanted.length
+    deps.save({ ...(complete ? settled(latest) : latest), packIds: [...latest.packIds, ...linked.map((pack) => pack.id)] })
     deps.added(latest, added)
   }
 }
 
 /**
- * A background download for a trip finished: the packs that arrived join the trip as it is by now. When none did,
- * a trip still without packs or an answer waits, so the next connection brings the rule's pack.
+ * A background download for a trip finished: the packs that arrived join the trip as it is by now. If any is
+ * missing the trip waits, so the next connection brings the rule's packs; a declined trip never does.
  */
 export function afterDownload(trip: TripState, wanted: readonly string[], onPhone: readonly { id: string }[]): TripState | undefined {
   const arrived = wanted.filter((id) => onPhone.some((pack) => pack.id === id) && !trip.packIds.includes(id))
-  if (arrived.length > 0) {
-    const next = { ...trip, packIds: [...trip.packIds, ...arrived] }
-    return next.packOffer === 'waiting' ? settled(next) : next
-  }
-  const missed = wanted.some((id) => !trip.packIds.includes(id))
-  return missed && trip.packIds.length === 0 && trip.packOffer === undefined ? { ...trip, packOffer: 'waiting' } : undefined
+  const missed = wanted.some((id) => !trip.packIds.includes(id) && !arrived.includes(id))
+  const waits = missed && trip.packOffer !== 'declined'
+  if (arrived.length === 0 && (!waits || trip.packOffer === 'waiting')) return undefined
+  const next = { ...trip, packIds: [...trip.packIds, ...arrived] }
+  if (waits) return { ...next, packOffer: 'waiting' }
+  return next.packOffer === 'waiting' ? settled(next) : next
 }
 
 /** "Geri al": the trip without these packs, never offered one again, and the packs no other trip plays with. */

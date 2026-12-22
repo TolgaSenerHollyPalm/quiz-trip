@@ -1,4 +1,6 @@
 import { describe, expect, it } from 'vitest'
+import disneyFile from '../../public/packs/hk-disney-pixar.json'
+import hongKongFile from '../../public/packs/hk-hong-kong.json'
 import mardinFile from '../../public/packs/tr-mardin.json'
 import sharmFile from '../../public/packs/eg-sharm-el-sheikh.json'
 import { newTrip } from '../game/trip.ts'
@@ -10,6 +12,8 @@ import type { Pack } from './types.ts'
 const BASE = '/quiz-trip/'
 const mardin = mardinFile as unknown as Pack
 const sharm = sharmFile as unknown as Pack
+const hongKong = hongKongFile as unknown as Pack
+const disney = disneyFile as unknown as Pack
 
 const entry = (pack: Pack) => ({
   id: pack.id,
@@ -97,6 +101,20 @@ describe('offerWaitingPacks', () => {
     expect(state.trips).toEqual([waiting])
   })
 
+  it('takes the pack that came and keeps waiting for the one that did not', async () => {
+    const { fetch } = server([hongKong, disney])
+    let blocked = true
+    const patchy: Fetcher = (url, init) =>
+      blocked && url.endsWith('hk-hong-kong.json') ? Promise.reject(new TypeError('Failed to fetch')) : fetch(url, init)
+    const { state, deps } = app([trip('t1', { country: 'HK', cityId: 'hong-kong', packOffer: 'waiting' })], patchy)
+    await offerWaitingPacks(deps)
+    expect([state.trips[0].packIds, state.trips[0].packOffer]).toEqual([['hk-disney-pixar'], 'waiting'])
+    blocked = false
+    await offerWaitingPacks(deps)
+    expect([state.trips[0].packIds, state.trips[0].packOffer]).toEqual([['hk-disney-pixar', 'hk-hong-kong'], undefined])
+    expect(state.toasts).toEqual(['t1: hk-disney-pixar', 't1: hk-hong-kong'])
+  })
+
   it('never touches a declined trip, and reads nothing when no trip waits', async () => {
     const { fetch, requested } = server([mardin])
     const declined = trip('t1', { country: 'TR', cityId: 'mardin', packOffer: 'declined' })
@@ -155,9 +173,20 @@ describe('afterDownload', () => {
     expect(afterDownload(pending({}), ['tr-mardin'], [])?.packOffer).toBe('waiting')
   })
 
-  it('leaves a declined trip, one with other packs, or one already linked alone', () => {
+  it('waits for the pack that failed while the other one, or an older one, is already played', () => {
+    const both = ['hk-hong-kong', 'hk-disney-pixar']
+    const some = afterDownload(trip('t1', { country: 'HK', cityId: 'hong-kong' }), both, [disney])
+    expect([some?.packIds, some?.packOffer]).toEqual([['hk-disney-pixar'], 'waiting'])
+    const all = afterDownload({ ...some! }, both, [disney, hongKong])
+    expect([all?.packIds, all?.packOffer]).toEqual([['hk-disney-pixar', 'hk-hong-kong'], undefined])
+    expect(afterDownload(pending({ packIds: ['eg-sharm-el-sheikh'] }), ['tr-mardin'], [])?.packOffer).toBe('waiting')
+  })
+
+  it('leaves a declined trip, one that waits already, or one already linked alone', () => {
     expect(afterDownload(pending({ packOffer: 'declined' }), ['tr-mardin'], [])).toBeUndefined()
-    expect(afterDownload(pending({ packIds: ['eg-sharm-el-sheikh'] }), ['tr-mardin'], [])).toBeUndefined()
+    expect(afterDownload(pending({ packOffer: 'waiting' }), ['tr-mardin'], [])).toBeUndefined()
+    const declined = afterDownload(pending({ packOffer: 'declined' }), ['tr-mardin', 'x'], [mardin])
+    expect([declined?.packIds, declined?.packOffer]).toEqual([['tr-mardin'], 'declined'])
     expect(afterDownload(pending({ packIds: ['tr-mardin'] }), ['tr-mardin'], [mardin])).toBeUndefined()
   })
 })

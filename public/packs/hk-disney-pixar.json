@@ -5,7 +5,7 @@
   "country": "HK",
   "city": "Hong Kong",
   "cityId": "hong-kong",
-  "version": 1,
+  "version": 2,
   "updatedAt": "2026-12-23",
   "categories": [
     {
@@ -1974,7 +1974,7 @@
       "difficulty": "medium",
       "text": "Yedi cüceler geçimlerini nasıl sağlar?",
       "options": [
-        "Oduncululukla",
+        "Odunculukla",
         "Çiftçilikle",
         "Balıkçılıkla",
         "Madencilikle"
